@@ -9,9 +9,23 @@ def get(url,body=None,timeout=45):
 def dump(obj):return json.dumps(obj,ensure_ascii=False,separators=(",",":"))
 def write(name,content):(out/name).write_text(content,encoding="utf-8")
 manifest={}
-for depth in (20,50,100):
+# Optional reviewed WGS84 marine contour export. No interpolated lines.
+ten_file=pathlib.Path("marine-10.json")
+for depth in ([10] if ten_file.is_file() else [])+[20,50,100]:
     url=base+f"depth_contour_{depth}m.geojson"
-    data=get(url); features=[]; cells=collections.defaultdict(list)
+    if depth==10:
+        data=json.loads(ten_file.read_text(encoding="utf-8"))
+        url=data["source"]
+        if not (url.startswith("https://") and data["sourceLabel"] and data["surveyYear"]
+                and data["redistributionAllowed"] is True and data["licenseUrl"].startswith("https://")):
+            raise ValueError("Missing marine source metadata")
+        for feature in data["features"]:
+            props=feature["properties"]
+            if props.get("depth")!=10 or props.get("type")!="marine_contour":
+                raise ValueError("Expected a marine 10 m contour")
+    else:
+        data=get(url)
+    features=[]; cells=collections.defaultdict(list)
     for f in data["features"]:
         g=f.get("geometry") or {}
         if g.get("type") not in ("LineString","MultiLineString"):continue
@@ -21,6 +35,8 @@ for depth in (20,50,100):
             runs={}
             for a,b in zip(line,line[1:]):
                 ax,ay=a[:2];bx,by=b[:2]
+                if depth==10 and not all(120<=x<=155 and 19<=y<=47 for x,y in [(ax,ay),(bx,by)]):
+                    raise ValueError("Invalid coastal coordinates")
                 if not all(math.isfinite(v) for v in (ax,ay,bx,by)):continue
                 if abs(ax-bx)>180:raise ValueError("dateline crossing")
                 keys={(x,y) for x in range(math.floor(min(ax,bx)),math.floor(max(ax,bx))+1) for y in range(math.floor(min(ay,by)),math.floor(max(ay,by))+1)}
@@ -40,11 +56,14 @@ for depth in (20,50,100):
         write(f"d2-{depth}-{key}.js",f"window.receiveDepthCell({depth},"+dump(key)+","+p+");")
         sizes.append(len(p))
     manifest[str(depth)]={"cells":keys,"features":len(features),"source":url}
+    if depth==10:
+        manifest["10"].update({k:data[k] for k in ("sourceLabel","surveyYear","licenseUrl")})
     print("DEPTH",depth,"cells",len(keys),"max_bytes",max(sizes),"median_bytes",sorted(sizes)[len(sizes)//2],"features",len(features),flush=True)
 write("index-v2.js","window.receiveDepthIndex("+dump(manifest)+");")
 write("manifest.js","window.marineManifest="+dump(manifest)+";")
 # Public OSM fishing features; spatially bounded regional queries with alternate endpoints.
 import concurrent.futures
+import re
 regions=[("北海道",41,139,46,146),("東北",37,138,41,142),("関東・中部",34,136,37,142),("北陸・近畿",33,134,37,138),("中国・四国",32,130,36,135),("九州",29,128,34,132),("沖縄・離島",24,122,29,132)]
 endpoints=["https://overpass.private.coffee/api/interpreter"]
 def region_query(region):
@@ -73,12 +92,12 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
             if t.get("shop") or t.get("office") or t.get("club") or t.get("craft"):continue
             # Exclude indoor tackle venues and clubs; only retain explicitly tagged fishing places.
             name=t.get("name:ja") or t.get("name") or "釣り場（名称未登録）"
-            points.append({"name":name[:150],"lat":p["lat"],"lon":p["lon"],"url":f"https://www.openstreetmap.org/{e['type']}/{e['id']}","kind":"osm","note":"OSMの釣り関連タグ。代表点・釣り可否は現地確認。"})
+            points.append({"name":name[:150],"lat":p["lat"],"lon":p["lon"],"url":f"https://www.openstreetmap.org/{e['type']}/{e['id']}","kind":"osm","aliases":t.get("alt_name","").split(";") if t.get("alt_name") else [],"note":"OSMの釣り関連タグ。代表点・釣り可否は現地確認。"})
 error="取得できない地域："+ "、".join(errors) if errors else None
 # Separate port locations from documented fishing spots, using existing MSIL export.
 try:
     pd=get(base+"ports.geojson")
-    print("PORT_SCHEMA",str(pd["features"][0])[:1500],flush=True)
+    print("PORT_RAW",len(pd["features"]),flush=True)
     seenports=set();num=0
     for f in pd["features"]:
         g=f.get("geometry") or {};t=f.get("properties") or {}
@@ -90,10 +109,17 @@ try:
         k=(name,round(lat,5),round(lon,5))
         if k in seenports:continue
         seenports.add(k)
-        points.append({"name":name,"lat":lat,"lon":lon,"url":"https://www.msil.go.jp/","kind":"portcandidate","note":"海しる由来の港の代表地点（2025年取得）。釣り可能か未確認。釣り場ピンとは区別。"})
+        address=str(t.get("所在地") or "")
+        prefecture=re.match(r"北海道|東京都|京都府|大阪府|.{2,3}?県",address)
+        points.append({"prefecture":prefecture[0] if prefecture else None,
+                       "address":address,"sourceYear":t.get("データ年度"),
+                       "sources":[base+"ports.geojson","https://www.msil.go.jp/"],
+                       "name":name,"lat":lat,"lon":lon,"url":"https://www.msil.go.jp/","kind":"portcandidate","note":"海しる由来の港の代表地点（2025年取得）。釣り可能か未確認。釣り場ピンとは区別。"})
         num+=1
     print("PORT_CANDIDATES",num,flush=True)
-except Exception as e:print("PORT_ERROR",repr(e),flush=True)
+    if not num:raise ValueError("Missing port data")
+except Exception as e:
+    raise RuntimeError("Port data unavailable") from e
 # Licensed fishing-facility importer; keep source failures explicit.
 try:
     from collect_fishing_facilities import collect
@@ -105,6 +131,45 @@ except Exception as exc:
     print("FACILITY_IMPORT_FAILED",repr(exc),flush=True)
     error=(error+" / " if error else "")+"追加釣り施設の取得失敗"
 if not points:raise RuntimeError("No locations retrieved; keeping last deployed data")
+from collect_fishing_facilities import norm, metres
+fixed=json.loads(pathlib.Path("index.html").read_text(encoding="utf-8").split("const spots=",1)[1].split("; const $",1)[0])
+def names(row):
+    return {norm(n) for n in [row["name"],*row.get("aliases",[])] if n}
+
+def nearby_match(a,b):
+    # Flag ambiguous matches for review. Never collapse different piers by proximity.
+    if not names(a).intersection(names(b)) or metres(a,b)>200:
+        return False
+    return not (a.get("structureId") and b.get("structureId") and a["structureId"]!=b["structureId"])
+
+grid=collections.defaultdict(list)
+review=[]
+for i,row in enumerate(fixed+points):
+    port=row["kind"]=="portcandidate"
+    row.setdefault("id",f"fixed-{i}" if i<len(fixed) else
+                   f'port-{row["name"]}-{row["lon"]}-{row["lat"]}' if port else row["url"])
+    row.setdefault("sources",list(dict.fromkeys(filter(None,[row["url"],row.get("anglers")]))))
+    row.setdefault("aliases",[])
+    row.setdefault("prefecture",None)
+    row.setdefault("municipality",None)
+    row.setdefault("checkedAt",None)
+    row.setdefault("coordinateBasis","港湾代表点" if port else row["note"] if i>=len(fixed) else "既存登録座標")
+    row.setdefault("coordinateStatus","pending")
+    x,y=math.floor(row["lon"]*100),math.floor(row["lat"]*100)
+    for dx in (-1,0,1):
+        for dy in (-1,0,1):
+            for other in grid.get((x+dx,y+dy),[]):
+                if nearby_match(row,other):
+                    review.append([row["id"],other["id"]])
+    grid[x,y].append(row)
+print("REVIEW_PAIRS",len(review),flush=True)
+pathlib.Path("location-review.json").write_text(dump({"rows":fixed+points,"pairs":review}),encoding="utf-8")
+tiles=collections.defaultdict(list)
+for row in points:
+    tiles[f'{math.floor(row["lon"])}_{math.floor(row["lat"])}'].append(row)
+for key,rows in tiles.items():
+    write(f"points-{key}.js","window.receivePointCell("+dump(key)+","+dump(rows)+");")
+write("point-index.js","window.receivePointIndex("+dump({"cells":sorted(tiles),"error":error})+");")
 print("OSM_COUNT",sum(p["kind"]=="osm" for p in points),flush=True)
 write("points-v2.js","window.receiveFishingPoints("+dump({"points":points,"error":error})+");")
 print("POINTS_COUNT",len(points),flush=True)

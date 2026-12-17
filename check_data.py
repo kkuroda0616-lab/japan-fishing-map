@@ -1,0 +1,44 @@
+"""Check generated map data from the directory used to run build_depth.py."""
+import json
+import math
+from pathlib import Path
+
+root = Path("public")
+
+
+def arguments(filename, callback):
+    script = (root / filename).read_text(encoding="utf-8")
+    prefix = f"window.{callback}("
+    assert script.startswith(prefix) and script.endswith(");"), filename
+    return json.loads("[" + script[len(prefix):-2] + "]")
+
+
+index, = arguments("point-index.js", "receivePointIndex")
+legacy, = arguments("points-v2.js", "receiveFishingPoints")
+points = []
+for key in index["cells"]:
+    cell, rows = arguments(f"points-{key}.js", "receivePointCell")
+    assert cell == key
+    for row in rows:
+        assert key == f'{math.floor(row["lon"])}_{math.floor(row["lat"])}'
+        assert row["sources"] and row["coordinateBasis"]
+        if row["kind"] == "portcandidate":
+            assert row["coordinateStatus"] == "pending"
+    points.extend(rows)
+assert points and len({p["id"] for p in points}) == len(points)
+assert sorted(points,key=lambda p:p["id"]) == sorted(legacy["points"],key=lambda p:p["id"])
+print(len(points), "points in", len(index["cells"]), "cells")
+depths, = arguments("index-v2.js", "receiveDepthIndex")
+assert {"20","50","100"} <= depths.keys()
+for depth, meta in depths.items():
+    assert meta["cells"] and meta["features"] > 0
+    if depth == "10":
+        assert meta["surveyYear"] and meta["sourceLabel"] and meta["licenseUrl"]
+    for key in meta["cells"]:
+        d, cell, geom = arguments(f"d2-{depth}-{key}.js", "receiveDepthCell")
+        assert str(d) == depth and cell == key
+        assert geom["type"] == "MultiLineString" and geom["coordinates"]
+        assert all(len(line) >= 2 for line in geom["coordinates"])
+    print(depth, "m", len(meta["cells"]), "cells")
+if index["error"]:
+    print("Source coverage incomplete:", index["error"])

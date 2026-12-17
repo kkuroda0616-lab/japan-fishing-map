@@ -71,8 +71,9 @@ def collect(existing):
             lat,lon=map(float,match.groups())
             if not (24<=lat<=46 and 122<=lon<=146):raise ValueError("outside Japan bounding box")
             p={"name":name,"lat":lat,"lon":lon,"kind":"facility","status":"unknown","url":url,"note":"OSM由来の釣り施設掲載座標（またいこう・ODbL）。施設代表点であり、釣り座・営業状況・立入規制は未確認。"}
-            if any((norm(p["name"])==norm(q["name"]) and metres(p,q)<1000) or metres(p,q)<30 or (metres(p,q)<150 and (norm(p["name"]) in norm(q["name"]) or norm(q["name"]) in norm(p["name"]))) for q in existing+result if q.get("kind")!="portcandidate"):
-                duplicate+=1;continue
+            if any(url == q.get("url") for q in existing+result):
+                duplicate+=1
+                continue
             result.append(p)
         except Exception as e:held+=1;print("ARCHIVE_SPOT_HOLD",url,str(e),flush=True)
         if i%20==19:print("ARCHIVE_PROGRESS",i+1,len(result),duplicate,held,flush=True)
