@@ -13,7 +13,8 @@ class NationalReview(unittest.TestCase):
             rows={r['出典ID']:r for r in csv.DictReader(f)}
         self.assertEqual(len(rows),2631)
         points=list(reference_points())
-        self.assertGreaterEqual(len(points),2076)
+        self.assertEqual(len(points),2350)
+        self.assertEqual(sum(bool(p.get('unconfirmedWater')) for p in points),237)
         self.assertEqual(len(points),len({p['id'] for p in points}))
         for p in points:
             r=rows[p['id'].removeprefix('coast-')]

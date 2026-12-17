@@ -194,6 +194,9 @@ if reviews.exists():
     points=integrate(fixed,points,json.loads(reviews.read_text(encoding="utf-8")))
 points=exclude_closed(points,json.loads(pathlib.Path("closed-facilities.json").read_text(encoding="utf-8")))
 if "--baseline" not in sys.argv:
+    if use_snapshot:
+        from registry import consolidate
+        points=consolidate(points)
     from coastal import reference_points
     points.extend(reference_points())
     from port_catches import CONFIRMED
@@ -201,6 +204,9 @@ if "--baseline" not in sys.argv:
     for point in points:
         if point['kind']=='portcandidate' and point['id'] in CONFIRMED:
             point['fishingFacility']=facilities[CONFIRMED[point['id']]]
+if "--baseline" not in sys.argv and use_snapshot:
+    from registry import ledger
+    write("ledger.js","window.receiveLedger("+dump(ledger(fixed+points))+");")
 for row in fixed+points:
     x,y=math.floor(row["lon"]*100),math.floor(row["lat"]*100)
     for dx in (-1,0,1):

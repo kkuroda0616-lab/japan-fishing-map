@@ -12,9 +12,8 @@ def reference_points(path=Path("archive-review.csv")):
         for row in csv.DictReader(f):
             if row["照合結果"]!="地形のみ" or row["分類"] not in ("海岸・浜","磯・岬"):
                 continue
-            if (float(row["駐車場概算m"] or 100)<=3
-                    or re.search("禁止|不明|立入|駐車",row["名称"])):
-                continue
+            hold=(float(row["駐車場概算m"] or 100)<=3
+                    or re.search("禁止|不明|立入|駐車",row["名称"]))
             key=row["出典ID"]
             if not re.fullmatch("[a-f0-9]{10}",key) or key in seen:
                 raise ValueError(key)
@@ -33,14 +32,14 @@ def reference_points(path=Path("archive-review.csv")):
                 if ((check.get('lat'),check.get('lon'))!=(lat,lon)
                         or near.get('incomplete') or not 0<=distance<=40
                         or near.get('building',{}).get('metres',999)<=2):
-                    continue
+                    hold=True
                 source="国土地理院ベクトルタイル提供実験の海岸線"
                 links.append(f"https://maps.gsi.go.jp/vector/#16/{lat}/{lon}/")
-            yield dict(id="coast-"+key,kind="coastal",name=row["名称"],aliases=[],
+            yield dict(unconfirmedWater=bool(hold),id="coast-"+key,kind="coastal",name=row["名称"],aliases=[],
                        lat=lat,lon=lon,prefecture=row["都道府県"],municipality=None,
                        status="unknown",coordinateStatus="pending",checkedAt=None,
-                       coordinateBasis="またいこうの地形代表点。"+source+"まで約"+str(distance)+"m。",
-                       note=row["分類"]+"の参考位置。釣り・立入可否、アクセス、安全性は未確認。釣り座を示すものではありません。",
+                       coordinateBasis="出典座標。水際未確認。" if hold else "またいこうの地形代表点。"+source+"まで約"+str(distance)+"m。",
+                       note=("水際未確認。位置は概略です。" if hold else "")+row["分類"]+"の参考位置。釣り・立入可否、アクセス、安全性は未確認。釣り座を示すものではありません。",
                        url=url,sources=links)
 
 

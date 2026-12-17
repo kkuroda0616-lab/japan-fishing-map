@@ -50,3 +50,14 @@ assert {p["id"] for p in verified} == {
     p["id"] for p in points if p["coordinateStatus"] == "verified"
 }
 print(len(verified), "verified additional locations")
+
+from registry import MERGES
+(records, links), = arguments('ledger.js','receiveLedger')
+assert len(records)==len({r[0] for r in records})==4815
+targets={r[0]:r[8] for r in records}
+assert not set(MERGES).intersection(p['id'] for p in points)
+assert not set(MERGES).intersection(targets.values())
+for old,new in MERGES.items():
+    assert targets[old]==targets[new]==new
+    assert old in links[new]['sources'] and links[new]['coordinateStatus']=='pending'
+print(len(records),'ledger entries')
