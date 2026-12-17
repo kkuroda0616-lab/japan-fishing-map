@@ -155,6 +155,12 @@ for i,row in enumerate(fixed+points):
     row.setdefault("checkedAt",None)
     row.setdefault("coordinateBasis","港湾代表点" if port else row["note"] if i>=len(fixed) else "既存登録座標")
     row.setdefault("coordinateStatus","pending")
+# Optional curator file, separate from the generated review queue.
+from reviewed import integrate
+reviews=pathlib.Path("verified-spots.json")
+if reviews.exists():
+    points=integrate(fixed,points,json.loads(reviews.read_text(encoding="utf-8")))
+for row in fixed+points:
     x,y=math.floor(row["lon"]*100),math.floor(row["lat"]*100)
     for dx in (-1,0,1):
         for dy in (-1,0,1):
@@ -169,7 +175,9 @@ for row in points:
     tiles[f'{math.floor(row["lon"])}_{math.floor(row["lat"])}'].append(row)
 for key,rows in tiles.items():
     write(f"points-{key}.js","window.receivePointCell("+dump(key)+","+dump(rows)+");")
-write("point-index.js","window.receivePointIndex("+dump({"cells":sorted(tiles),"error":error})+");")
+verified=[row for row in points if row["coordinateStatus"]=="verified"]
+write("verified-search.js","window.receiveVerifiedSearch("+dump(verified)+");")
+write("point-index.js","window.receivePointIndex("+dump({"cells":sorted(tiles),"error":error,"verified":len(verified)})+");")
 print("OSM_COUNT",sum(p["kind"]=="osm" for p in points),flush=True)
 write("points-v2.js","window.receiveFishingPoints("+dump({"points":points,"error":error})+");")
 print("POINTS_COUNT",len(points),flush=True)

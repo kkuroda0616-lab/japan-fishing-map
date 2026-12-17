@@ -42,3 +42,11 @@ for depth, meta in depths.items():
     print(depth, "m", len(meta["cells"]), "cells")
 if index["error"]:
     print("Source coverage incomplete:", index["error"])
+
+verified, = arguments("verified-search.js", "receiveVerifiedSearch")
+assert len(verified) == index["verified"]
+assert all(p["kind"] not in {"portcandidate", "shop"} for p in verified)
+assert {p["id"] for p in verified} == {
+    p["id"] for p in points if p["coordinateStatus"] == "verified"
+}
+print(len(verified), "verified additional locations")
