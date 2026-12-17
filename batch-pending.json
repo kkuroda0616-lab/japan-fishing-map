@@ -257,6 +257,24 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-cf419315-b3e6-4c4e-8219-e7eea9cedbf0",
+  "name": "山の神釣堀センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=cf419315-b3e6-4c4e-8219-e7eea9cedbf0",
+  "sources": [
+   "https://explore.overturemaps.org/?id=cf419315-b3e6-4c4e-8219-e7eea9cedbf0",
+   "https://maps.gsi.go.jp/vector/#16/33.07847638/130.81193085/"
+  ],
+  "aliases": [],
+  "lat": 33.07847638,
+  "lon": 130.81193085,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約9 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-8d99f55f-ec97-4cf4-a19f-39511b36b70a",
   "name": "上津江フィッシングパーク",
   "kind": "facility",
@@ -275,6 +293,24 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-df2c35b4-a70e-4c8c-9ba4-c6403d4013b5",
+  "name": "地蔵原釣り堀センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=df2c35b4-a70e-4c8c-9ba4-c6403d4013b5",
+  "sources": [
+   "https://explore.overturemaps.org/?id=df2c35b4-a70e-4c8c-9ba4-c6403d4013b5",
+   "https://maps.gsi.go.jp/vector/#16/33.15556502/131.18351855/"
+  ],
+  "aliases": [],
+  "lat": 33.15556502,
+  "lon": 131.18351855,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約10 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-9dfb484e-9e17-4e6c-967c-30745d8d12b1",
   "name": "木郷滝自然つりセンター",
   "kind": "facility",
@@ -291,6 +327,25 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-a69f42cc-afbd-4f2e-a186-cac87338dcfc",
+  "name": "九重フィッシングリゾート",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a69f42cc-afbd-4f2e-a186-cac87338dcfc",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a69f42cc-afbd-4f2e-a186-cac87338dcfc",
+   "https://www.openstreetmap.org/way/59960196",
+   "https://maps.gsi.go.jp/vector/#16/33.18208490916986/131.21626450790947/"
+  ],
+  "aliases": [],
+  "lat": 33.18208490916986,
+  "lon": 131.21626450790947,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約22 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-cfce25ad-f9e6-4375-bbbe-8f2e2077db08",
@@ -366,6 +421,42 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-66ca218f-ae72-4293-97b7-994f33409a56",
+  "name": "にじます 釣り堀（美祢市養鱒場）",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=66ca218f-ae72-4293-97b7-994f33409a56",
+  "sources": [
+   "https://explore.overturemaps.org/?id=66ca218f-ae72-4293-97b7-994f33409a56",
+   "https://maps.gsi.go.jp/vector/#16/34.25459664/131.24682842/"
+  ],
+  "aliases": [],
+  "lat": 34.25459664,
+  "lon": 131.24682842,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約0 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-41fc01ea-c567-4744-80f6-496903963687",
+  "name": "つり堀ヤマメ村",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=41fc01ea-c567-4744-80f6-496903963687",
+  "sources": [
+   "https://explore.overturemaps.org/?id=41fc01ea-c567-4744-80f6-496903963687",
+   "https://maps.gsi.go.jp/vector/#16/34.09733246516524/131.06847263847655/"
+  ],
+  "aliases": [],
+  "lat": 34.09733246516524,
+  "lon": 131.06847263847655,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約33 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-e716a96d-c691-4a20-8c35-18e03e5ca489",
   "name": "ファミリーランド鹿野つりぼりセンター",
   "kind": "facility",
@@ -382,6 +473,44 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-adfd7849-e140-4e2e-8a0b-af0dfba318e7",
+  "name": "海上釣り堀 海遊",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=adfd7849-e140-4e2e-8a0b-af0dfba318e7",
+  "sources": [
+   "https://explore.overturemaps.org/?id=adfd7849-e140-4e2e-8a0b-af0dfba318e7",
+   "https://www.openstreetmap.org/way/335232827",
+   "https://maps.gsi.go.jp/vector/#16/34.19553641/132.30328814/"
+  ],
+  "aliases": [],
+  "lat": 34.19553641,
+  "lon": 132.30328814,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約0 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-608740aa-c2c7-4167-8c2f-50f7db2d857c",
+  "name": "釣り堀にしむら",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=608740aa-c2c7-4167-8c2f-50f7db2d857c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=608740aa-c2c7-4167-8c2f-50f7db2d857c",
+   "https://www.openstreetmap.org/way/60375083",
+   "https://maps.gsi.go.jp/vector/#16/34.4529193016/132.099237009/"
+  ],
+  "aliases": [],
+  "lat": 34.4529193016,
+  "lon": 132.099237009,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約4 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-23c6860b-7db0-444d-af0b-33d2f345e9ed",
@@ -418,6 +547,24 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-ff53f22b-396c-4e90-8cdb-723551ea8814",
+  "name": "南原峡国際釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=ff53f22b-396c-4e90-8cdb-723551ea8814",
+  "sources": [
+   "https://explore.overturemaps.org/?id=ff53f22b-396c-4e90-8cdb-723551ea8814",
+   "https://maps.gsi.go.jp/vector/#16/34.57520515/132.51811008/"
+  ],
+  "aliases": [],
+  "lat": 34.57520515,
+  "lon": 132.51811008,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約12 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-1d15d732-f316-4149-b831-2d0f9617fe40",
@@ -765,6 +912,25 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-64f25fc9-9280-471c-b9ab-51b5107e32b8",
+  "name": "中央緑地横釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=64f25fc9-9280-471c-b9ab-51b5107e32b8",
+  "sources": [
+   "https://explore.overturemaps.org/?id=64f25fc9-9280-471c-b9ab-51b5107e32b8",
+   "https://www.openstreetmap.org/way/684266584",
+   "https://maps.gsi.go.jp/vector/#16/34.5116876375094/135.39962716295935/"
+  ],
+  "aliases": [],
+  "lat": 34.5116876375094,
+  "lon": 135.39962716295935,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約1 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-ee275c57-982f-439e-b915-a7839fd2b732",
   "name": "築港(釣り場)",
   "kind": "facility",
@@ -946,6 +1112,24 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-4ed97555-ddee-478f-a0a2-3292fa3b629d",
+  "name": "内瀬釣りセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4ed97555-ddee-478f-a0a2-3292fa3b629d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4ed97555-ddee-478f-a0a2-3292fa3b629d",
+   "https://maps.gsi.go.jp/vector/#16/34.33353382023177/136.720915277543/"
+  ],
+  "aliases": [],
+  "lat": 34.33353382023177,
+  "lon": 136.720915277543,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約0 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-4254692b-b5e0-4f38-8c0d-909be950db8e",
   "name": "登茂山フィッシングパーク",
   "kind": "facility",
@@ -1071,6 +1255,25 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-f9ff3821-9479-4cde-9aef-c405ed7208d9",
+  "name": "つり堀阪本池",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=f9ff3821-9479-4cde-9aef-c405ed7208d9",
+  "sources": [
+   "https://explore.overturemaps.org/?id=f9ff3821-9479-4cde-9aef-c405ed7208d9",
+   "https://www.openstreetmap.org/way/82722200",
+   "https://maps.gsi.go.jp/vector/#16/34.79820547/135.65668659/"
+  ],
+  "aliases": [],
+  "lat": 34.79820547,
+  "lon": 135.65668659,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約1 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-1ebc9858-b28a-4cfb-a13e-a843ac84a1d6",
@@ -1271,6 +1474,25 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-97068136-1988-4eec-b478-6c7259de66f9",
+  "name": "ザリガニ釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=97068136-1988-4eec-b478-6c7259de66f9",
+  "sources": [
+   "https://explore.overturemaps.org/?id=97068136-1988-4eec-b478-6c7259de66f9",
+   "https://www.openstreetmap.org/way/548645252",
+   "https://maps.gsi.go.jp/vector/#16/34.855681/136.184805/"
+  ],
+  "aliases": [],
+  "lat": 34.855681,
+  "lon": 136.184805,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約3 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-3293eea4-3487-4ed7-b491-7882aad83f42",
   "name": "新舞子マリンパーク 魚釣り施設",
   "kind": "facility",
@@ -1362,6 +1584,43 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-f460718f-cb98-4818-991d-88374d48da91",
+  "name": "根尾川管理釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=f460718f-cb98-4818-991d-88374d48da91",
+  "sources": [
+   "https://explore.overturemaps.org/?id=f460718f-cb98-4818-991d-88374d48da91",
+   "https://www.openstreetmap.org/way/58631868",
+   "https://maps.gsi.go.jp/vector/#16/35.52017581/136.64070871/"
+  ],
+  "aliases": [],
+  "lat": 35.52017581,
+  "lon": 136.64070871,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約10 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-bbf1a5d4-f594-4094-8c89-3d38ac94c878",
+  "name": "東海つりぼり",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=bbf1a5d4-f594-4094-8c89-3d38ac94c878",
+  "sources": [
+   "https://explore.overturemaps.org/?id=bbf1a5d4-f594-4094-8c89-3d38ac94c878",
+   "https://maps.gsi.go.jp/vector/#16/35.38583787/136.61971719/"
+  ],
+  "aliases": [],
+  "lat": 35.38583787,
+  "lon": 136.61971719,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約11 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-9c6c3efa-fdeb-4121-8e6c-046a33a301e7",
   "name": "木曽川管理釣り場",
   "kind": "facility",
@@ -1450,6 +1709,42 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-1f6b735d-b119-4fe3-b5df-c6c05c8d2abc",
+  "name": "浜名湖海釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=1f6b735d-b119-4fe3-b5df-c6c05c8d2abc",
+  "sources": [
+   "https://explore.overturemaps.org/?id=1f6b735d-b119-4fe3-b5df-c6c05c8d2abc",
+   "https://maps.gsi.go.jp/vector/#16/34.68186990861508/137.59082136614754/"
+  ],
+  "aliases": [],
+  "lat": 34.68186990861508,
+  "lon": 137.59082136614754,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約0 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-1433741d-4fb5-4512-891e-af43677f7db1",
+  "name": "弁天海釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=1433741d-4fb5-4512-891e-af43677f7db1",
+  "sources": [
+   "https://explore.overturemaps.org/?id=1433741d-4fb5-4512-891e-af43677f7db1",
+   "https://maps.gsi.go.jp/vector/#16/34.6808278/137.6542237/"
+  ],
+  "aliases": [],
+  "lat": 34.6808278,
+  "lon": 137.6542237,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約18 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-69227c99-2092-41e8-9999-47a2f88aea2a",
@@ -1613,24 +1908,6 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
- },
- {
-  "id": "overture-d4dfaa68-e93c-4460-a208-dce7b7e23dd4",
-  "name": "中伊豆フィッシュファーム マス釣り場",
-  "kind": "facility",
-  "url": "https://explore.overturemaps.org/?id=d4dfaa68-e93c-4460-a208-dce7b7e23dd4",
-  "sources": [
-   "https://explore.overturemaps.org/?id=d4dfaa68-e93c-4460-a208-dce7b7e23dd4",
-   "https://www.openstreetmap.org/way/1220268613"
-  ],
-  "aliases": [],
-  "lat": 34.93723866,
-  "lon": 138.99652228,
-  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
-  "coordinateStatus": "pending",
-  "status": "unknown",
-  "checkedAt": null,
-  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
   "id": "overture-feabed59-76b2-4c4f-8b8f-fb92aee1a164",
@@ -1813,6 +2090,25 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-4de78cdf-671b-415a-b09c-ed091abc23a5",
+  "name": "須川フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4de78cdf-671b-415a-b09c-ed091abc23a5",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4de78cdf-671b-415a-b09c-ed091abc23a5",
+   "https://www.openstreetmap.org/way/59325968",
+   "https://maps.gsi.go.jp/vector/#16/35.3561573/138.97028977/"
+  ],
+  "aliases": [],
+  "lat": 35.3561573,
+  "lon": 138.97028977,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約26 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-249142ba-6900-436d-b86b-1dd9e48a47e3",
   "name": "海辺つり公園",
   "kind": "facility",
@@ -1831,6 +2127,25 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
  },
  {
+  "id": "overture-cf8b7ab3-5fa6-40e9-8d6f-02fddb0ee96c",
+  "name": "磯源フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=cf8b7ab3-5fa6-40e9-8d6f-02fddb0ee96c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=cf8b7ab3-5fa6-40e9-8d6f-02fddb0ee96c",
+   "https://www.openstreetmap.org/way/60617252",
+   "https://maps.gsi.go.jp/vector/#16/35.27160133/139.99385357/"
+  ],
+  "aliases": [],
+  "lat": 35.27160133,
+  "lon": 139.99385357,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約34 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-5d46de02-b96d-457f-af85-904588a19f2a",
   "name": "下洲港 (釣り場)",
   "kind": "facility",
@@ -1847,6 +2162,24 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-4fe768a6-5cb4-40be-bea5-dfcb5272e8fe",
+  "name": "水上テラスとつり広場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4fe768a6-5cb4-40be-bea5-dfcb5272e8fe",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4fe768a6-5cb4-40be-bea5-dfcb5272e8fe",
+   "https://maps.gsi.go.jp/vector/#16/35.3376029/140.14778405/"
+  ],
+  "aliases": [],
+  "lat": 35.3376029,
+  "lon": 140.14778405,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約33 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-60a81e14-8679-496d-8c18-c5b21e33fa35",
@@ -2048,6 +2381,25 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-c1bc7e70-c73c-44d3-8b6f-297a42262220",
+  "name": "嵐山つり堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c1bc7e70-c73c-44d3-8b6f-297a42262220",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c1bc7e70-c73c-44d3-8b6f-297a42262220",
+   "https://www.openstreetmap.org/way/60657878",
+   "https://maps.gsi.go.jp/vector/#16/35.61425085/138.7026037/"
+  ],
+  "aliases": [],
+  "lat": 35.61425085,
+  "lon": 138.7026037,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約11 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-84e5325c-4832-4675-9cb0-1bcc0d340c89",
   "name": "桂川フライルアー釣場",
   "kind": "facility",
@@ -2064,6 +2416,24 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-9f2769d6-e825-4a85-a23c-864ef9262d84",
+  "name": "狩川渓谷 鱒釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=9f2769d6-e825-4a85-a23c-864ef9262d84",
+  "sources": [
+   "https://explore.overturemaps.org/?id=9f2769d6-e825-4a85-a23c-864ef9262d84",
+   "https://maps.gsi.go.jp/vector/#16/35.65152045/139.44175485/"
+  ],
+  "aliases": [],
+  "lat": 35.65152045,
+  "lon": 139.44175485,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約32 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-ae0aa95a-43f0-4acb-a761-88a7449e65b1",
@@ -2120,6 +2490,25 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
  },
  {
+  "id": "overture-65f27c16-a78a-4f99-ae42-7edb8010b73c",
+  "name": "品川フィッシングガーデン",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=65f27c16-a78a-4f99-ae42-7edb8010b73c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=65f27c16-a78a-4f99-ae42-7edb8010b73c",
+   "https://www.openstreetmap.org/way/326620563",
+   "https://maps.gsi.go.jp/vector/#16/35.63043143710343/139.73574619726926/"
+  ],
+  "aliases": [],
+  "lat": 35.63043143710343,
+  "lon": 139.73574619726926,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約3 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-dc1ccd82-bfbe-4bde-ae42-ef60b7e1e467",
   "name": "つりぼり衆楽園",
   "kind": "facility",
@@ -2172,6 +2561,24 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-d69bd177-ac22-4462-8c6f-886b5a91d932",
+  "name": "清川釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=d69bd177-ac22-4462-8c6f-886b5a91d932",
+  "sources": [
+   "https://explore.overturemaps.org/?id=d69bd177-ac22-4462-8c6f-886b5a91d932",
+   "https://maps.gsi.go.jp/vector/#16/35.76094803484669/138.5368240459889/"
+  ],
+  "aliases": [],
+  "lat": 35.76094803484669,
+  "lon": 138.5368240459889,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約24 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-262e62c5-19de-4d4b-b946-a087763a1fa4",
@@ -2264,6 +2671,24 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
  },
  {
+  "id": "overture-f10fde68-d5a3-4de9-b039-de87c2973b97",
+  "name": "多摩湖駅前フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=f10fde68-d5a3-4de9-b039-de87c2973b97",
+  "sources": [
+   "https://explore.overturemaps.org/?id=f10fde68-d5a3-4de9-b039-de87c2973b97",
+   "https://maps.gsi.go.jp/vector/#16/35.76899117/139.44392322/"
+  ],
+  "aliases": [],
+  "lat": 35.76899117,
+  "lon": 139.44392322,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約8 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-35667845-45e8-4654-9b7f-8c27e29385d8",
   "name": "弁天フィッシングセンター",
   "kind": "facility",
@@ -2280,6 +2705,80 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-57999e79-17a2-4633-a834-b1fec6a3cfb4",
+  "name": "つりぼりや",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=57999e79-17a2-4633-a834-b1fec6a3cfb4",
+  "sources": [
+   "https://explore.overturemaps.org/?id=57999e79-17a2-4633-a834-b1fec6a3cfb4",
+   "https://www.openstreetmap.org/way/58629041",
+   "https://maps.gsi.go.jp/vector/#16/35.85590529/137.02903378/"
+  ],
+  "aliases": [],
+  "lat": 35.85590529,
+  "lon": 137.02903378,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約11 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-3d11c18e-3836-4484-8e10-bb871f2b8a9d",
+  "name": "みやざわこフィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=3d11c18e-3836-4484-8e10-bb871f2b8a9d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=3d11c18e-3836-4484-8e10-bb871f2b8a9d",
+   "https://maps.gsi.go.jp/vector/#16/35.872733075374/139.33121792603/"
+  ],
+  "aliases": [],
+  "lat": 35.872733075374,
+  "lon": 139.33121792603,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約31 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-895fa264-3f3c-4a4c-bd87-668e0beb8ab7",
+  "name": "丹波山村営つり場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=895fa264-3f3c-4a4c-bd87-668e0beb8ab7",
+  "sources": [
+   "https://explore.overturemaps.org/?id=895fa264-3f3c-4a4c-bd87-668e0beb8ab7",
+   "https://maps.gsi.go.jp/vector/#16/35.79087106/138.91501619/"
+  ],
+  "aliases": [],
+  "lat": 35.79087106,
+  "lon": 138.91501619,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約15 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-07ba68d6-9329-4af3-a6bf-f3599ce5ea23",
+  "name": "徳和観光釣センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=07ba68d6-9329-4af3-a6bf-f3599ce5ea23",
+  "sources": [
+   "https://explore.overturemaps.org/?id=07ba68d6-9329-4af3-a6bf-f3599ce5ea23",
+   "https://www.openstreetmap.org/way/60654198",
+   "https://maps.gsi.go.jp/vector/#16/35.79441079/138.72178693/"
+  ],
+  "aliases": [],
+  "lat": 35.79441079,
+  "lon": 138.72178693,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約12 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-868cac06-36e0-4569-8d15-9560b232715a",
@@ -2318,6 +2817,25 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
  },
  {
+  "id": "overture-0aba0bf0-92e6-45a3-b5c8-66e35bafacf3",
+  "name": "浮間つり堀公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=0aba0bf0-92e6-45a3-b5c8-66e35bafacf3",
+  "sources": [
+   "https://explore.overturemaps.org/?id=0aba0bf0-92e6-45a3-b5c8-66e35bafacf3",
+   "https://www.openstreetmap.org/way/27562357",
+   "https://maps.gsi.go.jp/vector/#16/35.78382328/139.69414379/"
+  ],
+  "aliases": [],
+  "lat": 35.78382328,
+  "lon": 139.69414379,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約3 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-117ffdbe-2ff3-4ef0-a3d1-0ac60425c922",
   "name": "氷川つり堀公園",
   "kind": "facility",
@@ -2334,6 +2852,24 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-0fd5638d-fbdc-4dde-ba43-5c6106fb7355",
+  "name": "奈川フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=0fd5638d-fbdc-4dde-ba43-5c6106fb7355",
+  "sources": [
+   "https://explore.overturemaps.org/?id=0fd5638d-fbdc-4dde-ba43-5c6106fb7355",
+   "https://maps.gsi.go.jp/vector/#16/36.04639557/137.70302571/"
+  ],
+  "aliases": [],
+  "lat": 36.04639557,
+  "lon": 137.70302571,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約17 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-f161c32c-f151-41fe-b663-39b7d8bc064f",
@@ -2354,6 +2890,24 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
  },
  {
+  "id": "overture-eacd9037-15e8-4b97-950c-330ceac95a40",
+  "name": "吉野観光 つりぼり",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=eacd9037-15e8-4b97-950c-330ceac95a40",
+  "sources": [
+   "https://explore.overturemaps.org/?id=eacd9037-15e8-4b97-950c-330ceac95a40",
+   "https://maps.gsi.go.jp/vector/#16/36.360668172162/136.62379131665/"
+  ],
+  "aliases": [],
+  "lat": 36.360668172162,
+  "lon": 136.62379131665,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約17 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-916ad6b4-d1be-4481-b8d6-ef7f4c000ce0",
   "name": "美ヶ原フィッシングランド大道",
   "kind": "facility",
@@ -2370,6 +2924,43 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-32e77570-0830-47f3-a6ab-02d9c731cc6f",
+  "name": "釜無川釣堀センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=32e77570-0830-47f3-a6ab-02d9c731cc6f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=32e77570-0830-47f3-a6ab-02d9c731cc6f",
+   "https://www.openstreetmap.org/way/60652688",
+   "https://maps.gsi.go.jp/vector/#16/35.88304482080479/138.23788287497402/"
+  ],
+  "aliases": [],
+  "lat": 35.88304482080479,
+  "lon": 138.23788287497402,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約4 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-2aef4148-282c-4d7e-b9d1-c6ac53848a5e",
+  "name": "渓流釣り場高林養魚場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=2aef4148-282c-4d7e-b9d1-c6ac53848a5e",
+  "sources": [
+   "https://explore.overturemaps.org/?id=2aef4148-282c-4d7e-b9d1-c6ac53848a5e",
+   "https://maps.gsi.go.jp/vector/#16/36.054624/138.262124/"
+  ],
+  "aliases": [],
+  "lat": 36.054624,
+  "lon": 138.262124,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約4 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-5271e11c-6527-418b-aa00-fa49e39e6d47",
@@ -2406,6 +2997,24 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c7d6e8ef-b69f-4dc2-9bd0-ee36957f32a2",
+  "name": "安曇野フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c7d6e8ef-b69f-4dc2-9bd0-ee36957f32a2",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c7d6e8ef-b69f-4dc2-9bd0-ee36957f32a2",
+   "https://maps.gsi.go.jp/vector/#16/36.3377907314/137.90693949/"
+  ],
+  "aliases": [],
+  "lat": 36.3377907314,
+  "lon": 137.90693949,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約18 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-f406e271-7778-4c6c-8b69-c6eb57705fb8",
@@ -2498,6 +3107,25 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-dc2f0f12-01bf-4e6a-b790-1bd912def32f",
+  "name": "フィッシングランドはなおか",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=dc2f0f12-01bf-4e6a-b790-1bd912def32f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=dc2f0f12-01bf-4e6a-b790-1bd912def32f",
+   "https://www.openstreetmap.org/way/60249650",
+   "https://maps.gsi.go.jp/vector/#16/36.78614593/138.18134028/"
+  ],
+  "aliases": [],
+  "lat": 36.78614593,
+  "lon": 138.18134028,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約13 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-0214c2c5-f989-4c5a-9ff9-89076db60c6d",
   "name": "北志賀フィッシングパーク清流の里",
   "kind": "facility",
@@ -2568,6 +3196,42 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-527cadc4-4ff4-49eb-8b19-ae90f764448a",
+  "name": "刈米マスつり場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=527cadc4-4ff4-49eb-8b19-ae90f764448a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=527cadc4-4ff4-49eb-8b19-ae90f764448a",
+   "https://maps.gsi.go.jp/vector/#16/35.98371897/139.11604998/"
+  ],
+  "aliases": [],
+  "lat": 35.98371897,
+  "lon": 139.11604998,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約7 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-74606cf4-8559-4429-8b66-0d7a85162256",
+  "name": "水輪フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=74606cf4-8559-4429-8b66-0d7a85162256",
+  "sources": [
+   "https://explore.overturemaps.org/?id=74606cf4-8559-4429-8b66-0d7a85162256",
+   "https://maps.gsi.go.jp/vector/#16/36.07040999/139.17732123/"
+  ],
+  "aliases": [],
+  "lat": 36.07040999,
+  "lon": 139.17732123,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約20 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-a9a42894-db89-47e2-a228-71140c16d351",
@@ -2843,6 +3507,25 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-b426923e-573f-428d-9037-960a57fc8c0f",
+  "name": "大和屋つりぼり",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=b426923e-573f-428d-9037-960a57fc8c0f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=b426923e-573f-428d-9037-960a57fc8c0f",
+   "https://www.openstreetmap.org/way/539950585",
+   "https://maps.gsi.go.jp/vector/#16/37.192249/139.08120417/"
+  ],
+  "aliases": [],
+  "lat": 37.192249,
+  "lon": 139.08120417,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約3 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-d6ddacd4-0a3a-4202-96cc-d6096b7bb5ca",
   "name": "薄根川河川つり場",
   "kind": "facility",
@@ -2915,6 +3598,24 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-2779be38-2e8b-4474-b982-97dacc611eb8",
+  "name": "福田つりぼり",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=2779be38-2e8b-4474-b982-97dacc611eb8",
+  "sources": [
+   "https://explore.overturemaps.org/?id=2779be38-2e8b-4474-b982-97dacc611eb8",
+   "https://maps.gsi.go.jp/vector/#16/36.41742711/139.40428405/"
+  ],
+  "aliases": [],
+  "lat": 36.41742711,
+  "lon": 139.40428405,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約8 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-c175ca35-9e2c-4943-893c-2462d769cf32",
   "name": "脇川大橋海洋釣堀",
   "kind": "facility",
@@ -2931,6 +3632,24 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c9487661-852a-4b7b-829d-3ba1034a9733",
+  "name": "三依渓流つり場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c9487661-852a-4b7b-829d-3ba1034a9733",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c9487661-852a-4b7b-829d-3ba1034a9733",
+   "https://maps.gsi.go.jp/vector/#16/37.00085808/139.68417407/"
+  ],
+  "aliases": [],
+  "lat": 37.00085808,
+  "lon": 139.68417407,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約26 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-2c2d9968-c3e6-4dc3-a42e-a3f81f91309a",
@@ -2951,6 +3670,25 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
  },
  {
+  "id": "overture-3ace02ca-0f10-41d3-a1d5-e6a9711296f1",
+  "name": "みやじま釣堀園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=3ace02ca-0f10-41d3-a1d5-e6a9711296f1",
+  "sources": [
+   "https://explore.overturemaps.org/?id=3ace02ca-0f10-41d3-a1d5-e6a9711296f1",
+   "https://www.openstreetmap.org/way/60662369",
+   "https://maps.gsi.go.jp/vector/#16/36.98129752/139.79005169/"
+  ],
+  "aliases": [],
+  "lat": 36.98129752,
+  "lon": 139.79005169,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約5 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-68a752d3-db56-4fe3-83f3-33ea7faa32d9",
   "name": "陶芸安行焼釣堀",
   "kind": "facility",
@@ -2969,6 +3707,24 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
  },
  {
+  "id": "overture-d60f1b80-d75b-4836-b3e6-6c2dcf92bfbb",
+  "name": "フィッシングパークX-Zone",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=d60f1b80-d75b-4836-b3e6-6c2dcf92bfbb",
+  "sources": [
+   "https://explore.overturemaps.org/?id=d60f1b80-d75b-4836-b3e6-6c2dcf92bfbb",
+   "https://maps.gsi.go.jp/vector/#16/36.58717/139.81491615/"
+  ],
+  "aliases": [],
+  "lat": 36.58717,
+  "lon": 139.81491615,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約40 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-b5a73d81-e0bf-4357-958d-2eb8bcbcaca9",
   "name": "逆井へら鮒センター",
   "kind": "facility",
@@ -2985,6 +3741,42 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-dfe0e563-1d94-4376-bd9e-26c0555c8433",
+  "name": "千葉北釣堀センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=dfe0e563-1d94-4376-bd9e-26c0555c8433",
+  "sources": [
+   "https://explore.overturemaps.org/?id=dfe0e563-1d94-4376-bd9e-26c0555c8433",
+   "https://maps.gsi.go.jp/vector/#16/35.67206233044078/140.1290664654687/"
+  ],
+  "aliases": [],
+  "lat": 35.67206233044078,
+  "lon": 140.1290664654687,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約0 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-17060ace-5815-4903-87c8-499d2364cdf7",
+  "name": "すっぽん釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=17060ace-5815-4903-87c8-499d2364cdf7",
+  "sources": [
+   "https://explore.overturemaps.org/?id=17060ace-5815-4903-87c8-499d2364cdf7",
+   "https://maps.gsi.go.jp/vector/#16/36.0012022/139.8922493/"
+  ],
+  "aliases": [],
+  "lat": 36.0012022,
+  "lon": 139.8922493,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約2 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-8dda9b89-d290-4a95-99af-e21a1dc9f88a",
@@ -3041,6 +3833,24 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-bee14337-aa15-406d-a6c6-ea5faff34a0d",
+  "name": "みどりフィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=bee14337-aa15-406d-a6c6-ea5faff34a0d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=bee14337-aa15-406d-a6c6-ea5faff34a0d",
+   "https://maps.gsi.go.jp/vector/#16/36.8667/140.033/"
+  ],
+  "aliases": [],
+  "lat": 36.8667,
+  "lon": 140.033,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約18 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-7b22de1d-bba2-468a-9d83-cd4a965fc6f0",
   "name": "みどりフィッシングエリア",
   "kind": "facility",
@@ -3093,6 +3903,60 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-f181eec2-9af7-4b4f-b7ac-ab7a2196a84e",
+  "name": "平林つり堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=f181eec2-9af7-4b4f-b7ac-ab7a2196a84e",
+  "sources": [
+   "https://explore.overturemaps.org/?id=f181eec2-9af7-4b4f-b7ac-ab7a2196a84e",
+   "https://maps.gsi.go.jp/vector/#16/36.89731/140.30374/"
+  ],
+  "aliases": [],
+  "lat": 36.89731,
+  "lon": 140.30374,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約22 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-cf565c97-2696-4f34-ade6-989f76625c09",
+  "name": "つりぼり桜岡",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=cf565c97-2696-4f34-ade6-989f76625c09",
+  "sources": [
+   "https://explore.overturemaps.org/?id=cf565c97-2696-4f34-ade6-989f76625c09",
+   "https://maps.gsi.go.jp/vector/#16/36.7958955/140.27874227/"
+  ],
+  "aliases": [],
+  "lat": 36.7958955,
+  "lon": 140.27874227,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約20 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-220f8fee-2dcc-4386-be86-46971f59cbd1",
+  "name": "高萩ふれあいの里フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=220f8fee-2dcc-4386-be86-46971f59cbd1",
+  "sources": [
+   "https://explore.overturemaps.org/?id=220f8fee-2dcc-4386-be86-46971f59cbd1",
+   "https://maps.gsi.go.jp/vector/#16/36.77771963/140.59751863/"
+  ],
+  "aliases": [],
+  "lat": 36.77771963,
+  "lon": 140.59751863,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約38 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-bad4a04a-8426-4dcf-94a7-162b9fdb2d53",
@@ -3167,6 +4031,43 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-88e9bcc9-6a49-4319-913a-8a147e55d9dc",
+  "name": "座頭石つり堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=88e9bcc9-6a49-4319-913a-8a147e55d9dc",
+  "sources": [
+   "https://explore.overturemaps.org/?id=88e9bcc9-6a49-4319-913a-8a147e55d9dc",
+   "https://www.openstreetmap.org/way/60479231",
+   "https://maps.gsi.go.jp/vector/#16/40.531772738420536/140.44678102176104/"
+  ],
+  "aliases": [],
+  "lat": 40.531772738420536,
+  "lon": 140.44678102176104,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約12 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-834deab6-d062-415b-b637-05826de3d9e0",
+  "name": "つり堀太公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=834deab6-d062-415b-b637-05826de3d9e0",
+  "sources": [
+   "https://explore.overturemaps.org/?id=834deab6-d062-415b-b637-05826de3d9e0",
+   "https://maps.gsi.go.jp/vector/#16/41.983708/140.674809/"
+  ],
+  "aliases": [],
+  "lat": 41.983708,
+  "lon": 140.674809,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約20 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-e87d52a3-88eb-494e-8542-8c2db2263600",
   "name": "岩姫フィッシング",
   "kind": "facility",
@@ -3221,6 +4122,24 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-82e51a6d-b17b-4479-a72c-f0fd12815e0d",
+  "name": "奥中山高原 釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=82e51a6d-b17b-4479-a72c-f0fd12815e0d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=82e51a6d-b17b-4479-a72c-f0fd12815e0d",
+   "https://maps.gsi.go.jp/vector/#16/40.08052103/141.19410759/"
+  ],
+  "aliases": [],
+  "lat": 40.08052103,
+  "lon": 141.19410759,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約0 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-0b69c374-06a3-49fb-9f11-bf779d268734",
   "name": "姉沼 ワカサギ釣り場",
   "kind": "facility",
@@ -3257,6 +4176,24 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
  },
  {
+  "id": "overture-251ee54f-414c-4b7f-9c30-72bf2f9102df",
+  "name": "北宮城フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=251ee54f-414c-4b7f-9c30-72bf2f9102df",
+  "sources": [
+   "https://explore.overturemaps.org/?id=251ee54f-414c-4b7f-9c30-72bf2f9102df",
+   "https://maps.gsi.go.jp/vector/#16/38.76620782/141.33566413/"
+  ],
+  "aliases": [],
+  "lat": 38.76620782,
+  "lon": 141.33566413,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約21 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-59d9e76a-ad4d-4c90-95e4-25cfae152d2d",
   "name": "やまべつりぼり 仁世宇園",
   "kind": "facility",
@@ -3275,6 +4212,79 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
+  "id": "overture-4e970150-ec57-467c-98dd-6b17d1c9eafc",
+  "name": "とれた小屋ふじい農場 ワカサギ（わかさぎ）釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4e970150-ec57-467c-98dd-6b17d1c9eafc",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4e970150-ec57-467c-98dd-6b17d1c9eafc",
+   "https://maps.gsi.go.jp/vector/#16/43.17069006/141.38358642/"
+  ],
+  "aliases": [],
+  "lat": 43.17069006,
+  "lon": 141.38358642,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約21 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-a2995820-511f-4c55-b054-8cf503eb35cb",
+  "name": "しのつ湖 旧南釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a2995820-511f-4c55-b054-8cf503eb35cb",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a2995820-511f-4c55-b054-8cf503eb35cb",
+   "https://maps.gsi.go.jp/vector/#16/43.20038769/141.63257432/"
+  ],
+  "aliases": [],
+  "lat": 43.20038769,
+  "lon": 141.63257432,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約0 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-f210ba1d-15e2-4805-a0da-10a883ef0078",
+  "name": "しのつ湖 たっぷ釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=f210ba1d-15e2-4805-a0da-10a883ef0078",
+  "sources": [
+   "https://explore.overturemaps.org/?id=f210ba1d-15e2-4805-a0da-10a883ef0078",
+   "https://maps.gsi.go.jp/vector/#16/43.2138999/141.64187001/"
+  ],
+  "aliases": [],
+  "lat": 43.2138999,
+  "lon": 141.64187001,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約0 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
+  "id": "overture-1f32d3bc-ce09-4138-a74e-77b704b13a2b",
+  "name": "士幌フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=1f32d3bc-ce09-4138-a74e-77b704b13a2b",
+  "sources": [
+   "https://explore.overturemaps.org/?id=1f32d3bc-ce09-4138-a74e-77b704b13a2b",
+   "https://www.openstreetmap.org/way/134213443",
+   "https://maps.gsi.go.jp/vector/#16/43.22378058/143.18127088/"
+  ],
+  "aliases": [],
+  "lat": 43.22378058,
+  "lon": 143.18127088,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約5 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
+ },
+ {
   "id": "overture-85e8bdb4-5235-42d2-8c05-8975e7ec23c6",
   "name": "大津つり公園",
   "kind": "facility",
@@ -3291,6 +4301,24 @@
   "status": "unknown",
   "checkedAt": null,
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-fa2f4bcb-7cfa-46f3-9268-6435914a6f7a",
+  "name": "パワーフィールド 釣り堀 あかし",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=fa2f4bcb-7cfa-46f3-9268-6435914a6f7a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=fa2f4bcb-7cfa-46f3-9268-6435914a6f7a",
+   "https://maps.gsi.go.jp/vector/#16/43.84325357/142.76506761/"
+  ],
+  "aliases": [],
+  "lat": 43.84325357,
+  "lon": 142.76506761,
+  "coordinateBasis": "施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約0 m。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta ／水際照合は国土地理院ベクトルタイル提供実験を加工。"
  },
  {
   "id": "overture-c9922356-ba0d-4e27-8be6-6ecec9512a8b",

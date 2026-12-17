@@ -24,4 +24,16 @@ class BatchTest(unittest.TestCase):
             self.assertEqual(p["coordinateStatus"], "pending")
             self.assertIsNone(p["checkedAt"])
             self.assertEqual(p["status"], "unknown")
-            self.assertTrue(any("/way/" in u for u in p["sources"]))
+            self.assertTrue(any("/way/" in u or u.startswith("https://maps.gsi.go.jp/vector/")
+                                for u in p["sources"]))
+
+    def test_water_screen(self):
+        row = dict(name="青空釣り堀センター", possibleMatches=[], near={}, lat=35, lon=139)
+        evidence = dict(lat=35, lon=139, near={"river": {"metres": 20}})
+        self.assertEqual(decision(row, evidence), "地理院確認保留")
+        self.assertEqual(decision(dict(row, lat=36), evidence), "水際未照合")
+        self.assertEqual(decision(dict(row, name="おまつり広場"), evidence), "名称・形状要確認")
+        evidence["near"]["building"] = {"metres": 0}
+        self.assertEqual(decision(row, evidence), "建物要確認")
+        evidence["near"]["incomplete"] = True
+        self.assertEqual(decision(row, evidence), "水際未照合")

@@ -8,22 +8,31 @@ from collections import Counter
 from collect_fishing_facilities import norm
 
 GENERIC = re.compile('^(海釣り?公園|釣りデッキ|釣堀センター|釣り桟橋|市民釣り堀場|フィッシング ?[(]Fishing[)])$')
-HOLD = re.compile('漁港$|エサ|えさ|潜水|釣り具|吉羽園|南港魚釣り|釣りスポット|野球場|展望台|カッパ|若洲|大黒ふ頭|鹿島港|新潟東港|南港釣り|柏崎港|桐が作園|釣り橋|平磯|尼崎市|本牧|市原市海釣|フィッシングセンターおおば')
+HOLD = re.compile('まつり広場|等々力緑地.*釣り池|中津川マス釣場|漁港$|エサ|えさ|潜水|釣り具|吉羽園|南港魚釣り|釣りスポット|野球場|展望台|カッパ|若洲|大黒ふ頭|鹿島港|新潟東港|南港釣り|柏崎港|桐が作園|釣り橋|平磯|尼崎市|本牧|市原市海釣|フィッシングセンターおおば')
 
 
-def decision(row):
+def decision(row, gsi=None):
     if row['possibleMatches']:
         return '重複要照合'
     near = row['near']
     if near.get('parking',{}).get('metres',100)<=3:
         return '駐車場要確認'
     if not any(near.get(k,{}).get('metres',100)<=40 for k in ('water','structure')):
-        return '水際未照合'
+        if not gsi or (row['lon'], row['lat']) != (gsi['lon'], gsi['lat']):
+            return '水際未照合'
+        evidence = gsi['near']
+        if evidence.get('incomplete') or not any(
+                evidence.get(k, {}).get('metres', 100) <= 40 for k in ('waterarea','river','coastline')):
+            return '水際未照合'
+        if evidence.get('building', {}).get('metres', 100) <= 2:
+            return '建物要確認'
+    else:
+        gsi = None
     name = norm(row['name'])
     if (row.get('representative') or len(name)<5 or GENERIC.search(name)
-            or HOLD.search(name) or not re.search('釣|づり|フィッシング|トラウト|へら鮒',name)):
+            or HOLD.search(row['name']) or HOLD.search(name) or not re.search('釣|づり|フィッシング|トラウト|へら鮒',name)):
         return '名称・形状要確認'
-    return '確認保留ピン'
+    return '地理院確認保留' if gsi else '確認保留ピン'
 
 
 def pin(r):
@@ -41,6 +50,7 @@ def main(path):
     reviews=json.loads(Path('verified-spots.json').read_text())
     used={s:r['id'] for r in reviews for s in r.get('replaces',[])}
     closed={s for r in json.loads(Path("closed-facilities.json").read_text()) for s in r["ids"]}
+    screen=json.loads(Path('gsi-screen.json').read_text())
     decisions=Counter()
     pins=[]
     fresh=[r for r in data if 'possibleMatches' in r]
@@ -56,9 +66,18 @@ def main(path):
                 result='審査済み統合'
                 matches=[used[r['id']]]
             elif 'possibleMatches' in r:
-                result=decision(r)
+                result=decision(r, screen.get(r['id']))
                 if result=='確認保留ピン':
                     pins.append(pin(r))
+                elif result=='地理院確認保留':
+                    item=pin(r)
+                    near=screen[r['id']]['near']
+                    water=min((near[k] for k in ('waterarea','river','coastline') if k in near),
+                              key=lambda f:f['metres'])
+                    item['sources'].append(f"https://maps.gsi.go.jp/vector/#16/{r['lat']}/{r['lon']}/")
+                    item['coordinateBasis']='施設の出典座標。国土地理院ベクトルタイル提供実験の水域・河川・海岸線まで約%d m。釣り座は未確定。' % round(water['metres'])
+                    item['note']+=' ／水際照合は国土地理院ベクトルタイル提供実験を加工。'
+                    pins.append(item)
                 decisions[result]+=1
             elif r['kind']=='portcandidate':
                 result='港湾代表点'

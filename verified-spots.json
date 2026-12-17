@@ -4,7 +4,8 @@
     "structureId": "miyazu-floating-platform",
     "name": "宮津市海洋つり場",
     "aliases": [
-      "宮津市海洋釣り場"
+      "宮津市海洋釣り場",
+      "宮津市立海洋つり場"
     ],
     "prefecture": "京都府",
     "municipality": "宮津市",
@@ -17,14 +18,16 @@
     "sources": [
       "https://www.city.miyazu.kyoto.jp/site/turiba/",
       "https://www.openstreetmap.org/way/1091806656",
-      "https://maps.gsi.go.jp/#17/35.5537802/135.2639723/&base=seamlessphoto&ls=seamlessphoto"
+      "https://maps.gsi.go.jp/#17/35.5537802/135.2639723/&base=seamlessphoto&ls=seamlessphoto",
+      "https://explore.overturemaps.org/?id=9178c057-6bd9-4d28-ae2c-510a1a927166"
     ],
     "coordinateBasis": "国土地理院の全国最新写真とOSMの施設外形を照合し、中央の水面から矩形浮桟橋の北辺に修正。施設位置を示し、入場は不可。",
     "coordinateStatus": "verified",
     "checkedAt": "2026-12-17",
     "replaces": [
       "https://www.openstreetmap.org/way/1091806656",
-      "https://choka-archive.com/spot/3f2ba020a3/"
+      "https://choka-archive.com/spot/3f2ba020a3/",
+      "overture-9178c057-6bd9-4d28-ae2c-510a1a927166"
     ]
   },
   {
@@ -34,7 +37,8 @@
     "aliases": [
       "城ヶ島海上釣り堀",
       "ジェイズフィッシング",
-      "J's Fishing"
+      "J's Fishing",
+      "J'sフィッシング"
     ],
     "prefecture": "神奈川県",
     "municipality": "三浦市",
@@ -47,14 +51,16 @@
     "sources": [
       "https://js-fishing.com/",
       "https://www.openstreetmap.org/way/420045013",
-      "https://maps.gsi.go.jp/#17/35.1375896/139.6130776/&base=seamlessphoto&ls=seamlessphoto"
+      "https://maps.gsi.go.jp/#17/35.1375896/139.6130776/&base=seamlessphoto&ls=seamlessphoto",
+      "https://explore.overturemaps.org/?id=5bb7fd56-cec3-4be8-9af2-5b0d0be65684"
     ],
     "coordinateBasis": "国土地理院の全国最新写真とOSMの施設外形を照合。生けすの水面を避け西側の浮桟橋上を表示。個別の釣り座は管理者指定。",
     "coordinateStatus": "verified",
     "checkedAt": "2026-12-17",
     "replaces": [
       "https://www.openstreetmap.org/way/420045013",
-      "https://choka-archive.com/spot/b5fe7a931f/"
+      "https://choka-archive.com/spot/b5fe7a931f/",
+      "overture-5bb7fd56-cec3-4be8-9af2-5b0d0be65684"
     ]
   },
   {
@@ -153,13 +159,15 @@
     "authorityUrl": "https://www.hamanako-fr.com/regulation/",
     "replaces": [
       "https://www.openstreetmap.org/way/598536932",
-      "https://choka-archive.com/spot/fdb56245db/"
+      "https://choka-archive.com/spot/fdb56245db/",
+      "overture-a399caab-9e9e-4d87-a485-117f7fcf14ab"
     ],
     "sources": [
       "https://www.hamanako-fr.com/regulation/",
       "https://www.openstreetmap.org/way/598536932",
       "https://choka-archive.com/spot/fdb56245db/",
-      "https://maps.gsi.go.jp/#17/34.7087744/137.6160121/&base=seamlessphoto&ls=seamlessphoto"
+      "https://maps.gsi.go.jp/#17/34.7087744/137.6160121/&base=seamlessphoto&ls=seamlessphoto",
+      "https://explore.overturemaps.org/?id=a399caab-9e9e-4d87-a485-117f7fcf14ab"
     ],
     "note": "場内へのクーラーボックス持ち込み禁止。池ごとの釣法・フック規定を確認してください。",
     "status": "restricted",
@@ -180,13 +188,15 @@
     "authorityUrl": "https://www.hirayako.com/reg.php",
     "replaces": [
       "https://www.openstreetmap.org/way/461844912",
-      "https://choka-archive.com/spot/f89625af82/"
+      "https://choka-archive.com/spot/f89625af82/",
+      "overture-742c6cbe-8a9e-4d26-bc8d-51da30d4a25f"
     ],
     "sources": [
       "https://www.hirayako.com/reg.php",
       "https://www.openstreetmap.org/way/461844912",
       "https://choka-archive.com/spot/f89625af82/",
-      "https://maps.gsi.go.jp/#17/35.3057573/137.6425123/&base=seamlessphoto&ls=seamlessphoto"
+      "https://maps.gsi.go.jp/#17/35.3057573/137.6425123/&base=seamlessphoto&ls=seamlessphoto",
+      "https://explore.overturemaps.org/?id=742c6cbe-8a9e-4d26-bc8d-51da30d4a25f"
     ],
     "note": "ルアー・フライ・テンカラはシングルバーブレスフック必須。営業期間と各区画の規則を確認してください。",
     "status": "restricted",
@@ -203,17 +213,21 @@
     "lat": 35.7608873,
     "lon": 140.5964506,
     "kind": "floating-platform",
-    "aliases": [],
+    "aliases": [
+      "長熊釣堀センター"
+    ],
     "authorityUrl": "https://www.city.asahi.lg.jp/soshiki/14/2367.html",
     "replaces": [
       "https://www.openstreetmap.org/node/10813145768",
-      "https://choka-archive.com/spot/71a890867b/"
+      "https://choka-archive.com/spot/71a890867b/",
+      "overture-ced85f38-15f4-4734-b004-a8869116cfc5"
     ],
     "sources": [
       "https://www.city.asahi.lg.jp/soshiki/14/2367.html",
       "https://www.openstreetmap.org/node/10813145768",
       "https://choka-archive.com/spot/71a890867b/",
-      "https://maps.gsi.go.jp/#17/35.7608873/140.5964506/&base=seamlessphoto&ls=seamlessphoto"
+      "https://maps.gsi.go.jp/#17/35.7608873/140.5964506/&base=seamlessphoto&ls=seamlessphoto",
+      "https://explore.overturemaps.org/?id=ced85f38-15f4-4734-b004-a8869116cfc5"
     ],
     "note": "ヘラブナ専用。毎月第3木曜と12月29日～1月3日は休場。",
     "status": "restricted",
@@ -234,13 +248,15 @@
     "authorityUrl": "https://kosuge-tg.com/",
     "replaces": [
       "https://www.openstreetmap.org/node/5792153315",
-      "https://choka-archive.com/spot/aa5e0cfcb1/"
+      "https://choka-archive.com/spot/aa5e0cfcb1/",
+      "overture-ebf0d753-c0eb-40ca-bd85-ebb907509e40"
     ],
     "sources": [
       "https://kosuge-tg.com/",
       "https://www.openstreetmap.org/node/5792153315",
       "https://choka-archive.com/spot/aa5e0cfcb1/",
-      "https://maps.gsi.go.jp/#17/35.7572219/138.9507329/&base=seamlessphoto&ls=seamlessphoto"
+      "https://maps.gsi.go.jp/#17/35.7572219/138.9507329/&base=seamlessphoto&ls=seamlessphoto",
+      "https://explore.overturemaps.org/?id=ebf0d753-c0eb-40ca-bd85-ebb907509e40"
     ],
     "note": "シングルバーブレスフックを使用。フェザージグ禁止。2026年12月29日～2027年1月3日は休業。",
     "status": "restricted",
@@ -261,13 +277,15 @@
     "authorityUrl": "https://www.okutamas.co.jp/kokusai/",
     "replaces": [
       "https://www.openstreetmap.org/node/2433991018",
-      "https://choka-archive.com/spot/c946ee84cf/"
+      "https://choka-archive.com/spot/c946ee84cf/",
+      "overture-dfb96848-52d4-458f-bdc4-b5ac95762a84"
     ],
     "sources": [
       "https://www.okutamas.co.jp/kokusai/",
       "https://www.openstreetmap.org/node/2433991018",
       "https://choka-archive.com/spot/c946ee84cf/",
-      "https://maps.gsi.go.jp/#17/35.8125757/139.0961194/&base=seamlessphoto&ls=seamlessphoto"
+      "https://maps.gsi.go.jp/#17/35.8125757/139.0961194/&base=seamlessphoto&ls=seamlessphoto",
+      "https://explore.overturemaps.org/?id=dfb96848-52d4-458f-bdc4-b5ac95762a84"
     ],
     "note": "2026年3月31日でルアー釣りの営業終了。天候による臨時休業に注意。",
     "status": "restricted",
@@ -993,6 +1011,32 @@
     "checkedAt": "2026-12-17",
     "replaces": [
       "overture-aa323e70-62af-410b-be2a-c8df9a56977b"
+    ]
+  },
+  {
+    "id": "jp-d3a832190c34",
+    "structureId": "jp-d3a832190c34",
+    "name": "中伊豆フィッシュファーム マス釣り場",
+    "aliases": [],
+    "prefecture": "静岡県",
+    "municipality": "伊豆市",
+    "lat": 34.9372587,
+    "lon": 138.9966309,
+    "kind": "pond",
+    "status": "unknown",
+    "note": "月曜定休。悪天候時の臨時休業あり。利用範囲は施設で確認。",
+    "authorityUrl": "https://izu123.net/fishing/",
+    "sources": [
+      "https://izu123.net/fishing/",
+      "https://explore.overturemaps.org/?id=d4dfaa68-e93c-4460-a208-dce7b7e23dd4",
+      "https://maps.gsi.go.jp/#17/34.9372587/138.9966309/&base=seamlessphoto&ls=seamlessphoto",
+      "https://www.openstreetmap.org/way/1220268613"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。田畑西側の細長い池の東岸。OSM水域（way 1220268613）と照合。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-d4dfaa68-e93c-4460-a208-dce7b7e23dd4"
     ]
   }
 ]

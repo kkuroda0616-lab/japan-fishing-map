@@ -1,0 +1,3588 @@
+{
+ "overture-0a81cfce-95a8-4218-994b-e5c1054df1b8": {
+  "lon": 124.15767955,
+  "lat": 24.3481278,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/55370/28195.pbf"
+   }
+  }
+ },
+ "overture-0475a114-9e95-4397-9110-a9783a8db60d": {
+  "lon": 127.72107381647,
+  "lat": 26.429745877885,
+  "near": {}
+ },
+ "overture-b5c8963c-09d9-4a13-8f76-298882190b12": {
+  "lon": 130.4513181,
+  "lat": 32.55405508,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56515/26494.pbf"
+   }
+  }
+ },
+ "overture-01d3aa41-9664-4c66-9c20-2fa7f18347f5": {
+  "lon": 130.42855954,
+  "lat": 32.56617988,
+  "near": {}
+ },
+ "overture-53e112a4-93c7-421f-bd3a-a9126be85969": {
+  "lon": 130.471286,
+  "lat": 32.568813,
+  "near": {}
+ },
+ "overture-2f943f8e-38f1-4238-84c1-46c497c98be6": {
+  "lon": 129.863643,
+  "lat": 33.453963,
+  "near": {}
+ },
+ "overture-d7d9ea4b-6d89-4033-a4b2-c4c536d1d677": {
+  "lon": 130.25810309,
+  "lat": 33.43164986,
+  "near": {
+   "waterarea": {
+    "metres": 14.48,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56480/26303.pbf"
+   },
+   "river": {
+    "metres": 14.48,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56480/26303.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56480/26303.pbf"
+   }
+  }
+ },
+ "overture-307e5241-3dda-4386-976c-3155555841ce": {
+  "lon": 130.71729098,
+  "lat": 33.01363686,
+  "near": {
+   "building": {
+    "metres": 3.22,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56564/26394.pbf"
+   }
+  }
+ },
+ "overture-144ca384-c2e1-4394-97a9-87c26fed2f93": {
+  "lon": 131.39241319,
+  "lat": 31.58755338,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56687/26702.pbf"
+   },
+   "waterarea": {
+    "metres": 5.65,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56687/26702.pbf"
+   },
+   "river": {
+    "metres": 5.65,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56687/26702.pbf"
+   }
+  }
+ },
+ "overture-cf419315-b3e6-4c4e-8219-e7eea9cedbf0": {
+  "lon": 130.81193085,
+  "lat": 33.07847638,
+  "near": {
+   "river": {
+    "metres": 9.14,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56581/26380.pbf"
+   }
+  }
+ },
+ "overture-df2c35b4-a70e-4c8c-9ba4-c6403d4013b5": {
+  "lon": 131.18351855,
+  "lat": 33.15556502,
+  "near": {
+   "waterarea": {
+    "metres": 21.96,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56649/26364.pbf"
+   },
+   "river": {
+    "metres": 10.08,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56649/26364.pbf"
+   },
+   "building": {
+    "metres": 5.2,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56649/26364.pbf"
+   }
+  }
+ },
+ "overture-a69f42cc-afbd-4f2e-a186-cac87338dcfc": {
+  "lon": 131.21626450790947,
+  "lat": 33.18208490916986,
+  "near": {
+   "waterarea": {
+    "metres": 22.13,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56655/26358.pbf"
+   },
+   "river": {
+    "metres": 22.02,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56655/26358.pbf"
+   },
+   "building": {
+    "metres": 7.3,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56655/26358.pbf"
+   }
+  }
+ },
+ "overture-b195b68a-885e-4e49-8497-769d5e19e7f0": {
+  "lon": 130.80984114,
+  "lat": 33.34438745,
+  "near": {
+   "building": {
+    "metres": 6.28,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56581/26322.pbf"
+   }
+  }
+ },
+ "overture-c48a7425-bd18-4cb2-b8e4-dfe64f9fd637": {
+  "lon": 131.34854387898503,
+  "lat": 33.26245148149692,
+  "near": {}
+ },
+ "overture-7fcf8d3d-a34d-4eaf-be0e-85e49b2a9fd5": {
+  "lon": 130.71665303,
+  "lat": 33.92718856,
+  "near": {
+   "building": {
+    "metres": 31.17,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56564/26195.pbf"
+   }
+  }
+ },
+ "overture-e3963a3f-a134-464c-8039-9eb75504fe8f": {
+  "lon": 130.9220123291,
+  "lat": 33.883812363559,
+  "near": {
+   "building": {
+    "metres": 6.93,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56601/26205.pbf"
+   }
+  }
+ },
+ "overture-1d79f66d-4e23-4118-929d-90eb30bf4868": {
+  "lon": 134.14772603,
+  "lat": 33.89000797,
+  "near": {
+   "waterarea": {
+    "metres": 13.76,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57188/26203.pbf"
+   },
+   "river": {
+    "metres": 13.76,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57188/26203.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57188/26203.pbf"
+   }
+  }
+ },
+ "overture-4941f83a-5e6c-48fc-88dd-3d30ee008c4f": {
+  "lon": 131.24543292879832,
+  "lat": 34.254725364296156,
+  "near": {
+   "waterarea": {
+    "metres": 14.91,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56660/26123.pbf"
+   },
+   "river": {
+    "metres": 14.91,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56660/26123.pbf"
+   },
+   "building": {
+    "metres": 1.22,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56660/26123.pbf"
+   }
+  }
+ },
+ "overture-66ca218f-ae72-4293-97b7-994f33409a56": {
+  "lon": 131.24682842,
+  "lat": 34.25459664,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56660/26123.pbf"
+   },
+   "river": {
+    "metres": 2.82,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56660/26123.pbf"
+   }
+  }
+ },
+ "overture-41fc01ea-c567-4744-80f6-496903963687": {
+  "lon": 131.06847263847655,
+  "lat": 34.09733246516524,
+  "near": {
+   "waterarea": {
+    "metres": 33.45,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56628/26158.pbf"
+   },
+   "river": {
+    "metres": 33.45,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56628/26158.pbf"
+   },
+   "building": {
+    "metres": 8.05,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56628/26158.pbf"
+   }
+  }
+ },
+ "overture-ef1dc1c2-43c5-4668-8959-4b2a2f32885a": {
+  "lon": 131.62692303143,
+  "lat": 34.340463201774,
+  "near": {
+   "building": {
+    "metres": 1.8,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56729/26104.pbf"
+   }
+  }
+ },
+ "overture-6e9402b7-23ed-447f-aca6-334ddf044648": {
+  "lon": 132.09802989,
+  "lat": 34.1396647,
+  "near": {
+   "building": {
+    "metres": 0.26,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56815/26148.pbf"
+   }
+  }
+ },
+ "overture-adfd7849-e140-4e2e-8a0b-af0dfba318e7": {
+  "lon": 132.30328814,
+  "lat": 34.19553641,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56853/26136.pbf"
+   }
+  }
+ },
+ "overture-edd68bf8-e2df-4398-a353-180856661c04": {
+  "lon": 132.44275391642,
+  "lat": 34.357958963204,
+  "near": {
+   "waterarea": {
+    "metres": 29.35,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56878/26100.pbf"
+   },
+   "river": {
+    "metres": 29.35,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56878/26100.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56878/26100.pbf"
+   }
+  }
+ },
+ "overture-a42f443a-b440-41c4-b03b-344117e28907": {
+  "lon": 132.45030741693535,
+  "lat": 34.3584882991701,
+  "near": {
+   "waterarea": {
+    "metres": 27.45,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56879/26100.pbf"
+   },
+   "river": {
+    "metres": 27.45,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56879/26100.pbf"
+   },
+   "building": {
+    "metres": 28.57,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56879/26100.pbf"
+   }
+  }
+ },
+ "overture-450442af-4b6c-4005-921d-22a3d243f739": {
+  "lon": 132.45808283699,
+  "lat": 34.353419977411,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56881/26101.pbf"
+   }
+  }
+ },
+ "overture-608740aa-c2c7-4167-8c2f-50f7db2d857c": {
+  "lon": 132.099237009,
+  "lat": 34.4529193016,
+  "near": {
+   "waterarea": {
+    "metres": 6.93,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56815/26079.pbf"
+   },
+   "river": {
+    "metres": 3.86,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56815/26079.pbf"
+   },
+   "building": {
+    "metres": 28.33,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56815/26079.pbf"
+   }
+  }
+ },
+ "overture-02af6247-0a5a-40dc-bf04-2037fc45c942": {
+  "lon": 133.117301,
+  "lat": 34.27667,
+  "near": {
+   "river": {
+    "metres": 5.72,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57001/26118.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57001/26118.pbf"
+   }
+  }
+ },
+ "overture-ff53f22b-396c-4e90-8cdb-723551ea8814": {
+  "lon": 132.51811008,
+  "lat": 34.57520515,
+  "near": {
+   "waterarea": {
+    "metres": 11.57,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56892/26052.pbf"
+   },
+   "river": {
+    "metres": 11.57,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56892/26052.pbf"
+   },
+   "building": {
+    "metres": 23.97,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56892/26052.pbf"
+   }
+  }
+ },
+ "overture-b1da7482-05d7-4da2-96a7-73d317680ded": {
+  "lon": 133.40792655945,
+  "lat": 35.169975807662,
+  "near": {}
+ },
+ "overture-a4d36e29-2584-4edf-be7d-0c832c65e4d8": {
+  "lon": 134.06186054278115,
+  "lat": 34.643945035994655,
+  "near": {
+   "waterarea": {
+    "metres": 16.97,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57173/26037.pbf"
+   },
+   "river": {
+    "metres": 16.97,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57173/26037.pbf"
+   },
+   "building": {
+    "metres": 15.77,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57173/26037.pbf"
+   }
+  }
+ },
+ "overture-158e0926-0593-4456-a318-9a617dfe5444": {
+  "lon": 134.23851969,
+  "lat": 35.49790226,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57205/25847.pbf"
+   }
+  }
+ },
+ "overture-5433abb3-5a62-47cf-87eb-a4fe38c9a10b": {
+  "lon": 135.15260263,
+  "lat": 34.13083502,
+  "near": {}
+ },
+ "overture-74cf6bc9-0436-44b0-8a97-e63745185684": {
+  "lon": 135.24802872303457,
+  "lat": 34.37418775773224,
+  "near": {
+   "waterarea": {
+    "metres": 23.07,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57389/26097.pbf"
+   },
+   "river": {
+    "metres": 23.07,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57389/26097.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57389/26097.pbf"
+   }
+  }
+ },
+ "overture-c76abc31-c212-4f4c-9c8d-43141125f434": {
+  "lon": 135.37235527,
+  "lat": 33.68477958,
+  "near": {
+   "building": {
+    "metres": 5.43,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57411/26248.pbf"
+   }
+  }
+ },
+ "overture-ba9bf900-60be-48be-90f8-71ec1e254a2f": {
+  "lon": 135.36930613464816,
+  "lat": 34.42532784405621,
+  "near": {
+   "waterarea": {
+    "metres": 30.03,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57411/26085.pbf"
+   },
+   "river": {
+    "metres": 19.79,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57411/26085.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57411/26085.pbf"
+   }
+  }
+ },
+ "overture-64f25fc9-9280-471c-b9ab-51b5107e32b8": {
+  "lon": 135.39962716295935,
+  "lat": 34.5116876375094,
+  "near": {
+   "waterarea": {
+    "metres": 1.48,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57416/26066.pbf"
+   },
+   "coastline": {
+    "metres": 1.46,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57416/26066.pbf"
+   }
+  }
+ },
+ "overture-c9b3ecce-3d1f-4bef-b371-2ad5e454257a": {
+  "lon": 135.42227425423,
+  "lat": 34.604664341951,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57420/26046.pbf"
+   }
+  }
+ },
+ "overture-c85861f9-fb0e-488e-95a5-67c33bd72166": {
+  "lon": 135.48120926,
+  "lat": 34.59383787,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57431/26048.pbf"
+   }
+  }
+ },
+ "overture-842802e0-5df1-4db2-a850-d2f41aeda8e8": {
+  "lon": 135.308303,
+  "lat": 34.711526,
+  "near": {}
+ },
+ "overture-362b3165-ed30-45e6-a3af-842239496b35": {
+  "lon": 135.37062,
+  "lat": 34.68304,
+  "near": {}
+ },
+ "overture-13a9e75c-28f5-4e1b-930f-143e036894c8": {
+  "lon": 135.55282277501,
+  "lat": 34.301163833964,
+  "near": {
+   "building": {
+    "metres": 6.54,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57444/26113.pbf"
+   }
+  }
+ },
+ "overture-2c3750cc-43dd-4a79-97eb-6006e63aef76": {
+  "lon": 135.6112818,
+  "lat": 34.6561078,
+  "near": {
+   "building": {
+    "metres": 5.83,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57455/26034.pbf"
+   }
+  }
+ },
+ "overture-612f04bb-b920-4691-9c8e-90017a181ed8": {
+  "lon": 135.62284501,
+  "lat": 34.10953656,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57457/26155.pbf"
+   }
+  }
+ },
+ "overture-88309458-a40c-4290-b452-4f09f30ac381": {
+  "lon": 135.946381,
+  "lat": 33.630407,
+  "near": {}
+ },
+ "overture-9c33ecfa-45c2-4ee7-b23c-e5613ff94fb4": {
+  "lon": 136.35600037,
+  "lat": 34.19937157,
+  "near": {
+   "waterarea": {
+    "metres": 1.52,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57590/26135.pbf"
+   },
+   "river": {
+    "metres": 1.52,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57590/26135.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57590/26135.pbf"
+   }
+  }
+ },
+ "overture-4ed97555-ddee-478f-a0a2-3292fa3b629d": {
+  "lon": 136.720915277543,
+  "lat": 34.33353382023177,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57657/26106.pbf"
+   }
+  }
+ },
+ "overture-bcf3a6e7-43fb-4102-a772-22ec26d71cd5": {
+  "lon": 136.88962944,
+  "lat": 34.44256476,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57687/26082.pbf"
+   }
+  }
+ },
+ "overture-a4c62c50-2624-4ab7-87da-5a69d9be714a": {
+  "lon": 136.80656895055762,
+  "lat": 34.32857446844229,
+  "near": {
+   "river": {
+    "metres": 20.73,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57672/26107.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57672/26107.pbf"
+   }
+  }
+ },
+ "overture-694ec0c6-90b8-4784-a579-c4262db04973": {
+  "lon": 135.62035137775078,
+  "lat": 34.68709431695736,
+  "near": {
+   "building": {
+    "metres": 1.63,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57456/26028.pbf"
+   }
+  }
+ },
+ "overture-c0359be7-8d8b-4f69-84c4-006f921a9315": {
+  "lon": 136.5547498684,
+  "lat": 34.672276921454,
+  "near": {
+   "building": {
+    "metres": 7.25,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57627/26031.pbf"
+   }
+  }
+ },
+ "overture-d051e3d5-0aa4-4b70-bdfc-4710a6eb5468": {
+  "lon": 135.38568556309,
+  "lat": 34.758119203422,
+  "near": {
+   "building": {
+    "metres": 1.86,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57414/26012.pbf"
+   }
+  }
+ },
+ "overture-d82483e2-93f6-48be-b527-a3537a7dd2eb": {
+  "lon": 135.45949760332957,
+  "lat": 34.79430523255762,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57427/26004.pbf"
+   },
+   "river": {
+    "metres": 0.17,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57427/26004.pbf"
+   },
+   "building": {
+    "metres": 7.86,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57427/26004.pbf"
+   }
+  }
+ },
+ "overture-f9ff3821-9479-4cde-9aef-c405ed7208d9": {
+  "lon": 135.65668659,
+  "lat": 34.79820547,
+  "near": {
+   "waterarea": {
+    "metres": 0.95,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57463/26003.pbf"
+   },
+   "river": {
+    "metres": 0.95,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57463/26003.pbf"
+   },
+   "building": {
+    "metres": 6.53,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57463/26003.pbf"
+   }
+  }
+ },
+ "overture-85d648c9-55e2-42dc-b7ed-e76325c2bc4b": {
+  "lon": 135.38274582,
+  "lat": 34.87969385,
+  "near": {
+   "waterarea": {
+    "metres": 4.73,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57413/25985.pbf"
+   },
+   "river": {
+    "metres": 4.73,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57413/25985.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57413/25985.pbf"
+   }
+  }
+ },
+ "overture-9de337dc-906d-4898-84a8-21028365ee38": {
+  "lon": 135.5070499603224,
+  "lat": 35.53974540794894,
+  "near": {
+   "waterarea": {
+    "metres": 3.14,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57436/25838.pbf"
+   },
+   "river": {
+    "metres": 3.14,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57436/25838.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57436/25838.pbf"
+   }
+  }
+ },
+ "overture-7b80fe80-46b4-4703-a0e1-96bfd277b3c6": {
+  "lon": 135.76407267004,
+  "lat": 35.006153386687,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57483/25957.pbf"
+   }
+  }
+ },
+ "overture-b64c0002-4672-4902-ac2d-92deffe5176e": {
+  "lon": 135.77897928767,
+  "lat": 35.024766698959,
+  "near": {}
+ },
+ "overture-c94fd421-ee31-4e10-820a-1c8e7d0a8ef3": {
+  "lon": 135.87090686849,
+  "lat": 35.009697178955,
+  "near": {
+   "waterarea": {
+    "metres": 24.61,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57502/25956.pbf"
+   }
+  }
+ },
+ "overture-97068136-1988-4eec-b478-6c7259de66f9": {
+  "lon": 136.184805,
+  "lat": 34.855681,
+  "near": {
+   "waterarea": {
+    "metres": 2.73,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57559/25990.pbf"
+   },
+   "river": {
+    "metres": 2.73,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57559/25990.pbf"
+   },
+   "building": {
+    "metres": 15.04,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57559/25990.pbf"
+   }
+  }
+ },
+ "overture-6d71d3f1-a302-4517-9263-41ba271781fe": {
+  "lon": 135.848575,
+  "lat": 35.276707,
+  "near": {}
+ },
+ "overture-aa341569-ba78-43bf-aa82-8edafa3cb88d": {
+  "lon": 136.25655378,
+  "lat": 35.08568355,
+  "near": {
+   "waterarea": {
+    "metres": 10.71,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57572/25939.pbf"
+   },
+   "river": {
+    "metres": 10.71,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57572/25939.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57572/25939.pbf"
+   }
+  }
+ },
+ "overture-f460718f-cb98-4818-991d-88374d48da91": {
+  "lon": 136.64070871,
+  "lat": 35.52017581,
+  "near": {
+   "waterarea": {
+    "metres": 10.06,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57642/25842.pbf"
+   },
+   "river": {
+    "metres": 10.06,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57642/25842.pbf"
+   },
+   "building": {
+    "metres": 7.32,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57642/25842.pbf"
+   }
+  }
+ },
+ "overture-0d9ab1cd-aac0-47de-a955-c3841157a4eb": {
+  "lon": 136.5565352,
+  "lat": 35.3721506,
+  "near": {
+   "waterarea": {
+    "metres": 20.22,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57627/25875.pbf"
+   },
+   "river": {
+    "metres": 20.22,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57627/25875.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57627/25875.pbf"
+   }
+  }
+ },
+ "overture-bbf1a5d4-f594-4094-8c89-3d38ac94c878": {
+  "lon": 136.61971719,
+  "lat": 35.38583787,
+  "near": {
+   "river": {
+    "metres": 11.32,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57638/25872.pbf"
+   },
+   "building": {
+    "metres": 14.25,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57638/25872.pbf"
+   }
+  }
+ },
+ "overture-1d4f2c1f-3de0-4509-93be-78f6e95c3aa1": {
+  "lon": 136.82658011,
+  "lat": 35.38827546,
+  "near": {
+   "waterarea": {
+    "metres": 2.29,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57676/25872.pbf"
+   },
+   "river": {
+    "metres": 2.29,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57676/25872.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57676/25872.pbf"
+   }
+  }
+ },
+ "overture-c60303b1-5422-4ec2-9759-b3045ac18213": {
+  "lon": 136.830567,
+  "lat": 35.278102,
+  "near": {
+   "waterarea": {
+    "metres": 38.15,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57677/25896.pbf"
+   },
+   "river": {
+    "metres": 38.22,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57677/25896.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57677/25896.pbf"
+   }
+  }
+ },
+ "overture-d614386d-55a4-4e6f-b362-0f838a16f983": {
+  "lon": 136.8357663,
+  "lat": 35.27844898,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57678/25896.pbf"
+   }
+  }
+ },
+ "overture-17706fce-d03e-456e-a769-345643873ab9": {
+  "lon": 136.85288481,
+  "lat": 35.22558642,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57681/25908.pbf"
+   }
+  }
+ },
+ "overture-0d47e9f1-4073-4f23-a4b6-3b23ba732303": {
+  "lon": 137.22431708125,
+  "lat": 34.906444456251,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57748/25979.pbf"
+   }
+  }
+ },
+ "overture-b4b3a6d3-53db-4c8e-878c-80e142e19ab0": {
+  "lon": 137.36152375,
+  "lat": 34.84525898,
+  "near": {
+   "waterarea": {
+    "metres": 5.52,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57773/25992.pbf"
+   },
+   "river": {
+    "metres": 5.52,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57773/25992.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57773/25993.pbf"
+   }
+  }
+ },
+ "overture-e3ae06c3-88d8-45d6-8866-5c720c16c23b": {
+  "lon": 137.5876558,
+  "lat": 34.6817566,
+  "near": {
+   "building": {
+    "metres": 21.38,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57815/26029.pbf"
+   }
+  }
+ },
+ "overture-1f6b735d-b119-4fe3-b5df-c6c05c8d2abc": {
+  "lon": 137.59082136614754,
+  "lat": 34.68186990861508,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57815/26029.pbf"
+   },
+   "building": {
+    "metres": 37.4,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57815/26029.pbf"
+   }
+  }
+ },
+ "overture-e87a5b9b-e95a-4428-8098-417e1dd1f480": {
+  "lon": 137.58361624033398,
+  "lat": 34.69285571291438,
+  "near": {
+   "waterarea": {
+    "metres": 7.24,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57814/26026.pbf"
+   }
+  }
+ },
+ "overture-1433741d-4fb5-4512-891e-af43677f7db1": {
+  "lon": 137.6542237,
+  "lat": 34.6808278,
+  "near": {
+   "waterarea": {
+    "metres": 31.42,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57827/26029.pbf"
+   },
+   "river": {
+    "metres": 18.06,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57827/26029.pbf"
+   },
+   "building": {
+    "metres": 29.56,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57827/26029.pbf"
+   }
+  }
+ },
+ "overture-40b7b95f-05d9-454e-a0f3-bcb0efc879bb": {
+  "lon": 137.75433,
+  "lat": 34.720448,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57845/26020.pbf"
+   }
+  }
+ },
+ "overture-b2f8b0c8-86d3-4235-a289-1a0e16ad6e5d": {
+  "lon": 137.9439546628726,
+  "lat": 34.900565530116275,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57879/25980.pbf"
+   }
+  }
+ },
+ "overture-1ac5b1e9-9d4b-42c7-a91b-da47fa73391b": {
+  "lon": 137.029275,
+  "lat": 35.090244,
+  "near": {
+   "building": {
+    "metres": 0.43,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57713/25938.pbf"
+   }
+  }
+ },
+ "overture-a602e1a3-e075-4b77-8531-6aa6645edcd8": {
+  "lon": 137.15620422363,
+  "lat": 35.082389831543,
+  "near": {
+   "building": {
+    "metres": 2.71,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57736/25940.pbf"
+   }
+  }
+ },
+ "overture-cc1f665a-a69a-48ca-a9d4-e70f70b9abb6": {
+  "lon": 137.14882614,
+  "lat": 35.11350441,
+  "near": {
+   "waterarea": {
+    "metres": 34.37,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57735/25933.pbf"
+   },
+   "river": {
+    "metres": 34.37,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57735/25933.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57735/25933.pbf"
+   }
+  }
+ },
+ "overture-c69dc856-f300-4e90-81b9-377b99f579dd": {
+  "lon": 136.99671622963578,
+  "lat": 35.33503197576894,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57707/25884.pbf"
+   }
+  }
+ },
+ "overture-e4ab299f-90e9-4465-af55-84886b01b9f4": {
+  "lon": 137.0929887,
+  "lat": 35.2784545,
+  "near": {
+   "waterarea": {
+    "metres": 5.63,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57724/25896.pbf"
+   },
+   "river": {
+    "metres": 5.63,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57724/25896.pbf"
+   },
+   "building": {
+    "metres": 0.83,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57725/25896.pbf"
+   }
+  }
+ },
+ "overture-ad15960f-1a39-488b-b9e0-362ba42ac127": {
+  "lon": 137.9734101,
+  "lat": 35.4026239,
+  "near": {
+   "waterarea": {
+    "metres": 10.37,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57885/25868.pbf"
+   },
+   "river": {
+    "metres": 10.37,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57885/25868.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57885/25868.pbf"
+   }
+  }
+ },
+ "overture-453de139-9f28-404a-8f72-e90ce83a4b04": {
+  "lon": 138.66681376,
+  "lat": 35.1534425,
+  "near": {
+   "waterarea": {
+    "metres": 5.51,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58011/25924.pbf"
+   },
+   "river": {
+    "metres": 5.51,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58011/25924.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58011/25924.pbf"
+   }
+  }
+ },
+ "overture-9969dfa1-7220-4c65-b6ff-2183110e36bc": {
+  "lon": 138.9291311,
+  "lat": 34.8941358,
+  "near": {
+   "river": {
+    "metres": 7.86,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58059/25982.pbf"
+   },
+   "building": {
+    "metres": 0.27,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58059/25982.pbf"
+   }
+  }
+ },
+ "overture-9e43aafb-a7fd-48f2-b883-0e98415926aa": {
+  "lon": 139.82880713,
+  "lat": 35.10958549,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58223/25934.pbf"
+   }
+  }
+ },
+ "overture-de5b4f6a-137e-43ff-b421-7e15df4bb2e3": {
+  "lon": 139.83805921,
+  "lat": 35.03048709,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58224/25951.pbf"
+   }
+  }
+ },
+ "overture-5fb9126b-78b7-4dd7-995e-f1cf7865a8f6": {
+  "lon": 139.84303817153,
+  "lat": 34.985334820633,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58225/25961.pbf"
+   }
+  }
+ },
+ "overture-9c7c9190-3055-4f72-800d-c78c3f3282e3": {
+  "lon": 139.06075153,
+  "lat": 35.15958243,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58083/25923.pbf"
+   }
+  }
+ },
+ "overture-0d7bab35-3fb9-4101-a9b0-6c0c18615ecb": {
+  "lon": 139.04866823,
+  "lat": 35.25472785,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58081/25901.pbf"
+   },
+   "waterarea": {
+    "metres": 8.85,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58081/25901.pbf"
+   },
+   "river": {
+    "metres": 8.85,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58081/25901.pbf"
+   }
+  }
+ },
+ "overture-5bb7fd56-cec3-4be8-9af2-5b0d0be65684": {
+  "lon": 139.612594,
+  "lat": 35.136284,
+  "near": {
+   "building": {
+    "metres": 10.75,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58183/25928.pbf"
+   }
+  }
+ },
+ "overture-6931a94b-2367-4d80-a9be-c699bec8acff": {
+  "lon": 140.16426297,
+  "lat": 35.25207127,
+  "near": {
+   "building": {
+    "metres": 13.61,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58284/25902.pbf"
+   }
+  }
+ },
+ "overture-8bf0972f-332c-4b09-a198-4e1012e55ccc": {
+  "lon": 139.089281,
+  "lat": 35.326639,
+  "near": {
+   "waterarea": {
+    "metres": 30.83,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58088/25885.pbf"
+   },
+   "river": {
+    "metres": 25.51,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58088/25885.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58088/25885.pbf"
+   }
+  }
+ },
+ "overture-a5f1857d-c525-49e5-a537-3c03e7e89885": {
+  "lon": 138.8887297,
+  "lat": 35.40943371,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58051/25867.pbf"
+   }
+  }
+ },
+ "overture-4de78cdf-671b-415a-b09c-ed091abc23a5": {
+  "lon": 138.97028977,
+  "lat": 35.3561573,
+  "near": {
+   "waterarea": {
+    "metres": 25.96,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58066/25879.pbf"
+   },
+   "river": {
+    "metres": 25.96,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58066/25879.pbf"
+   },
+   "building": {
+    "metres": 38.22,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58066/25879.pbf"
+   }
+  }
+ },
+ "overture-67f81b40-706c-49f2-9438-ee1b7253a791": {
+  "lon": 139.38116119,
+  "lat": 35.39509179,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58141/25870.pbf"
+   }
+  }
+ },
+ "overture-cf8b7ab3-5fa6-40e9-8d6f-02fddb0ee96c": {
+  "lon": 139.99385357,
+  "lat": 35.27160133,
+  "near": {
+   "waterarea": {
+    "metres": 34.2,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58253/25898.pbf"
+   },
+   "river": {
+    "metres": 34.2,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58253/25898.pbf"
+   }
+  }
+ },
+ "overture-4fe768a6-5cb4-40be-bea5-dfcb5272e8fe": {
+  "lon": 140.14778405,
+  "lat": 35.3376029,
+  "near": {
+   "waterarea": {
+    "metres": 33.33,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58281/25883.pbf"
+   },
+   "river": {
+    "metres": 33.33,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58281/25883.pbf"
+   },
+   "building": {
+    "metres": 20.47,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58281/25883.pbf"
+   }
+  }
+ },
+ "overture-85ce66b0-ae94-4b83-a0b4-6bb9e7f15fd6": {
+  "lon": 139.5914604436196,
+  "lat": 35.38701913523477,
+  "near": {
+   "building": {
+    "metres": 10.57,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58179/25872.pbf"
+   }
+  }
+ },
+ "overture-6b0f5da9-b416-4bbd-97ba-88ff03da7afd": {
+  "lon": 139.64718818642723,
+  "lat": 35.4269761512547,
+  "near": {
+   "building": {
+    "metres": 2.76,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58190/25863.pbf"
+   }
+  }
+ },
+ "overture-906e3e67-55f2-4d27-afad-b1fd4222e01b": {
+  "lon": 139.2938947,
+  "lat": 35.4762567,
+  "near": {
+   "building": {
+    "metres": 16.04,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58125/25852.pbf"
+   }
+  }
+ },
+ "overture-509bc154-bc04-4eaf-b100-799288d515ea": {
+  "lon": 139.214024,
+  "lat": 35.457206,
+  "near": {}
+ },
+ "overture-0b80dd36-6f75-4642-82e8-94f938727364": {
+  "lon": 139.41246923,
+  "lat": 35.4445881721,
+  "near": {
+   "building": {
+    "metres": 35.48,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58147/25859.pbf"
+   }
+  }
+ },
+ "overture-597c8245-db6c-4f35-8986-e489b5fdc90a": {
+  "lon": 137.4659914,
+  "lat": 35.49029281,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57792/25849.pbf"
+   }
+  }
+ },
+ "overture-edf07ebe-f15a-44f6-ba93-02d8357b2305": {
+  "lon": 139.28169549,
+  "lat": 35.52498126,
+  "near": {
+   "waterarea": {
+    "metres": 31.09,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58123/25841.pbf"
+   },
+   "river": {
+    "metres": 31.09,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58123/25841.pbf"
+   },
+   "building": {
+    "metres": 6.22,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58123/25841.pbf"
+   }
+  }
+ },
+ "overture-f95cacdf-1f39-46a8-bef6-d6b5a91a5865": {
+  "lon": 139.4619870183669,
+  "lat": 35.492779854651815,
+  "near": {
+   "building": {
+    "metres": 16.1,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58156/25848.pbf"
+   }
+  }
+ },
+ "overture-264973f0-707f-4361-9dbd-426efcb67e80": {
+  "lon": 139.17580866568173,
+  "lat": 35.55909248904578,
+  "near": {
+   "building": {
+    "metres": 1.86,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58104/25834.pbf"
+   }
+  }
+ },
+ "overture-24c63cf9-dc7f-4e24-9fec-18a54c045916": {
+  "lon": 138.4606423799901,
+  "lat": 35.561547085574844,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57973/25833.pbf"
+   }
+  }
+ },
+ "overture-182e4e56-4429-4162-a367-ef72da64fb10": {
+  "lon": 139.0698852750493,
+  "lat": 35.55333509051278,
+  "near": {}
+ },
+ "overture-fb4e2ae7-1211-4cb0-b8dc-e62d813c5fe2": {
+  "lon": 138.88389302,
+  "lat": 35.63994779,
+  "near": {
+   "building": {
+    "metres": 0.65,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58051/25815.pbf"
+   },
+   "river": {
+    "metres": 12.53,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58051/25815.pbf"
+   }
+  }
+ },
+ "overture-c1bc7e70-c73c-44d3-8b6f-297a42262220": {
+  "lon": 138.7026037,
+  "lat": 35.61425085,
+  "near": {
+   "waterarea": {
+    "metres": 11.23,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58018/25821.pbf"
+   },
+   "river": {
+    "metres": 11.23,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58018/25821.pbf"
+   },
+   "building": {
+    "metres": 31.03,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58018/25821.pbf"
+   }
+  }
+ },
+ "overture-9f2769d6-e825-4a85-a23c-864ef9262d84": {
+  "lon": 139.44175485,
+  "lat": 35.65152045,
+  "near": {
+   "river": {
+    "metres": 31.78,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58152/25813.pbf"
+   },
+   "building": {
+    "metres": 5.37,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58152/25813.pbf"
+   }
+  }
+ },
+ "overture-623191e5-1317-4790-9e4d-4ecb21f45a7c": {
+  "lon": 139.64177513174945,
+  "lat": 35.44693839873956,
+  "near": {
+   "building": {
+    "metres": 0.89,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58189/25859.pbf"
+   }
+  }
+ },
+ "overture-b6841844-d401-42b6-a759-c06762314976": {
+  "lon": 139.6546012,
+  "lat": 35.4336854,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58191/25862.pbf"
+   }
+  }
+ },
+ "overture-1da04abc-2d6f-48d9-afde-c06ba8606e02": {
+  "lon": 139.687279,
+  "lat": 35.463248,
+  "near": {}
+ },
+ "overture-7f520d94-ae3f-4651-ae04-3442f8ea7666": {
+  "lon": 139.6509742,
+  "lat": 35.5885462,
+  "near": {
+   "waterarea": {
+    "metres": 34.06,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58190/25827.pbf"
+   },
+   "river": {
+    "metres": 34.06,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58190/25827.pbf"
+   },
+   "building": {
+    "metres": 8.05,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58190/25827.pbf"
+   }
+  }
+ },
+ "overture-afc27137-210f-4e63-8b1c-eb1ebc08922a": {
+  "lon": 139.70549150194338,
+  "lat": 35.607384165522056,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58200/25823.pbf"
+   }
+  }
+ },
+ "overture-65f27c16-a78a-4f99-ae42-7edb8010b73c": {
+  "lon": 139.73574619726926,
+  "lat": 35.63043143710343,
+  "near": {
+   "waterarea": {
+    "metres": 3.37,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58206/25818.pbf"
+   },
+   "river": {
+    "metres": 3.37,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58206/25818.pbf"
+   },
+   "building": {
+    "metres": 21.34,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58206/25818.pbf"
+   }
+  }
+ },
+ "overture-9267562c-f286-4a1b-91be-04e0ab700133": {
+  "lon": 139.22014896729908,
+  "lat": 35.689390745568495,
+  "near": {
+   "waterarea": {
+    "metres": 8.7,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58112/25804.pbf"
+   },
+   "river": {
+    "metres": 8.7,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58112/25804.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58112/25804.pbf"
+   }
+  }
+ },
+ "overture-e7ab91fc-3659-4665-9e68-2848300ccf3b": {
+  "lon": 138.94939302,
+  "lat": 35.66086112,
+  "near": {
+   "waterarea": {
+    "metres": 36.25,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58062/25811.pbf"
+   },
+   "river": {
+    "metres": 36.25,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58062/25811.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58062/25811.pbf"
+   }
+  }
+ },
+ "overture-bf4ef958-0239-451d-ac49-fcbb549e68b5": {
+  "lon": 139.6412494,
+  "lat": 35.6819198,
+  "near": {
+   "waterarea": {
+    "metres": 11.69,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58188/25806.pbf"
+   },
+   "river": {
+    "metres": 11.69,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58188/25806.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58188/25806.pbf"
+   }
+  }
+ },
+ "overture-d8374120-4a9f-497b-b92f-78026e149a8a": {
+  "lon": 139.5376431941986,
+  "lat": 35.70216939499888,
+  "near": {
+   "building": {
+    "metres": 0.8,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58170/25801.pbf"
+   }
+  }
+ },
+ "overture-ffb5b9fa-09f0-4f8c-9262-6568e05b5231": {
+  "lon": 138.41654787,
+  "lat": 35.77906005,
+  "near": {}
+ },
+ "overture-2e1340dc-b06f-4783-8f1f-c20867b146d3": {
+  "lon": 139.28545,
+  "lat": 35.78539,
+  "near": {
+   "building": {
+    "metres": 8.67,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58124/25783.pbf"
+   }
+  }
+ },
+ "overture-d69bd177-ac22-4462-8c6f-886b5a91d932": {
+  "lon": 138.5368240459889,
+  "lat": 35.76094803484669,
+  "near": {
+   "river": {
+    "metres": 24.37,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57987/25788.pbf"
+   },
+   "building": {
+    "metres": 22.01,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57987/25788.pbf"
+   }
+  }
+ },
+ "overture-f10fde68-d5a3-4de9-b039-de87c2973b97": {
+  "lon": 139.44392322,
+  "lat": 35.76899117,
+  "near": {
+   "waterarea": {
+    "metres": 8.42,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58152/25786.pbf"
+   },
+   "river": {
+    "metres": 8.42,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58152/25786.pbf"
+   },
+   "building": {
+    "metres": 38.8,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58152/25786.pbf"
+   }
+  }
+ },
+ "overture-57999e79-17a2-4633-a834-b1fec6a3cfb4": {
+  "lon": 137.02903378,
+  "lat": 35.85590529,
+  "near": {
+   "waterarea": {
+    "metres": 28.49,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57713/25767.pbf"
+   },
+   "river": {
+    "metres": 11.26,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57713/25767.pbf"
+   },
+   "building": {
+    "metres": 5.92,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57713/25767.pbf"
+   }
+  }
+ },
+ "overture-99bc2059-7022-4716-8160-b00778bc055f": {
+  "lon": 138.43526549,
+  "lat": 35.85351511,
+  "near": {
+   "waterarea": {
+    "metres": 17.57,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57969/25767.pbf"
+   },
+   "river": {
+    "metres": 17.57,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57969/25767.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57969/25767.pbf"
+   }
+  }
+ },
+ "overture-2038d51b-6d58-493f-8989-ff44336d047e": {
+  "lon": 138.455538,
+  "lat": 35.852464,
+  "near": {}
+ },
+ "overture-3d11c18e-3836-4484-8e10-bb871f2b8a9d": {
+  "lon": 139.33121792603,
+  "lat": 35.872733075374,
+  "near": {
+   "waterarea": {
+    "metres": 30.55,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58132/25763.pbf"
+   },
+   "river": {
+    "metres": 30.55,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58132/25763.pbf"
+   },
+   "building": {
+    "metres": 4.44,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58132/25763.pbf"
+   }
+  }
+ },
+ "overture-895fa264-3f3c-4a4c-bd87-668e0beb8ab7": {
+  "lon": 138.91501619,
+  "lat": 35.79087106,
+  "near": {
+   "river": {
+    "metres": 15.35,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58056/25782.pbf"
+   },
+   "building": {
+    "metres": 6.31,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58056/25782.pbf"
+   }
+  }
+ },
+ "overture-07ba68d6-9329-4af3-a6bf-f3599ce5ea23": {
+  "lon": 138.72178693,
+  "lat": 35.79441079,
+  "near": {
+   "waterarea": {
+    "metres": 11.96,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58021/25781.pbf"
+   },
+   "river": {
+    "metres": 11.96,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58021/25781.pbf"
+   },
+   "building": {
+    "metres": 4.06,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58021/25781.pbf"
+   }
+  }
+ },
+ "overture-95480b08-0961-4288-a570-804bf1f824e7": {
+  "lon": 139.55679953098297,
+  "lat": 35.731829849103875,
+  "near": {
+   "river": {
+    "metres": 22.55,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58173/25795.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58173/25795.pbf"
+   }
+  }
+ },
+ "overture-e92a914d-a293-438d-a4c4-7d84489c8d5b": {
+  "lon": 139.6213792,
+  "lat": 35.7410265,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58185/25793.pbf"
+   }
+  }
+ },
+ "overture-244f631e-0e15-432b-9a92-8b7045858972": {
+  "lon": 139.65729483,
+  "lat": 35.73957516,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58191/25793.pbf"
+   }
+  }
+ },
+ "overture-a097a694-c204-447e-a330-46a05ef2ded8": {
+  "lon": 139.654781,
+  "lat": 35.739803,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58191/25793.pbf"
+   }
+  }
+ },
+ "overture-a42fa407-4b56-47c5-aee7-20e07c56b94d": {
+  "lon": 139.62679729889,
+  "lat": 35.777983441003,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58186/25784.pbf"
+   }
+  }
+ },
+ "overture-f631e251-6746-474f-80e6-24281cd97744": {
+  "lon": 139.64558098,
+  "lat": 35.82175727,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58189/25775.pbf"
+   }
+  }
+ },
+ "overture-0aba0bf0-92e6-45a3-b5c8-66e35bafacf3": {
+  "lon": 139.69414379,
+  "lat": 35.78382328,
+  "near": {
+   "waterarea": {
+    "metres": 2.94,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58198/25783.pbf"
+   },
+   "river": {
+    "metres": 2.94,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58198/25783.pbf"
+   },
+   "building": {
+    "metres": 2.29,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58198/25783.pbf"
+   }
+  }
+ },
+ "overture-0fd5638d-fbdc-4dde-ba43-5c6106fb7355": {
+  "lon": 137.70302571,
+  "lat": 36.04639557,
+  "near": {
+   "waterarea": {
+    "metres": 16.9,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57836/25724.pbf"
+   },
+   "river": {
+    "metres": 16.9,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57836/25724.pbf"
+   },
+   "building": {
+    "metres": 3.06,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57836/25724.pbf"
+   }
+  }
+ },
+ "overture-a0decb86-5370-4b8c-8fe0-97225033148a": {
+  "lon": 137.642031,
+  "lat": 35.948572,
+  "near": {
+   "waterarea": {
+    "metres": 3.84,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57824/25746.pbf"
+   },
+   "river": {
+    "metres": 3.84,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57824/25746.pbf"
+   },
+   "building": {
+    "metres": 1.1,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57824/25746.pbf"
+   }
+  }
+ },
+ "overture-84e27443-43c4-4703-939b-686fb26e009b": {
+  "lon": 137.3092899,
+  "lat": 35.92613221,
+  "near": {
+   "waterarea": {
+    "metres": 39.97,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57764/25751.pbf"
+   },
+   "river": {
+    "metres": 37.07,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57764/25751.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57764/25751.pbf"
+   }
+  }
+ },
+ "overture-eacd9037-15e8-4b97-950c-330ceac95a40": {
+  "lon": 136.62379131665,
+  "lat": 36.360668172162,
+  "near": {
+   "waterarea": {
+    "metres": 33.72,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57639/25653.pbf"
+   },
+   "river": {
+    "metres": 17.29,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57639/25653.pbf"
+   },
+   "building": {
+    "metres": 15.18,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57639/25653.pbf"
+   }
+  }
+ },
+ "overture-32e77570-0830-47f3-a6ab-02d9c731cc6f": {
+  "lon": 138.23788287497402,
+  "lat": 35.88304482080479,
+  "near": {
+   "waterarea": {
+    "metres": 4.4,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57933/25761.pbf"
+   },
+   "river": {
+    "metres": 4.4,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57933/25761.pbf"
+   },
+   "building": {
+    "metres": 7.07,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57933/25761.pbf"
+   }
+  }
+ },
+ "overture-f392ca71-9c41-4577-826b-9be98ff7e2b5": {
+  "lon": 138.3087661,
+  "lat": 35.8739261,
+  "near": {
+   "waterarea": {
+    "metres": 13.05,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57946/25763.pbf"
+   },
+   "river": {
+    "metres": 13.05,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57946/25763.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57946/25763.pbf"
+   }
+  }
+ },
+ "overture-2aef4148-282c-4d7e-b9d1-c6ac53848a5e": {
+  "lon": 138.262124,
+  "lat": 36.054624,
+  "near": {
+   "waterarea": {
+    "metres": 4.32,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57937/25722.pbf"
+   },
+   "river": {
+    "metres": 4.32,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57937/25722.pbf"
+   },
+   "building": {
+    "metres": 2.92,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57937/25722.pbf"
+   }
+  }
+ },
+ "overture-45f8009f-b044-4853-a460-b73b7ac84aa8": {
+  "lon": 138.276698,
+  "lat": 36.000638,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57940/25734.pbf"
+   }
+  }
+ },
+ "overture-c14248f9-adf0-495c-9419-e60e2ab3cf8e": {
+  "lon": 138.1378064,
+  "lat": 36.0772625,
+  "near": {
+   "waterarea": {
+    "metres": 24.21,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57915/25717.pbf"
+   },
+   "river": {
+    "metres": 24.21,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57915/25717.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57915/25717.pbf"
+   }
+  }
+ },
+ "overture-75aca61a-31d8-462d-9daa-5a61f19efca8": {
+  "lon": 137.90566413,
+  "lat": 36.33708641,
+  "near": {
+   "waterarea": {
+    "metres": 12.83,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57872/25659.pbf"
+   },
+   "river": {
+    "metres": 12.83,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57872/25659.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57872/25659.pbf"
+   }
+  }
+ },
+ "overture-c7d6e8ef-b69f-4dc2-9bd0-ee36957f32a2": {
+  "lon": 137.90693949,
+  "lat": 36.3377907314,
+  "near": {
+   "waterarea": {
+    "metres": 18.13,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57873/25658.pbf"
+   },
+   "river": {
+    "metres": 18.13,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57873/25658.pbf"
+   },
+   "building": {
+    "metres": 27.5,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57873/25658.pbf"
+   }
+  }
+ },
+ "overture-f639ccbf-48bf-4137-9259-aac56b4b3731": {
+  "lon": 138.2753405,
+  "lat": 36.3981712,
+  "near": {
+   "river": {
+    "metres": 31.2,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57940/25645.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57940/25645.pbf"
+   }
+  }
+ },
+ "overture-05fa9161-263a-4967-8145-66a2d4829417": {
+  "lon": 138.93079467888387,
+  "lat": 36.41043477495981,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58059/25642.pbf"
+   }
+  }
+ },
+ "overture-c7633eb9-9318-45d0-a29a-0d5759b33c5d": {
+  "lon": 136.92921528643433,
+  "lat": 37.13258511399129,
+  "near": {
+   "building": {
+    "metres": 8.97,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57695/25478.pbf"
+   }
+  }
+ },
+ "overture-365fa788-3df8-4dea-a364-e30253c3f11d": {
+  "lon": 136.983583,
+  "lat": 37.148886,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57705/25474.pbf"
+   }
+  }
+ },
+ "overture-bef1389c-fc9a-4137-8a56-b280f9e193ae": {
+  "lon": 137.825267,
+  "lat": 36.922572,
+  "near": {
+   "building": {
+    "metres": 21.7,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57858/25526.pbf"
+   }
+  }
+ },
+ "overture-dc2f0f12-01bf-4e6a-b790-1bd912def32f": {
+  "lon": 138.18134028,
+  "lat": 36.78614593,
+  "near": {
+   "waterarea": {
+    "metres": 13.44,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57923/25557.pbf"
+   },
+   "river": {
+    "metres": 13.44,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57923/25557.pbf"
+   },
+   "building": {
+    "metres": 14.03,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57923/25557.pbf"
+   }
+  }
+ },
+ "overture-628c308e-d26e-42d2-97bb-45e44d55f54f": {
+  "lon": 138.50256632,
+  "lat": 37.31843256,
+  "near": {
+   "building": {
+    "metres": 8.05,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57981/25435.pbf"
+   }
+  }
+ },
+ "overture-31bbd34d-d0fb-4292-8274-669d2ac2792d": {
+  "lon": 138.65245934,
+  "lat": 37.51284502,
+  "near": {
+   "waterarea": {
+    "metres": 34.74,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58008/25391.pbf"
+   },
+   "coastline": {
+    "metres": 34.74,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58008/25391.pbf"
+   },
+   "building": {
+    "metres": 1.33,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58008/25391.pbf"
+   }
+  }
+ },
+ "overture-69947d05-2ae7-44a8-a1e7-677e5fab9c6e": {
+  "lon": 138.86906982,
+  "lat": 37.02832635,
+  "near": {
+   "waterarea": {
+    "metres": 11.68,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58048/25502.pbf"
+   },
+   "river": {
+    "metres": 11.68,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58048/25502.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58048/25502.pbf"
+   }
+  }
+ },
+ "overture-f3e5e63c-4722-4ba4-9147-9224b2970a94": {
+  "lon": 139.076,
+  "lat": 35.9903,
+  "near": {
+   "building": {
+    "metres": 20.5,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58085/25737.pbf"
+   }
+  }
+ },
+ "overture-527cadc4-4ff4-49eb-8b19-ae90f764448a": {
+  "lon": 139.11604998,
+  "lat": 35.98371897,
+  "near": {
+   "waterarea": {
+    "metres": 6.58,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58093/25738.pbf"
+   },
+   "river": {
+    "metres": 6.58,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58093/25738.pbf"
+   },
+   "building": {
+    "metres": 2.97,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58093/25738.pbf"
+   }
+  }
+ },
+ "overture-74606cf4-8559-4429-8b66-0d7a85162256": {
+  "lon": 139.17732123,
+  "lat": 36.07040999,
+  "near": {
+   "river": {
+    "metres": 20.44,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58104/25719.pbf"
+   },
+   "building": {
+    "metres": 9.09,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58104/25719.pbf"
+   }
+  }
+ },
+ "overture-3631c0ce-908a-4de6-b1c4-5f6c97d35434": {
+  "lon": 139.02537526,
+  "lat": 36.12053775,
+  "near": {
+   "waterarea": {
+    "metres": 16.36,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58076/25707.pbf"
+   },
+   "river": {
+    "metres": 14.38,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58076/25707.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58076/25707.pbf"
+   }
+  }
+ },
+ "overture-401f21c8-7f3f-499c-a839-5223f5ec8941": {
+  "lon": 139.057893,
+  "lat": 36.154682,
+  "near": {
+   "building": {
+    "metres": 3.67,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58082/25700.pbf"
+   }
+  }
+ },
+ "overture-545117b7-7590-4ab9-8b50-93673f2f6103": {
+  "lon": 139.3780731122476,
+  "lat": 36.27679295738559,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58140/25672.pbf"
+   },
+   "waterarea": {
+    "metres": 34.52,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58141/25672.pbf"
+   },
+   "river": {
+    "metres": 34.52,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58141/25672.pbf"
+   }
+  }
+ },
+ "overture-0a8f6660-9a45-4dd3-82d3-908177545d0a": {
+  "lon": 139.672400813,
+  "lat": 35.8788936316,
+  "near": {
+   "building": {
+    "metres": 18.12,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58194/25762.pbf"
+   }
+  }
+ },
+ "overture-84d0299f-4606-4f3e-a47a-215fb031fa30": {
+  "lon": 139.70778423239,
+  "lat": 36.195583869563,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58201/25690.pbf"
+   }
+  }
+ },
+ "overture-8b86d257-f954-42af-bc95-778c8f96731c": {
+  "lon": 138.965698,
+  "lat": 36.54001,
+  "near": {}
+ },
+ "overture-ae9fca9e-38e7-4ce7-9f64-63d4d59c0083": {
+  "lon": 139.0450648,
+  "lat": 36.6201023,
+  "near": {
+   "waterarea": {
+    "metres": 23.32,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58080/25595.pbf"
+   },
+   "river": {
+    "metres": 23.32,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58080/25595.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58080/25594.pbf"
+   }
+  }
+ },
+ "overture-e5a78326-7a10-493d-b523-5154f5a94324": {
+  "lon": 139.10254023,
+  "lat": 36.35702094,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58090/25654.pbf"
+   }
+  }
+ },
+ "overture-17875a14-32c8-4393-8b7a-b8a736b4cd4e": {
+  "lon": 139.22969518943358,
+  "lat": 36.29621062834094,
+  "near": {
+   "building": {
+    "metres": 0.9,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58114/25668.pbf"
+   }
+  }
+ },
+ "overture-e4396353-5ef0-4ce4-b002-5fa3dd92ae28": {
+  "lon": 139.6005669,
+  "lat": 36.324135,
+  "near": {
+   "building": {
+    "metres": 11.58,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58181/25661.pbf"
+   }
+  }
+ },
+ "overture-b426923e-573f-428d-9037-960a57fc8c0f": {
+  "lon": 139.08120417,
+  "lat": 37.192249,
+  "near": {
+   "waterarea": {
+    "metres": 2.75,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58086/25464.pbf"
+   },
+   "river": {
+    "metres": 2.75,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58086/25464.pbf"
+   },
+   "building": {
+    "metres": 17.82,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58087/25464.pbf"
+   }
+  }
+ },
+ "overture-26d7f869-d63a-47a5-8b15-46568d13b562": {
+  "lon": 139.0818103,
+  "lat": 36.55841382,
+  "near": {
+   "waterarea": {
+    "metres": 20.4,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58087/25608.pbf"
+   },
+   "river": {
+    "metres": 20.4,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58087/25608.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58087/25608.pbf"
+   }
+  }
+ },
+ "overture-45ff0ae7-12ff-4588-92e9-c80699a2b143": {
+  "lon": 139.15673135,
+  "lat": 36.46793695,
+  "near": {
+   "waterarea": {
+    "metres": 6.05,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58100/25629.pbf"
+   },
+   "river": {
+    "metres": 6.05,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58100/25629.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58100/25629.pbf"
+   }
+  }
+ },
+ "overture-28042bb8-ea30-4245-b073-7f832fb4c5f8": {
+  "lon": 139.19399932833585,
+  "lat": 36.610976738337556,
+  "near": {
+   "waterarea": {
+    "metres": 5.24,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58107/25597.pbf"
+   },
+   "river": {
+    "metres": 5.24,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58107/25597.pbf"
+   }
+  }
+ },
+ "overture-d2ec65da-e48d-49db-bac0-3247a7a7ed11": {
+  "lon": 139.30204236,
+  "lat": 36.46902096,
+  "near": {
+   "waterarea": {
+    "metres": 13.15,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58127/25629.pbf"
+   },
+   "river": {
+    "metres": 13.15,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58127/25629.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58127/25629.pbf"
+   }
+  }
+ },
+ "overture-4e88d850-8a37-4170-89c3-99727857eafc": {
+  "lon": 139.2946486698702,
+  "lat": 36.803489354810885,
+  "near": {}
+ },
+ "overture-2779be38-2e8b-4474-b982-97dacc611eb8": {
+  "lon": 139.40428405,
+  "lat": 36.41742711,
+  "near": {
+   "river": {
+    "metres": 7.57,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58145/25640.pbf"
+   },
+   "building": {
+    "metres": 12.99,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58145/25640.pbf"
+   }
+  }
+ },
+ "overture-b53c549e-eaca-4804-82da-6488e7d42df9": {
+  "lon": 139.412059,
+  "lat": 36.493084,
+  "near": {
+   "waterarea": {
+    "metres": 37.86,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58147/25623.pbf"
+   },
+   "river": {
+    "metres": 9.29,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58147/25623.pbf"
+   },
+   "building": {
+    "metres": 0.49,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58147/25623.pbf"
+   }
+  }
+ },
+ "overture-0eadbafc-888b-4126-86ba-b261a4d75d9b": {
+  "lon": 139.45383879,
+  "lat": 36.42275531,
+  "near": {
+   "river": {
+    "metres": 8.37,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58154/25639.pbf"
+   },
+   "building": {
+    "metres": 3.43,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58154/25639.pbf"
+   }
+  }
+ },
+ "overture-2789046f-2315-4a8f-a41d-282982ec7f45": {
+  "lon": 139.497953081113,
+  "lat": 36.49288565674605,
+  "near": {
+   "waterarea": {
+    "metres": 12.19,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58162/25623.pbf"
+   },
+   "river": {
+    "metres": 12.19,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58162/25623.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58162/25623.pbf"
+   }
+  }
+ },
+ "overture-847c589e-f78e-4a48-9ff7-b33abb62f6fb": {
+  "lon": 139.4956494860642,
+  "lat": 38.02188149426811,
+  "near": {
+   "waterarea": {
+    "metres": 26.89,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58162/25274.pbf"
+   },
+   "river": {
+    "metres": 20.14,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58162/25274.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58162/25274.pbf"
+   }
+  }
+ },
+ "overture-6fb6a261-467a-4238-9838-3713ea8e2b36": {
+  "lon": 139.59877191,
+  "lat": 38.64978703,
+  "near": {
+   "building": {
+    "metres": 11.21,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58181/25128.pbf"
+   }
+  }
+ },
+ "overture-0291c92f-3c8f-47c1-95e9-921ed8eb8038": {
+  "lon": 139.61309582,
+  "lat": 36.75722296,
+  "near": {
+   "waterarea": {
+    "metres": 13.7,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58183/25563.pbf"
+   },
+   "river": {
+    "metres": 13.7,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58183/25563.pbf"
+   },
+   "building": {
+    "metres": 0.06,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58183/25563.pbf"
+   }
+  }
+ },
+ "overture-c9487661-852a-4b7b-829d-3ba1034a9733": {
+  "lon": 139.68417407,
+  "lat": 37.00085808,
+  "near": {
+   "river": {
+    "metres": 25.69,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58196/25508.pbf"
+   },
+   "building": {
+    "metres": 4.97,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58196/25508.pbf"
+   }
+  }
+ },
+ "overture-3ace02ca-0f10-41d3-a1d5-e6a9711296f1": {
+  "lon": 139.79005169,
+  "lat": 36.98129752,
+  "near": {
+   "waterarea": {
+    "metres": 5.46,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58215/25512.pbf"
+   },
+   "river": {
+    "metres": 5.46,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58215/25512.pbf"
+   },
+   "building": {
+    "metres": 7.21,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58216/25512.pbf"
+   }
+  }
+ },
+ "overture-c2a579cb-4756-471e-9f95-82de0ae88ec4": {
+  "lon": 139.7789203024386,
+  "lat": 35.86763014092561,
+  "near": {
+   "waterarea": {
+    "metres": 18.89,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58213/25764.pbf"
+   },
+   "river": {
+    "metres": 18.91,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58213/25764.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58213/25764.pbf"
+   }
+  }
+ },
+ "overture-680bc1d4-44b8-40f9-8ae1-595192d7609a": {
+  "lon": 139.801129,
+  "lat": 36.239742,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58217/25681.pbf"
+   }
+  }
+ },
+ "overture-586cb868-c040-4b12-b130-01bd3064b4aa": {
+  "lon": 139.8167992,
+  "lat": 36.3339811,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58220/25659.pbf"
+   }
+  }
+ },
+ "overture-d60f1b80-d75b-4836-b3e6-6c2dcf92bfbb": {
+  "lon": 139.81491615,
+  "lat": 36.58717,
+  "near": {
+   "waterarea": {
+    "metres": 39.94,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58220/25602.pbf"
+   },
+   "river": {
+    "metres": 39.94,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58220/25602.pbf"
+   },
+   "building": {
+    "metres": 10.52,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58220/25602.pbf"
+   }
+  }
+ },
+ "overture-66f4901b-9d75-42af-ba00-41f2750c49b4": {
+  "lon": 139.85134434999,
+  "lat": 36.539464576671,
+  "near": {
+   "building": {
+    "metres": 6.79,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58227/25613.pbf"
+   }
+  }
+ },
+ "overture-c353eb81-0757-4002-8cd6-c720195e1dba": {
+  "lon": 139.8382240167224,
+  "lat": 36.83841636542831,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58224/25545.pbf"
+   },
+   "river": {
+    "metres": 0.9,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58224/25545.pbf"
+   }
+  }
+ },
+ "overture-5556d1a4-273f-440f-842b-5b7103dc4ae0": {
+  "lon": 139.85915,
+  "lat": 36.351185,
+  "near": {
+   "waterarea": {
+    "metres": 4.82,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58228/25655.pbf"
+   },
+   "river": {
+    "metres": 4.82,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58228/25655.pbf"
+   },
+   "building": {
+    "metres": 1.34,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58228/25655.pbf"
+   }
+  }
+ },
+ "overture-dbdd3bf3-d749-4473-b445-667f9d840a18": {
+  "lon": 139.889282,
+  "lat": 35.682832,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58234/25806.pbf"
+   }
+  }
+ },
+ "overture-bd560b4a-131a-4a76-b5f4-63e27fc18189": {
+  "lon": 139.933,
+  "lat": 35.7167,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58242/25798.pbf"
+   }
+  }
+ },
+ "overture-4bcfe5ff-8f64-4cab-be9d-85591c3cfd8b": {
+  "lon": 139.9729797685,
+  "lat": 35.864416830748,
+  "near": {
+   "building": {
+    "metres": 3.61,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58249/25765.pbf"
+   }
+  }
+ },
+ "overture-1e016d8c-1cd0-481d-9379-b26ad34a49bc": {
+  "lon": 139.9764788054184,
+  "lat": 35.8231469689198,
+  "near": {
+   "building": {
+    "metres": 2.16,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58249/25774.pbf"
+   }
+  }
+ },
+ "overture-dfe0e563-1d94-4376-bd9e-26c0555c8433": {
+  "lon": 140.1290664654687,
+  "lat": 35.67206233044078,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58277/25808.pbf"
+   },
+   "river": {
+    "metres": 3.21,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58277/25808.pbf"
+   },
+   "building": {
+    "metres": 11.92,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58277/25808.pbf"
+   }
+  }
+ },
+ "overture-066de452-815c-472a-ad90-6f8eadfb076d": {
+  "lon": 140.153972,
+  "lat": 35.691652,
+  "near": {
+   "building": {
+    "metres": 10.78,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58282/25804.pbf"
+   }
+  }
+ },
+ "overture-11302ff4-832f-4ba0-9208-feb899d719d6": {
+  "lon": 140.07391,
+  "lat": 35.87757,
+  "near": {
+   "waterarea": {
+    "metres": 16.27,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58267/25762.pbf"
+   },
+   "river": {
+    "metres": 16.27,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58267/25762.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58267/25762.pbf"
+   }
+  }
+ },
+ "overture-ae168b03-f711-479a-85c9-ce0e3f17da25": {
+  "lon": 140.0554403030291,
+  "lat": 35.80133687553378,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58264/25779.pbf"
+   }
+  }
+ },
+ "overture-9696da09-1988-4950-bfd1-5fd92a59f194": {
+  "lon": 140.08637859937906,
+  "lat": 35.72935730823303,
+  "near": {
+   "building": {
+    "metres": 27.5,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58269/25795.pbf"
+   }
+  }
+ },
+ "overture-a717e872-3fa5-41c0-80e7-ecf2fd5d8864": {
+  "lon": 140.0888697117113,
+  "lat": 35.72961196423194,
+  "near": {
+   "building": {
+    "metres": 4.73,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58270/25795.pbf"
+   }
+  }
+ },
+ "overture-ced85f38-15f4-4734-b004-a8869116cfc5": {
+  "lon": 140.59410098,
+  "lat": 35.7601247,
+  "near": {
+   "waterarea": {
+    "metres": 13.26,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58362/25788.pbf"
+   },
+   "river": {
+    "metres": 6.08,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58362/25788.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58362/25788.pbf"
+   }
+  }
+ },
+ "overture-17060ace-5815-4903-87c8-499d2364cdf7": {
+  "lon": 139.8922493,
+  "lat": 36.0012022,
+  "near": {
+   "waterarea": {
+    "metres": 2.38,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58234/25734.pbf"
+   },
+   "river": {
+    "metres": 2.38,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58234/25734.pbf"
+   },
+   "building": {
+    "metres": 15.78,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58234/25734.pbf"
+   }
+  }
+ },
+ "overture-a6e1e03e-879f-4897-82c2-97e9e05aa09a": {
+  "lon": 139.93271509247,
+  "lat": 35.942558594301,
+  "near": {
+   "waterarea": {
+    "metres": 7.08,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58241/25747.pbf"
+   },
+   "river": {
+    "metres": 7.08,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58241/25747.pbf"
+   }
+  }
+ },
+ "overture-191429ea-3271-4a57-8914-a60a84fcb046": {
+  "lon": 139.937187,
+  "lat": 36.43998,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58242/25635.pbf"
+   }
+  }
+ },
+ "overture-8fbc411b-7960-4697-852a-2623bc772970": {
+  "lon": 139.995683,
+  "lat": 36.499047,
+  "near": {
+   "waterarea": {
+    "metres": 2.11,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58253/25622.pbf"
+   },
+   "river": {
+    "metres": 2.11,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58253/25622.pbf"
+   },
+   "building": {
+    "metres": 10.1,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58253/25622.pbf"
+   }
+  }
+ },
+ "overture-6471968a-f328-4e39-addb-9f53c022354b": {
+  "lon": 140.12447896853,
+  "lat": 36.22734899571639,
+  "near": {
+   "river": {
+    "metres": 27.11,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58276/25683.pbf"
+   },
+   "building": {
+    "metres": 2.71,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58276/25683.pbf"
+   }
+  }
+ },
+ "overture-b3665445-6c16-4ae0-a468-cbad15810238": {
+  "lon": 139.96343552086378,
+  "lat": 37.28713025230048,
+  "near": {
+   "building": {
+    "metres": 6.64,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58247/25443.pbf"
+   }
+  }
+ },
+ "overture-bee14337-aa15-406d-a6c6-ea5faff34a0d": {
+  "lon": 140.033,
+  "lat": 36.8667,
+  "near": {
+   "waterarea": {
+    "metres": 18.31,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58260/25538.pbf"
+   },
+   "river": {
+    "metres": 18.31,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58260/25538.pbf"
+   },
+   "building": {
+    "metres": 4.81,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58260/25538.pbf"
+   }
+  }
+ },
+ "overture-00c85ea5-1423-41b6-8983-dd09aebfd1ab": {
+  "lon": 140.482837,
+  "lat": 36.3234683,
+  "near": {
+   "building": {
+    "metres": 1.67,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58342/25662.pbf"
+   }
+  }
+ },
+ "overture-02c2da5a-5061-474d-a788-a1273f19488b": {
+  "lon": 140.51524353027344,
+  "lat": 36.40909194946289,
+  "near": {
+   "waterarea": {
+    "metres": 34.76,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58347/25642.pbf"
+   },
+   "river": {
+    "metres": 34.76,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58347/25642.pbf"
+   },
+   "building": {
+    "metres": 2.44,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58348/25642.pbf"
+   }
+  }
+ },
+ "overture-7d6d3eb7-ca96-44e0-8b17-3754a7361596": {
+  "lon": 140.56617869,
+  "lat": 36.30897631,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58357/25665.pbf"
+   }
+  }
+ },
+ "overture-f181eec2-9af7-4b4f-b7ac-ab7a2196a84e": {
+  "lon": 140.30374,
+  "lat": 36.89731,
+  "near": {
+   "river": {
+    "metres": 21.58,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58309/25531.pbf"
+   }
+  }
+ },
+ "overture-cf565c97-2696-4f34-ade6-989f76625c09": {
+  "lon": 140.27874227,
+  "lat": 36.7958955,
+  "near": {
+   "river": {
+    "metres": 20.22,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58305/25555.pbf"
+   },
+   "building": {
+    "metres": 12.84,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58304/25555.pbf"
+   }
+  }
+ },
+ "overture-1d1f2ea5-e4e2-46bc-9d6d-44ac0e0d87e8": {
+  "lon": 140.26067562974384,
+  "lat": 37.54365352919842,
+  "near": {
+   "building": {
+    "metres": 13.09,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58301/25384.pbf"
+   }
+  }
+ },
+ "overture-27ee5bb6-0fba-41eb-a69d-51b51053c43d": {
+  "lon": 140.692046,
+  "lat": 36.767485,
+  "near": {
+   "waterarea": {
+    "metres": 37.34,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58380/25561.pbf"
+   },
+   "river": {
+    "metres": 37.34,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58380/25561.pbf"
+   },
+   "building": {
+    "metres": 17.04,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58380/25561.pbf"
+   }
+  }
+ },
+ "overture-5ec88634-8e85-4876-ac18-805c82c14850": {
+  "lon": 140.58896,
+  "lat": 36.86088,
+  "near": {
+   "river": {
+    "metres": 20.45,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58361/25540.pbf"
+   }
+  }
+ },
+ "overture-220f8fee-2dcc-4386-be86-46971f59cbd1": {
+  "lon": 140.59751863,
+  "lat": 36.77771963,
+  "near": {
+   "river": {
+    "metres": 38.12,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58362/25559.pbf"
+   },
+   "building": {
+    "metres": 4.63,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58363/25559.pbf"
+   }
+  }
+ },
+ "overture-82de8d29-c2eb-4616-b5d5-1016544a7324": {
+  "lon": 139.84628084,
+  "lat": 37.91556149,
+  "near": {
+   "building": {
+    "metres": 22.92,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58226/25298.pbf"
+   }
+  }
+ },
+ "overture-30e4a935-d13e-453d-b4b9-dfc43a3aacb5": {
+  "lon": 140.369914,
+  "lat": 38.016109,
+  "near": {
+   "waterarea": {
+    "metres": 18.04,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58321/25275.pbf"
+   },
+   "river": {
+    "metres": 18.04,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58321/25275.pbf"
+   },
+   "building": {
+    "metres": 1.92,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58321/25275.pbf"
+   }
+  }
+ },
+ "overture-f1669088-1306-447d-925e-542050a712c6": {
+  "lon": 140.4490751,
+  "lat": 37.7618612,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58335/25334.pbf"
+   }
+  }
+ },
+ "overture-eac7d101-435f-471c-a675-b91dca482ab9": {
+  "lon": 140.38679895,
+  "lat": 38.16628487,
+  "near": {
+   "waterarea": {
+    "metres": 28.7,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58324/25240.pbf"
+   },
+   "river": {
+    "metres": 28.7,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58324/25240.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58324/25240.pbf"
+   }
+  }
+ },
+ "overture-b2476252-3250-4fd5-879c-b44c735d9f9a": {
+  "lon": 140.60902538,
+  "lat": 38.11852357,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58365/25251.pbf"
+   }
+  }
+ },
+ "overture-0c28ecb6-dae3-4f35-b8ea-484547de97c9": {
+  "lon": 140.87769884,
+  "lat": 37.75334913,
+  "near": {}
+ },
+ "overture-33d832e4-fc0c-4224-a36a-56bd3a710cd1": {
+  "lon": 141.0680995,
+  "lat": 38.3767546,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58448/25191.pbf"
+   }
+  }
+ },
+ "overture-a6239d6f-066b-4c5e-ae25-68aea75e1b0c": {
+  "lon": 139.851411,
+  "lat": 38.890707,
+  "near": {
+   "building": {
+    "metres": 21.32,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58227/25072.pbf"
+   }
+  }
+ },
+ "overture-730c99e1-f376-4e4f-95d4-7c0fa72901ef": {
+  "lon": 139.913606,
+  "lat": 39.157882,
+  "near": {}
+ },
+ "overture-3e938a68-b0b6-417e-b3f9-c581ac3b809c": {
+  "lon": 140.1232582,
+  "lat": 39.1624945,
+  "near": {
+   "waterarea": {
+    "metres": 20.74,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58276/25008.pbf"
+   },
+   "river": {
+    "metres": 20.74,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58276/25008.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58276/25008.pbf"
+   }
+  }
+ },
+ "overture-b89c1fe6-6277-4ca0-8748-488d72955cfa": {
+  "lon": 140.19842792,
+  "lat": 39.78494785,
+  "near": {
+   "waterarea": {
+    "metres": 6.26,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58290/24861.pbf"
+   },
+   "river": {
+    "metres": 6.26,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58290/24861.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58290/24861.pbf"
+   }
+  }
+ },
+ "overture-6d82539c-997f-412f-8451-9e19bee4cfd9": {
+  "lon": 140.71506454,
+  "lat": 39.72681824,
+  "near": {
+   "waterarea": {
+    "metres": 7.21,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58384/24875.pbf"
+   },
+   "river": {
+    "metres": 7.21,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58384/24875.pbf"
+   },
+   "building": {
+    "metres": 0.85,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58384/24875.pbf"
+   }
+  }
+ },
+ "overture-88e9bcc9-6a49-4319-913a-8a147e55d9dc": {
+  "lon": 140.44678102176104,
+  "lat": 40.531772738420536,
+  "near": {
+   "waterarea": {
+    "metres": 11.8,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58335/24683.pbf"
+   },
+   "river": {
+    "metres": 11.8,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58335/24683.pbf"
+   },
+   "building": {
+    "metres": 32.43,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58335/24683.pbf"
+   }
+  }
+ },
+ "overture-a9c48029-115a-47cc-a216-3e013d8f468e": {
+  "lon": 140.481813,
+  "lat": 40.596941,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58341/24668.pbf"
+   }
+  }
+ },
+ "overture-6f9edf7f-13c5-4e16-b8b5-ca60f2304c37": {
+  "lon": 140.541852,
+  "lat": 42.821757,
+  "near": {}
+ },
+ "overture-1e2eed90-23cd-4336-afa1-ad3c3e0c560b": {
+  "lon": 140.6460867,
+  "lat": 41.9611308,
+  "near": {
+   "building": {
+    "metres": 2.12,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58371/24337.pbf"
+   }
+  }
+ },
+ "overture-b28ae2f9-2d37-4dd3-a299-10bf18a00553": {
+  "lon": 140.67874013,
+  "lat": 41.98133096,
+  "near": {}
+ },
+ "overture-834deab6-d062-415b-b637-05826de3d9e0": {
+  "lon": 140.674809,
+  "lat": 41.983708,
+  "near": {
+   "waterarea": {
+    "metres": 19.86,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58377/24332.pbf"
+   },
+   "river": {
+    "metres": 19.86,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58377/24332.pbf"
+   }
+  }
+ },
+ "overture-82d057af-ac6c-484a-a68e-67d08aff1855": {
+  "lon": 140.67566156387,
+  "lat": 42.832076339198,
+  "near": {}
+ },
+ "overture-aee06c8e-6c1e-45d4-b5f9-a3e0c0b97259": {
+  "lon": 140.98325656,
+  "lat": 39.91085013,
+  "near": {
+   "waterarea": {
+    "metres": 35.97,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58433/24831.pbf"
+   },
+   "river": {
+    "metres": 35.97,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58433/24831.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58433/24831.pbf"
+   }
+  }
+ },
+ "overture-72145c8b-5748-49c5-bd61-45efc6eff68e": {
+  "lon": 141.0287496974201,
+  "lat": 39.91746238778931,
+  "near": {
+   "building": {
+    "metres": 2.04,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58441/24830.pbf"
+   }
+  }
+ },
+ "overture-a79a700f-7fca-47e5-b32d-e1b5dae7299e": {
+  "lon": 140.96571007,
+  "lat": 39.12118658,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58430/25018.pbf"
+   },
+   "waterarea": {
+    "metres": 14.87,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58430/25018.pbf"
+   },
+   "river": {
+    "metres": 14.87,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58430/25018.pbf"
+   }
+  }
+ },
+ "overture-ce265c52-1e21-4b17-b545-95f500042362": {
+  "lon": 140.734346,
+  "lat": 41.773141,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58387/24383.pbf"
+   }
+  }
+ },
+ "overture-a508dae9-b871-4758-ac05-d3d112e4e668": {
+  "lon": 140.7254041018071,
+  "lat": 41.77256986632415,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58386/24383.pbf"
+   }
+  }
+ },
+ "overture-3c299283-4f7e-463c-a05a-36e9eb72c375": {
+  "lon": 140.81883105,
+  "lat": 41.14050007,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58403/24537.pbf"
+   }
+  }
+ },
+ "overture-4afb7e7d-c4de-4f35-aea8-44f47f8fdfe5": {
+  "lon": 141.022997,
+  "lat": 45.383053,
+  "near": {}
+ },
+ "overture-82e51a6d-b17b-4479-a72c-f0fd12815e0d": {
+  "lon": 141.19410759,
+  "lat": 40.08052103,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58471/24791.pbf"
+   },
+   "river": {
+    "metres": 3.14,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58471/24791.pbf"
+   },
+   "building": {
+    "metres": 17.39,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58471/24791.pbf"
+   }
+  }
+ },
+ "overture-2416f25f-1685-45cb-b37f-e19e4748503f": {
+  "lon": 141.30928516388,
+  "lat": 39.3230439814,
+  "near": {}
+ },
+ "overture-251ee54f-414c-4b7f-9c30-72bf2f9102df": {
+  "lon": 141.33566413,
+  "lat": 38.76620782,
+  "near": {
+   "waterarea": {
+    "metres": 21.31,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58497/25101.pbf"
+   },
+   "river": {
+    "metres": 21.31,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58497/25101.pbf"
+   },
+   "building": {
+    "metres": 30.43,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58497/25101.pbf"
+   }
+  }
+ },
+ "overture-2a70cbd4-cb7e-418d-9da4-674df81b3875": {
+  "lon": 141.273639,
+  "lat": 43.032407,
+  "near": {
+   "waterarea": {
+    "metres": 21.51,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58486/24073.pbf"
+   },
+   "river": {
+    "metres": 21.51,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58486/24073.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58486/24073.pbf"
+   }
+  }
+ },
+ "overture-81ed001e-db95-439b-a28a-e04f73d47fba": {
+  "lon": 143.48060151,
+  "lat": 42.52904350000001,
+  "near": {}
+ },
+ "overture-3248e646-0d61-48dd-91d0-a11499159154": {
+  "lon": 141.42460035,
+  "lat": 42.97685447,
+  "near": {
+   "waterarea": {
+    "metres": 21.63,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58513/24086.pbf"
+   },
+   "river": {
+    "metres": 20.42,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58513/24086.pbf"
+   },
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58513/24086.pbf"
+   }
+  }
+ },
+ "overture-b0cb5ad2-2cc7-4838-a51c-957c58529425": {
+  "lon": 141.4046757,
+  "lat": 43.07822282,
+  "near": {
+   "building": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58509/24061.pbf"
+   }
+  }
+ },
+ "overture-4e970150-ec57-467c-98dd-6b17d1c9eafc": {
+  "lon": 141.38358642,
+  "lat": 43.17069006,
+  "near": {
+   "waterarea": {
+    "metres": 21.47,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58506/24038.pbf"
+   },
+   "river": {
+    "metres": 21.47,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58506/24038.pbf"
+   }
+  }
+ },
+ "overture-a2995820-511f-4c55-b054-8cf503eb35cb": {
+  "lon": 141.63257432,
+  "lat": 43.20038769,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58551/24031.pbf"
+   },
+   "river": {
+    "metres": 17.68,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58551/24031.pbf"
+   }
+  }
+ },
+ "overture-f210ba1d-15e2-4805-a0da-10a883ef0078": {
+  "lon": 141.64187001,
+  "lat": 43.2138999,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58553/24027.pbf"
+   },
+   "river": {
+    "metres": 5.3,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58553/24027.pbf"
+   },
+   "building": {
+    "metres": 37.45,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58553/24027.pbf"
+   }
+  }
+ },
+ "overture-1f32d3bc-ce09-4138-a74e-77b704b13a2b": {
+  "lon": 143.18127088,
+  "lat": 43.22378058,
+  "near": {
+   "waterarea": {
+    "metres": 4.92,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58833/24025.pbf"
+   },
+   "river": {
+    "metres": 4.92,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58833/24025.pbf"
+   }
+  }
+ },
+ "overture-fa2f4bcb-7cfa-46f3-9268-6435914a6f7a": {
+  "lon": 142.76506761,
+  "lat": 43.84325357,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58757/23869.pbf"
+   },
+   "river": {
+    "metres": 1.76,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58757/23869.pbf"
+   },
+   "building": {
+    "metres": 2.88,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58757/23869.pbf"
+   }
+  }
+ },
+ "overture-209d4226-568e-48b9-b5b3-f6a33e677fcf": {
+  "lon": 144.21873903925137,
+  "lat": 43.99049499834897,
+  "near": {
+   "building": {
+    "metres": 29.53,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/59022/23832.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/2138415275": {
+  "lon": 139.313122,
+  "lat": 35.573461,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58129/25830.pbf"
+   },
+   "river": {
+    "metres": 4.04,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58129/25830.pbf"
+   },
+   "building": {
+    "metres": 30.29,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58129/25830.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/2676266378": {
+  "lon": 142.6953104,
+  "lat": 44.1128645,
+  "near": {
+   "waterarea": {
+    "metres": 6.59,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58744/23801.pbf"
+   },
+   "river": {
+    "metres": 6.59,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58744/23801.pbf"
+   },
+   "building": {
+    "metres": 31.94,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58744/23801.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/6086749795": {
+  "lon": 139.6965228,
+  "lat": 35.4511979,
+  "near": {}
+ },
+ "https://www.openstreetmap.org/node/6634066037": {
+  "lon": 130.1065757,
+  "lat": 33.5875614,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56453/26269.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/6634066038": {
+  "lon": 130.1582434,
+  "lat": 33.6145954,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56462/26263.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/6634066039": {
+  "lon": 130.207088,
+  "lat": 33.6521981,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56471/26255.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/6634066040": {
+  "lon": 130.232439,
+  "lat": 33.6420053,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56476/26257.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/6634066041": {
+  "lon": 130.1197444,
+  "lat": 33.5730626,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56455/26273.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/6634066043": {
+  "lon": 130.1594265,
+  "lat": 33.5490276,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56462/26278.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/6634066047": {
+  "lon": 130.0847467,
+  "lat": 33.5062415,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/56449/26287.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/7425426420": {
+  "lon": 140.6895881,
+  "lat": 39.8945532,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58379/24835.pbf"
+   },
+   "river": {
+    "metres": 19.71,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58379/24835.pbf"
+   },
+   "building": {
+    "metres": 29.9,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58379/24835.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/node/13437019183": {
+  "lon": 129.7577429,
+  "lat": 32.6689364,
+  "near": {}
+ },
+ "https://www.openstreetmap.org/way/83229299": {
+  "lon": 137.6687889,
+  "lat": 35.18241889849538,
+  "near": {}
+ },
+ "https://www.openstreetmap.org/way/435773625": {
+  "lon": 136.10779837118696,
+  "lat": 34.60185323556371,
+  "near": {
+   "waterarea": {
+    "metres": 2.42,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57545/26046.pbf"
+   },
+   "river": {
+    "metres": 2.42,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57545/26046.pbf"
+   },
+   "building": {
+    "metres": 19.13,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57545/26046.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/way/443497739": {
+  "lon": 139.4117574087737,
+  "lat": 35.48977103888588,
+  "near": {
+   "waterarea": {
+    "metres": 4.95,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58147/25849.pbf"
+   },
+   "river": {
+    "metres": 4.95,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58147/25849.pbf"
+   },
+   "building": {
+    "metres": 22.76,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58147/25849.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/way/538655330": {
+  "lon": 134.0943280707315,
+  "lat": 34.650807841182065,
+  "near": {
+   "waterarea": {
+    "metres": 0.81,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57179/26036.pbf"
+   },
+   "river": {
+    "metres": 0.81,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57179/26036.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/way/558159929": {
+  "lon": 139.62071230530563,
+  "lat": 35.744452510724734,
+  "near": {
+   "building": {
+    "metres": 8.36,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/58185/25792.pbf"
+   }
+  }
+ },
+ "https://www.openstreetmap.org/way/1250211154": {
+  "lon": 135.63324289820554,
+  "lat": 34.61303640024742,
+  "near": {
+   "waterarea": {
+    "metres": 0.0,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57459/26044.pbf"
+   },
+   "river": {
+    "metres": 0.6,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57459/26044.pbf"
+   },
+   "building": {
+    "metres": 2.52,
+    "tile": "https://cyberjapandata.gsi.go.jp/xyz/experimental_bvmap/16/57459/26044.pbf"
+   }
+  }
+ }
+}
