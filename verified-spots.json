@@ -1,34 +1,114 @@
 [
   {
-    "id":"miyazu-marine",
-    "structureId":"miyazu-floating-platform",
-    "name":"宮津市海洋つり場",
-    "aliases":["宮津市海洋釣り場"],
-    "prefecture":"京都府","municipality":"宮津市",
-    "lat":35.5537802,"lon":135.2639723,
-    "kind":"floating-platform",
-    "status":"restricted",
-    "note":"【当面休業】宮津市が2026年度からの休業を公表。再開の公式発表を確認するまで利用しないでください。",
-    "authorityUrl":"https://www.city.miyazu.kyoto.jp/site/turiba/",
-    "sources":["https://www.city.miyazu.kyoto.jp/site/turiba/","https://www.openstreetmap.org/way/1091806656","https://maps.gsi.go.jp/#17/35.5537802/135.2639723/&base=seamlessphoto&ls=seamlessphoto"],
-    "coordinateBasis":"国土地理院の全国最新写真とOSMの施設外形を照合し、中央の水面から矩形浮桟橋の北辺に修正。施設位置を示し、入場は不可。",
-    "coordinateStatus":"verified","checkedAt":"2026-12-17",
-    "replaces":["https://www.openstreetmap.org/way/1091806656","https://choka-archive.com/spot/3f2ba020a3/"]
+    "id": "miyazu-marine",
+    "structureId": "miyazu-floating-platform",
+    "name": "宮津市海洋つり場",
+    "aliases": [
+      "宮津市海洋釣り場"
+    ],
+    "prefecture": "京都府",
+    "municipality": "宮津市",
+    "lat": 35.5537802,
+    "lon": 135.2639723,
+    "kind": "floating-platform",
+    "status": "restricted",
+    "note": "【当面休業】宮津市が2026年度からの休業を公表。再開の公式発表を確認するまで利用しないでください。",
+    "authorityUrl": "https://www.city.miyazu.kyoto.jp/site/turiba/",
+    "sources": [
+      "https://www.city.miyazu.kyoto.jp/site/turiba/",
+      "https://www.openstreetmap.org/way/1091806656",
+      "https://maps.gsi.go.jp/#17/35.5537802/135.2639723/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真とOSMの施設外形を照合し、中央の水面から矩形浮桟橋の北辺に修正。施設位置を示し、入場は不可。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "https://www.openstreetmap.org/way/1091806656",
+      "https://choka-archive.com/spot/3f2ba020a3/"
+    ]
   },
   {
-    "id":"jogashima-js",
-    "structureId":"jogashima-js-platform",
-    "name":"城ケ島海上釣り堀Ｊ’ｓフィッシング",
-    "aliases":["城ヶ島海上釣り堀","ジェイズフィッシング","J's Fishing"],
-    "prefecture":"神奈川県","municipality":"三浦市",
-    "lat":35.1375896,"lon":139.6130776,
-    "kind":"floating-platform",
-    "status":"restricted",
-    "note":"有料施設。上投げ・釣り座の移動は禁止。指定の釣り座で下投げのみ。予約状況と営業日を施設サイトで確認してください。",
-    "authorityUrl":"https://js-fishing.com/",
-    "sources":["https://js-fishing.com/","https://www.openstreetmap.org/way/420045013","https://maps.gsi.go.jp/#17/35.1375896/139.6130776/&base=seamlessphoto&ls=seamlessphoto"],
-    "coordinateBasis":"国土地理院の全国最新写真とOSMの施設外形を照合。生けすの水面を避け西側の浮桟橋上を表示。個別の釣り座は管理者指定。",
-    "coordinateStatus":"verified","checkedAt":"2026-12-17",
-    "replaces":["https://www.openstreetmap.org/way/420045013","https://choka-archive.com/spot/b5fe7a931f/"]
+    "id": "jogashima-js",
+    "structureId": "jogashima-js-platform",
+    "name": "城ケ島海上釣り堀Ｊ’ｓフィッシング",
+    "aliases": [
+      "城ヶ島海上釣り堀",
+      "ジェイズフィッシング",
+      "J's Fishing"
+    ],
+    "prefecture": "神奈川県",
+    "municipality": "三浦市",
+    "lat": 35.1375896,
+    "lon": 139.6130776,
+    "kind": "floating-platform",
+    "status": "restricted",
+    "note": "有料施設。上投げ・釣り座の移動は禁止。指定の釣り座で下投げのみ。予約状況と営業日を施設サイトで確認してください。",
+    "authorityUrl": "https://js-fishing.com/",
+    "sources": [
+      "https://js-fishing.com/",
+      "https://www.openstreetmap.org/way/420045013",
+      "https://maps.gsi.go.jp/#17/35.1375896/139.6130776/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真とOSMの施設外形を照合。生けすの水面を避け西側の浮桟橋上を表示。個別の釣り座は管理者指定。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "https://www.openstreetmap.org/way/420045013",
+      "https://choka-archive.com/spot/b5fe7a931f/"
+    ]
+  },
+  {
+    "id": "shimonoseki-pier",
+    "structureId": "shimonoseki-pier",
+    "name": "下関フィッシングパーク",
+    "prefecture": "山口県",
+    "municipality": "下関市",
+    "lat": 34.0607214,
+    "lon": 130.901134,
+    "kind": "pier",
+    "aliases": [],
+    "authorityUrl": "https://shimonoseki-fishingpark.com/guide.html",
+    "replaces": [
+      "https://www.openstreetmap.org/node/3304396752",
+      "https://choka-archive.com/spot/ff6cd438f4/"
+    ],
+    "sources": [
+      "https://shimonoseki-fishingpark.com/guide.html",
+      "https://www.openstreetmap.org/node/3304396752",
+      "https://choka-archive.com/spot/ff6cd438f4/",
+      "https://maps.gsi.go.jp/#17/34.0607214/130.901134/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "釣台以外での釣り、投げ釣り・ルアーは禁止。当日の開園情報を確認してください。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真で入口から連絡橋をたどり、沖側の幅の広い釣台中央へ修正。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "wakasu-breakwater",
+    "structureId": "wakasu-breakwater",
+    "name": "若洲海浜公園 海釣り施設（防波堤）",
+    "prefecture": "東京都",
+    "municipality": "江東区",
+    "lat": 35.6135998,
+    "lon": 139.8297395,
+    "kind": "breakwater",
+    "aliases": [],
+    "authorityUrl": "https://www.tptc.co.jp/park/03_10/fishing",
+    "replaces": [
+      "https://www.openstreetmap.org/node/7250657071",
+      "https://choka-archive.com/spot/27ab2683a8/"
+    ],
+    "sources": [
+      "https://www.tptc.co.jp/park/03_10/fishing",
+      "https://www.openstreetmap.org/node/7250657071",
+      "https://choka-archive.com/spot/27ab2683a8/",
+      "https://maps.gsi.go.jp/#17/35.6135998/139.8297395/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "振りかぶり・横投げ、撒き餌は禁止。立入・釣り禁止区域を避け、開放時間を確認してください。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真で橋の西側の防波堤上にあることを確認。人工磯・護岸とは別。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
   }
 ]

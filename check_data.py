@@ -29,7 +29,7 @@ assert points and len({p["id"] for p in points}) == len(points)
 assert sorted(points,key=lambda p:p["id"]) == sorted(legacy["points"],key=lambda p:p["id"])
 print(len(points), "points in", len(index["cells"]), "cells")
 depths, = arguments("index-v2.js", "receiveDepthIndex")
-assert {"20","50","100"} <= depths.keys()
+assert {"10","20","50","100"} <= depths.keys()
 for depth, meta in depths.items():
     assert meta["cells"] and meta["features"] > 0
     if depth == "10":
