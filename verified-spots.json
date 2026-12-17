@@ -1038,5 +1038,35 @@
     "replaces": [
       "overture-d4dfaa68-e93c-4460-a208-dce7b7e23dd4"
     ]
+  },
+  {
+    "id": "ohi-akaguri",
+    "structureId": "akaguri-ring",
+    "name": "あかぐり海釣公園",
+    "aliases": [
+      "あかぐり海釣り公園"
+    ],
+    "kind": "pier",
+    "prefecture": "福井県",
+    "municipality": "おおい町",
+    "lat": 35.5249966,
+    "lon": 135.6606174,
+    "status": "restricted",
+    "note": "有料の釣り桟橋。町の案内では12月25日から2月末まで休園。観光協会の案内は12月第4日曜までで、気象条件による変動もあるため営業日を公園に確認。",
+    "authorityUrl": "https://www.town.ohi.fukui.jp/1003/64/p10033.html",
+    "sources": [
+      "https://www.town.ohi.fukui.jp/1003/64/p10033.html",
+      "https://www.wakasa-ohi.jp/akaguri-umiduri-koen/",
+      "https://www.fuku-e.com/experience/detail_2108.html",
+      "https://explore.overturemaps.org/?id=08e45d31-19d6-479f-aa8d-9053bf4e3cde",
+      "https://choka-archive.com/spot/b6a606e163/",
+      "https://maps.gsi.go.jp/#17/35.5249966/135.6606174/&base=std&ls=std"
+    ],
+    "coordinateBasis": "おおい町公表の直径55m・幅8.1mの円形釣桟橋を国土地理院の標準地図と照合。岸側から円周南側の桟橋上へ修正。全国最新写真では桟橋を判別できず。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-08e45d31-19d6-479f-aa8d-9053bf4e3cde"
+    ]
   }
 ]

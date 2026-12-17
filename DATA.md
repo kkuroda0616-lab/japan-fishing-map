@@ -67,7 +67,7 @@ location-audit.csv をまとめて反映する。新しい出典の利用許諾�
 
 ### 結果の読み方
 
-- location-audit.csv は今回の処理開始時の1,451行と追加調査733行。審査済み統合の45行を既存分を含む35施設に対応付けた。
+- location-audit.csv は今回の処理開始時の1,451行と追加調査733行。審査済み統合の46行を既存分を含む36施設に対応付けた。
   閉場は closed-facilities.json に管理者の告知URL、閉場日、照合した全IDを記録し、保留ピンからも除外する。
   施設の営業終了と釣り禁止は別集計。既存の確認済み地点と閉場IDが重なる場合はビルドを停止する。
   同一IDを再収集した行は省く。近接60m未満、または正規化した名称・別名が一致し1,500m未満の場合は要照合とする。
@@ -102,3 +102,32 @@ location-audit.csv をまとめて反映する。新しい出典の利用許諾�
 タイル本体は配布しない。gsi-screen.json に照合時の座標と近接した地物の距離・参照先を保存。
 再調査は mapbox-vector-tile 2.3.0 と Shapely 2 系で
 `python gsi_water.py location-audit.csv ../tile-cache` を実行し、続けて batch_review.py で再集計する。
+
+## 民間8サイトの調査（2026-12-17）
+
+一覧・利用条件を調査した。釣果は取り込まない。一括転載の許諾を確認できないサービスは地点データの取り込みを見送った。既存リンクの利用条件は別途注意する。
+
+| 情報源 | 一覧・出典 | 照合結果 |
+|---|---|---|
+| ツリスポ | https://tsurispot.com/spots | https://tsurispot.com/terms 第4・5条で無断複製や再配布を制限 |
+| アングラーズ | https://anglers.jp/areas | https://anglers.jp/terms/free は HTTP 202 の認証チャレンジで本文未取得。Yahoo!検索の同ページ抜粋で事前承諾なしの複製・再配布制限を確認。全文未確認 |
+| みんなの釣り図鑑 | https://tsuri-zukan.jp/sources | https://tsuri-zukan.jp/terms 第4条に無許可の複製再配布の制限。元のOSM等を直接利用 |
+| FishCast | https://fishcast.jp/spots | https://fishcast.jp/terms 第5・9条で無断複製やデータベースの相当部分の抽出を制限 |
+| CDNT | https://cd-nt.com/data/fishing | https://cd-nt.com/terms/ 過度の自動アクセス・不正スクレイピング禁止。https://cd-nt.com/about/ も確認。一括再配布の許諾は確認できず |
+| 海の釣り場情報 | https://tsuriba.info/ | https://tsuriba.info/pages/terms 無断転載・使用を制限 |
+| イシグロ | www.ishiguro-gr.com の海上釣堀・管理釣り場一覧 | 同ドメインの /rule/basic/ で無断複写、転送、リンク等を制限 |
+| またいこう | https://choka-archive.com/spots/ | https://choka-archive.com/credits/ で名称と座標の ODbL 提供を確認 |
+
+### 全国の海岸・磯・施設の調査台帳
+
+archive-review.csv は © OpenStreetMap contributors（またいこう経由、Geofabrik Japan と照合）。[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) で提供。
+https://choka-archive.com/spots.json の2,631件は47都道府県の一覧のID集合と一致。磯・岬1,611件、海岸・浜758件、釣り施設262件。
+台帳は配信用のピンに含めない。分類は元データの区分。緯度経度と県名は原典の参考値で、釣りの許可を示さない。
+screen_japan.py と同じ OSM 抽出ファイルを使い、ビルド後に以下で作成する。
+
+    python archive_review.py spots.json ways evidence spatial.json location-review.json
+
+同じ空間照合結果で再集計する場合は末尾2引数だけを渡す。
+出典URL一致157件、60m未満または正規化名一致かつ1.5km未満の要照合66件、地形のみ2,350件、名称不明45件、船・店舗等の疑い10件、施設要調査3件。自動統合しない。
+あかぐり海釣公園は町の公表寸法と地理院地図で別途確認し、出典URL一致に含めた。
+残る施設要調査は魚魚（閉店情報と県境の照合が必要）、BeachBOX（釣り施設か未確定）、フリックフィッシングフィールド（秦野観光情報で施設を確認、運営元サイトは503、釣り座未確定）。

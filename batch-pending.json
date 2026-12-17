@@ -1438,24 +1438,6 @@
   "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
  },
  {
-  "id": "overture-08e45d31-19d6-479f-aa8d-9053bf4e3cde",
-  "name": "あかぐり海釣公園",
-  "kind": "facility",
-  "url": "https://explore.overturemaps.org/?id=08e45d31-19d6-479f-aa8d-9053bf4e3cde",
-  "sources": [
-   "https://explore.overturemaps.org/?id=08e45d31-19d6-479f-aa8d-9053bf4e3cde",
-   "https://www.openstreetmap.org/way/131038929"
-  ],
-  "aliases": [],
-  "lat": 35.526163020289,
-  "lon": 135.66168213197,
-  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
-  "coordinateStatus": "pending",
-  "status": "unknown",
-  "checkedAt": null,
-  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
- },
- {
   "id": "overture-40e7392b-63b4-4260-ac98-c927c70642d3",
   "name": "くつわ池釣センター",
   "kind": "facility",
