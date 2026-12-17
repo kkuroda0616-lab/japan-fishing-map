@@ -57,3 +57,19 @@ def integrate(fixed, candidates, reviews):
         consumed.update(ids)
         structures.add(row["structureId"])
     return [p for p in candidates if p["id"] not in consumed] + list(accepted.values())
+
+
+def exclude_closed(points, closures):
+    """Suppress confirmed closures even if reimported from another data release."""
+    closed = set()
+    for entry in closures:
+        source = urlsplit(entry["authorityUrl"])
+        if (source.scheme != "https" or not source.hostname or not entry["ids"]
+                or not date.fromisoformat(entry["closedAt"]) <= date.fromisoformat(entry["checkedAt"]) <= date.today()):
+            raise ValueError("Invalid closure evidence")
+        closed.update(entry["ids"])
+    for point in points:
+        if closed.intersection([point["id"], *point.get("replaces", [])]) and (
+                point["coordinateStatus"] != "pending" or point["kind"] in {"portcandidate", "shop"}):
+            raise ValueError("Conflicting closure requires manual review")
+    return [point for point in points if point["id"] not in closed]

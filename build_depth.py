@@ -188,10 +188,11 @@ for i,row in enumerate(fixed+points):
     row.setdefault("coordinateBasis","港湾代表点" if port else row["note"] if i>=len(fixed) else "既存登録座標")
     row.setdefault("coordinateStatus","pending")
 # Optional curator file, separate from the generated review queue.
-from reviewed import integrate
+from reviewed import integrate, exclude_closed
 reviews=pathlib.Path("verified-spots.json")
 if reviews.exists():
     points=integrate(fixed,points,json.loads(reviews.read_text(encoding="utf-8")))
+points=exclude_closed(points,json.loads(pathlib.Path("closed-facilities.json").read_text(encoding="utf-8")))
 for row in fixed+points:
     x,y=math.floor(row["lon"]*100),math.floor(row["lat"]*100)
     for dx in (-1,0,1):

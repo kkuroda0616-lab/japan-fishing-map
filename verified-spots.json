@@ -361,5 +361,638 @@
     "coordinateBasis": "国土地理院の全国最新写真と管理者案内を照合。岸から北西に延びる渡り桟橋の先、北東側の釣り桟橋。",
     "coordinateStatus": "verified",
     "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "jp-eb850be5756a",
+    "structureId": "jp-eb850be5756a",
+    "name": "脇田海釣り桟橋",
+    "aliases": [],
+    "prefecture": "福岡県",
+    "municipality": "北九州市若松区",
+    "lat": 33.93842,
+    "lon": 130.7287216,
+    "kind": "pier",
+    "status": "unknown",
+    "note": "火曜・年末年始休業。強風時に閉園するため当日の開園案内を確認。",
+    "authorityUrl": "https://waita-fishingpier.com",
+    "sources": [
+      "https://waita-fishingpier.com",
+      "https://explore.overturemaps.org/?id=4f2f8f0e-5b2a-4efa-8b1e-e2c49f2f73c5",
+      "https://maps.gsi.go.jp/#17/33.93842/130.7287216/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。沖まで延びる連絡橋の北側、幅が広がる釣り桟橋上。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-4f2f8f0e-5b2a-4efa-8b1e-e2c49f2f73c5"
+    ]
+  },
+  {
+    "id": "jp-6d9b3400101d",
+    "structureId": "jp-6d9b3400101d",
+    "name": "湯来つり堀",
+    "aliases": [
+      "湯来　釣り堀"
+    ],
+    "prefecture": "広島県",
+    "municipality": "広島市佐伯区",
+    "lat": 34.4848044,
+    "lon": 132.2694147,
+    "kind": "pond",
+    "status": "unknown",
+    "note": "冬季は水曜から金曜まで休園。通常期の営業日も施設で確認。",
+    "authorityUrl": "https://morishitakashi.wixsite.com/mysite-3",
+    "sources": [
+      "https://morishitakashi.wixsite.com/mysite-3",
+      "https://explore.overturemaps.org/?id=9cc65aa6-8ff1-4bfe-8619-82923dadcce0",
+      "https://explore.overturemaps.org/?id=dac2b9e2-27d9-4cb5-a2ce-7ef05216d127",
+      "https://maps.gsi.go.jp/#17/34.4848044/132.2694147/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。大きな建物の西側、細長い池の東岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-9cc65aa6-8ff1-4bfe-8619-82923dadcce0",
+      "overture-dac2b9e2-27d9-4cb5-a2ce-7ef05216d127"
+    ]
+  },
+  {
+    "id": "jp-6c7b4df34015",
+    "structureId": "jp-6c7b4df34015",
+    "name": "由良海つり公園",
+    "aliases": [],
+    "prefecture": "和歌山県",
+    "municipality": "由良町",
+    "lat": 33.9566207,
+    "lon": 135.0964844,
+    "kind": "floating-platform",
+    "status": "unknown",
+    "note": "海上釣り堀と公園の利用区分、営業日を受付で確認。",
+    "authorityUrl": "https://minnaga.com/yurakouen/",
+    "sources": [
+      "https://minnaga.com/yurakouen/",
+      "https://explore.overturemaps.org/?id=58305690-8f2b-46b3-84b2-9cf869ee1f24",
+      "https://explore.overturemaps.org/?id=88f9d7d6-1322-4a48-a19f-91b5f0cf6d54",
+      "https://www.openstreetmap.org/node/5059663721",
+      "https://maps.gsi.go.jp/#17/33.9566207/135.0964844/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。海上の連結された生けすの通路上。陸上の受付を経由。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-58305690-8f2b-46b3-84b2-9cf869ee1f24",
+      "overture-88f9d7d6-1322-4a48-a19f-91b5f0cf6d54",
+      "https://www.openstreetmap.org/node/5059663721"
+    ]
+  },
+  {
+    "id": "jp-d6db18cfd9f0",
+    "structureId": "jp-d6db18cfd9f0",
+    "name": "根来桜台つりセンター",
+    "aliases": [],
+    "prefecture": "和歌山県",
+    "municipality": "岩出市",
+    "lat": 34.2807655,
+    "lon": 135.3177667,
+    "kind": "pond",
+    "status": "restricted",
+    "note": "鯉釣り専門。2026年12月1日から2027年2月26日までは土日祝営業。",
+    "authorityUrl": "https://negoro-sakuradai.com/",
+    "sources": [
+      "https://negoro-sakuradai.com/",
+      "https://explore.overturemaps.org/?id=7e81f89a-c9b9-4281-b396-f0d8418cea13",
+      "https://www.openstreetmap.org/way/1102817717",
+      "https://maps.gsi.go.jp/#17/34.2807655/135.3177667/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。住宅地東側の池を横断する桟橋中央。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-7e81f89a-c9b9-4281-b396-f0d8418cea13",
+      "https://www.openstreetmap.org/way/1102817717"
+    ]
+  },
+  {
+    "id": "jp-bc23b055e89c",
+    "structureId": "jp-bc23b055e89c",
+    "name": "松名瀬フィッシングパーク",
+    "aliases": [],
+    "prefecture": "三重県",
+    "municipality": "松阪市",
+    "lat": 34.6025876,
+    "lon": 136.5772676,
+    "kind": "pond",
+    "status": "unknown",
+    "note": "不定休。池のメンテナンスによる臨時休業あり。",
+    "authorityUrl": "https://fishing-park.jp/",
+    "sources": [
+      "https://fishing-park.jp/",
+      "https://explore.overturemaps.org/?id=94239bae-b2ed-4bf2-9b54-c4d8c23fae6a",
+      "https://maps.gsi.go.jp/#17/34.6025876/136.5772676/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。太陽光パネル南側に並ぶ区画と大池の間の桟橋。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-94239bae-b2ed-4bf2-9b54-c4d8c23fae6a"
+    ]
+  },
+  {
+    "id": "jp-9ca0532acffb",
+    "structureId": "jp-9ca0532acffb",
+    "name": "北田原マス釣り公園",
+    "aliases": [
+      "北田原ます釣り場",
+      "北田原マス釣り場"
+    ],
+    "prefecture": "兵庫県",
+    "municipality": "猪名川町",
+    "lat": 34.914335,
+    "lon": 135.3610897,
+    "kind": "river",
+    "status": "restricted",
+    "note": "釣った魚のリリース禁止。区画ごとの釣法規定に従ってください。",
+    "authorityUrl": "https://www.masu.jp",
+    "sources": [
+      "https://www.masu.jp",
+      "https://explore.overturemaps.org/?id=b8614a4c-62f5-4f54-bec1-153c048749cf",
+      "https://www.openstreetmap.org/way/584384293",
+      "https://maps.gsi.go.jp/#17/34.914335/135.3610897/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。橋の下流側、川の西側の河原。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-b8614a4c-62f5-4f54-bec1-153c048749cf",
+      "https://www.openstreetmap.org/way/584384293"
+    ]
+  },
+  {
+    "id": "jp-b48903fb6fb0",
+    "structureId": "jp-b48903fb6fb0",
+    "name": "海釣り公園みかた",
+    "aliases": [
+      "三方海釣り公園"
+    ],
+    "prefecture": "福井県",
+    "municipality": "若狭町",
+    "lat": 35.6071469,
+    "lon": 135.8417416,
+    "kind": "floating-platform",
+    "status": "restricted",
+    "note": "営業期間は4月1日から11月30日。コースと営業状況は公式案内で確認。",
+    "authorityUrl": "https://www.umitsurikouen.com/",
+    "sources": [
+      "https://www.umitsurikouen.com/",
+      "https://explore.overturemaps.org/?id=4632ce25-322f-4dc6-bff9-2214d9d88dc2",
+      "https://maps.gsi.go.jp/#17/35.6071469/135.8417416/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。岸から連絡橋でつながる四角い浮桟橋の北辺。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-4632ce25-322f-4dc6-bff9-2214d9d88dc2"
+    ]
+  },
+  {
+    "id": "jp-23c2d4c3a251",
+    "structureId": "jp-23c2d4c3a251",
+    "name": "海上釣堀フィッシングレインボー",
+    "aliases": [],
+    "prefecture": "福井県",
+    "municipality": "美浜町",
+    "lat": 35.6041636,
+    "lon": 135.8862019,
+    "kind": "floating-platform",
+    "status": "restricted",
+    "note": "2027年2月から3月中旬は冬期休業予定。利用する筏は受付で確認。",
+    "authorityUrl": "https://www.fishing-r.com",
+    "sources": [
+      "https://www.fishing-r.com",
+      "https://explore.overturemaps.org/?id=a7322e95-2bd7-496b-ba7d-8b36fe32ae11",
+      "https://maps.gsi.go.jp/#17/35.6041636/135.8862019/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。日向湖の西岸側、複数の生けすを結ぶ通路。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-a7322e95-2bd7-496b-ba7d-8b36fe32ae11"
+    ]
+  },
+  {
+    "id": "jp-c854ebadf0f6",
+    "structureId": "jp-c854ebadf0f6",
+    "name": "フィッシングランド日向",
+    "aliases": [],
+    "prefecture": "福井県",
+    "municipality": "美浜町",
+    "lat": 35.6000985,
+    "lon": 135.8875215,
+    "kind": "floating-platform",
+    "status": "unknown",
+    "note": "悪天候時の臨時休業あり。施設の案内に従い指定の区画を利用。",
+    "authorityUrl": "https://fl-hiruga.com/",
+    "sources": [
+      "https://fl-hiruga.com/",
+      "https://explore.overturemaps.org/?id=63c6bdcf-395e-4975-b4f7-6b45bdb3c911",
+      "https://maps.gsi.go.jp/#17/35.6000985/135.8875215/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。日向湖の南側にある生けす群の間の通路。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-63c6bdcf-395e-4975-b4f7-6b45bdb3c911"
+    ]
+  },
+  {
+    "id": "jp-6d9551ab338b",
+    "structureId": "jp-6d9551ab338b",
+    "name": "熱海港海釣り施設",
+    "aliases": [],
+    "prefecture": "静岡県",
+    "municipality": "熱海市",
+    "lat": 35.0939461,
+    "lon": 139.0808737,
+    "kind": "pier",
+    "status": "restricted",
+    "note": "防波堤内での飲酒禁止。入場時は施設の厳守事項を確認。",
+    "authorityUrl": "https://www5d.biglobe.ne.jp/~atami/",
+    "sources": [
+      "https://www5d.biglobe.ne.jp/~atami/",
+      "https://explore.overturemaps.org/?id=54cc2482-fd7a-44a1-955e-5b7b7a5c3a9a",
+      "https://maps.gsi.go.jp/#17/35.0939461/139.0808737/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。港の外側を囲む防波堤の屈曲部。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-54cc2482-fd7a-44a1-955e-5b7b7a5c3a9a"
+    ]
+  },
+  {
+    "id": "jp-79559c3502cb",
+    "structureId": "jp-79559c3502cb",
+    "name": "開成水辺フォレストスプリングス",
+    "aliases": [],
+    "prefecture": "神奈川県",
+    "municipality": "開成町",
+    "lat": 35.3382865,
+    "lon": 139.1318572,
+    "kind": "pond",
+    "status": "unknown",
+    "note": "火曜定休。営業カレンダーを確認。",
+    "authorityUrl": "https://kaisei.forest-springs.com",
+    "sources": [
+      "https://kaisei.forest-springs.com",
+      "https://explore.overturemaps.org/?id=e5e53c70-187c-4c1e-9513-c2e96ada1c30",
+      "https://maps.gsi.go.jp/#17/35.3382865/139.1318572/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。野球場西側の上下に並ぶ池のうち北池東岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-e5e53c70-187c-4c1e-9513-c2e96ada1c30"
+    ]
+  },
+  {
+    "id": "jp-9ebd3df67f80",
+    "structureId": "jp-9ebd3df67f80",
+    "name": "うらたんざわ渓流釣場",
+    "aliases": [
+      "裏丹沢渓流釣り場"
+    ],
+    "prefecture": "神奈川県",
+    "municipality": "相模原市緑区",
+    "lat": 35.5204647,
+    "lon": 139.0986514,
+    "kind": "river",
+    "status": "restricted",
+    "note": "フライ・テンカラ・ルアー専用。各区画の規則に従ってください。",
+    "authorityUrl": "https://uratanzawa.com/",
+    "sources": [
+      "https://uratanzawa.com/",
+      "https://explore.overturemaps.org/?id=3baf0677-2137-4f43-bde7-65269879fbd6",
+      "https://explore.overturemaps.org/?id=e4e66a6a-0b3c-44e1-82c4-d30aadca3c26",
+      "https://maps.gsi.go.jp/#17/35.5204647/139.0986514/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。段状に区切られた渓流の東岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-3baf0677-2137-4f43-bde7-65269879fbd6",
+      "overture-e4e66a6a-0b3c-44e1-82c4-d30aadca3c26"
+    ]
+  },
+  {
+    "id": "jp-c21bdb65335c",
+    "structureId": "jp-c21bdb65335c",
+    "name": "川俣川渓流釣場",
+    "aliases": [
+      "八ヶ岳川俣川渓流釣場"
+    ],
+    "prefecture": "山梨県",
+    "municipality": "北杜市",
+    "lat": 35.8857818,
+    "lon": 138.4268439,
+    "kind": "river",
+    "status": "restricted",
+    "note": "エサ釣りの魚のリリース禁止。受付時間と貸切区画を確認。",
+    "authorityUrl": "https://kyohoku-gyokyo.com/kawamata/",
+    "sources": [
+      "https://kyohoku-gyokyo.com/kawamata/",
+      "https://explore.overturemaps.org/?id=7197eb34-1a20-4d33-ace0-27ef0b10f83c",
+      "https://maps.gsi.go.jp/#17/35.8857818/138.4268439/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。橋の北側、連続する渓流区画の東岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-7197eb34-1a20-4d33-ace0-27ef0b10f83c"
+    ]
+  },
+  {
+    "id": "jp-a78f3501b74d",
+    "structureId": "jp-a78f3501b74d",
+    "name": "榛名高原釣り堀センター",
+    "aliases": [
+      "榛名高原つり堀センター"
+    ],
+    "prefecture": "群馬県",
+    "municipality": "高崎市",
+    "lat": 36.4272046,
+    "lon": 138.896842,
+    "kind": "pond",
+    "status": "unknown",
+    "note": "当日の利用区画と料金は受付で確認。",
+    "authorityUrl": "https://haruna-turibori.com/",
+    "sources": [
+      "https://haruna-turibori.com/",
+      "https://explore.overturemaps.org/?id=ab5b9357-44ba-4f85-a580-3050d4ad4e28",
+      "https://maps.gsi.go.jp/#17/36.4272046/138.896842/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。建物南側の池群のうち西の大きな池の南岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-ab5b9357-44ba-4f85-a580-3050d4ad4e28"
+    ]
+  },
+  {
+    "id": "jp-53f02f648172",
+    "structureId": "jp-53f02f648172",
+    "name": "白馬八方ニレ池フィッシングセンター",
+    "aliases": [],
+    "prefecture": "長野県",
+    "municipality": "白馬村",
+    "lat": 36.7069454,
+    "lon": 137.8440428,
+    "kind": "pond",
+    "status": "unknown",
+    "note": "エリアの設置期間が変わるため、最新の営業案内を確認。",
+    "authorityUrl": "https://www.nireike.com",
+    "sources": [
+      "https://www.nireike.com",
+      "https://explore.overturemaps.org/?id=bba45b9e-7991-4c75-accf-3cf22ab7a35a",
+      "https://maps.gsi.go.jp/#17/36.7069454/137.8440428/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。池の東岸から水面を横切る浮体の付け根。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-bba45b9e-7991-4c75-accf-3cf22ab7a35a"
+    ]
+  },
+  {
+    "id": "jp-c01628c2050a",
+    "structureId": "jp-c01628c2050a",
+    "name": "加賀フィッシングエリア",
+    "aliases": [],
+    "prefecture": "栃木県",
+    "municipality": "佐野市",
+    "lat": 36.3745109,
+    "lon": 139.5475352,
+    "kind": "pond",
+    "status": "restricted",
+    "note": "ルアー・フライ専用。利用する池ごとの規則を確認。",
+    "authorityUrl": "https://kaga-fishingarea.jp/",
+    "sources": [
+      "https://kaga-fishingarea.jp/",
+      "https://explore.overturemaps.org/?id=cc029126-f217-46b1-a6ed-361cc6569f19",
+      "https://maps.gsi.go.jp/#17/36.3745109/139.5475352/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。駐車場東側、隣接する二つの池のうち西池の南岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-cc029126-f217-46b1-a6ed-361cc6569f19"
+    ]
+  },
+  {
+    "id": "jp-be79672125c6",
+    "structureId": "jp-be79672125c6",
+    "name": "五頭フィッシングパーク",
+    "aliases": [
+      "ＧＯＺＵフィッシングパーク"
+    ],
+    "prefecture": "新潟県",
+    "municipality": "阿賀野市",
+    "lat": 37.7920154,
+    "lon": 139.2770398,
+    "kind": "pond",
+    "status": "restricted",
+    "note": "冬季は営業時間が短縮。今季のエサ釣り堀は終了。",
+    "authorityUrl": "https://www.gozu-fp.jp/",
+    "sources": [
+      "https://www.gozu-fp.jp/",
+      "https://explore.overturemaps.org/?id=880afed4-1d24-40da-8c7b-ee9ad2a2b00b",
+      "https://maps.gsi.go.jp/#17/37.7920154/139.2770398/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。道路西側に広がる池の東岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-880afed4-1d24-40da-8c7b-ee9ad2a2b00b"
+    ]
+  },
+  {
+    "id": "jp-d8012dcf8245",
+    "structureId": "jp-d8012dcf8245",
+    "name": "アウトドアビレッジ発光路の森フィッシングエリア",
+    "aliases": [
+      "発光路の森フィッシングエリア"
+    ],
+    "prefecture": "栃木県",
+    "municipality": "鹿沼市",
+    "lat": 36.5806688,
+    "lon": 139.5115399,
+    "kind": "pond",
+    "status": "unknown",
+    "note": "チケット購入前の場所取り禁止。火曜定休、祝日は営業。",
+    "authorityUrl": "https://ov-hokkojinomori-fa.jimdosite.com",
+    "sources": [
+      "https://ov-hokkojinomori-fa.jimdosite.com",
+      "https://explore.overturemaps.org/?id=79efb520-2a04-4e42-ae68-53807f792030",
+      "https://www.openstreetmap.org/way/417023726",
+      "https://maps.gsi.go.jp/#17/36.5806688/139.5115399/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。並ぶ二池の間、西池の東岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-79efb520-2a04-4e42-ae68-53807f792030",
+      "https://www.openstreetmap.org/way/417023726"
+    ]
+  },
+  {
+    "id": "jp-afbd7f312c27",
+    "structureId": "jp-afbd7f312c27",
+    "name": "ミッドクリークフィッシングエリア",
+    "aliases": [],
+    "prefecture": "茨城県",
+    "municipality": "石岡市",
+    "lat": 36.1880614,
+    "lon": 140.1572764,
+    "kind": "pond",
+    "status": "unknown",
+    "note": "ルアー・フライの管理釣り場。区画ごとの利用方法を確認。",
+    "authorityUrl": "https://midcreek.jp",
+    "sources": [
+      "https://midcreek.jp",
+      "https://explore.overturemaps.org/?id=c2b1a5c3-0218-408c-ae14-d4837f862199",
+      "https://maps.gsi.go.jp/#17/36.1880614/140.1572764/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。建物南側、細長い池の北西岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-c2b1a5c3-0218-408c-ae14-d4837f862199"
+    ]
+  },
+  {
+    "id": "jp-aed689934684",
+    "structureId": "jp-aed689934684",
+    "name": "鬼怒川フィッシングエリア",
+    "aliases": [],
+    "prefecture": "栃木県",
+    "municipality": "宇都宮市",
+    "lat": 36.6053136,
+    "lon": 139.9674082,
+    "kind": "pond",
+    "status": "unknown",
+    "note": "組合員証などの貸し借り禁止。漁協の利用案内を確認。",
+    "authorityUrl": "https://www.kinugawa-gyokyou.com/fa/",
+    "sources": [
+      "https://www.kinugawa-gyokyou.com/fa/",
+      "https://explore.overturemaps.org/?id=84e590a0-0326-4918-9942-857f85046862",
+      "https://maps.gsi.go.jp/#17/36.6053136/139.9674082/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。南北に並ぶ二池のうち北池の南岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-84e590a0-0326-4918-9942-857f85046862"
+    ]
+  },
+  {
+    "id": "jp-ea9e08600854",
+    "structureId": "jp-ea9e08600854",
+    "name": "那須白河フォレストスプリングス",
+    "aliases": [],
+    "prefecture": "福島県",
+    "municipality": "西郷村",
+    "lat": 37.1039831,
+    "lon": 140.1313341,
+    "kind": "pond",
+    "status": "unknown",
+    "note": "イベント時の利用区画や営業時間は施設で確認。",
+    "authorityUrl": "https://www.forest-springs.com/shirakawa/",
+    "sources": [
+      "https://www.forest-springs.com/shirakawa/",
+      "https://explore.overturemaps.org/?id=a14603ef-5fe2-480c-8ec6-7f77a56914b8",
+      "https://maps.gsi.go.jp/#17/37.1039831/140.1313341/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。駐車場西側の池の東岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-a14603ef-5fe2-480c-8ec6-7f77a56914b8"
+    ]
+  },
+  {
+    "id": "jp-1cb24d04c982",
+    "structureId": "jp-1cb24d04c982",
+    "name": "新地町海釣り公園",
+    "aliases": [],
+    "prefecture": "福島県",
+    "municipality": "新地町",
+    "lat": 37.8594385,
+    "lon": 140.955888,
+    "kind": "pier",
+    "status": "unknown",
+    "note": "予約状況と臨時休園の有無を公式案内で確認。",
+    "authorityUrl": "https://www.shinchi-fishing.com/",
+    "sources": [
+      "https://www.shinchi-fishing.com/",
+      "https://explore.overturemaps.org/?id=c74e3505-da51-4c29-ab7a-c0b30d400b26",
+      "https://maps.gsi.go.jp/#17/37.8594385/140.955888/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。岸壁北端から東へ延びる防波堤の青い釣り区画内。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-c74e3505-da51-4c29-ab7a-c0b30d400b26"
+    ]
+  },
+  {
+    "id": "jp-3be3c6f6011a",
+    "structureId": "jp-3be3c6f6011a",
+    "name": "釣り堀 浜活",
+    "aliases": [
+      "釣り堀ハマカツ"
+    ],
+    "prefecture": "長崎県",
+    "municipality": "松浦市",
+    "lat": 33.3640296,
+    "lon": 129.6705472,
+    "kind": "floating-platform",
+    "status": "restricted",
+    "note": "予約制。電話での予約受付日時と当日の入場条件を確認。",
+    "authorityUrl": "https://www.hamakatu.com/",
+    "sources": [
+      "https://www.hamakatu.com/",
+      "https://explore.overturemaps.org/?id=ddd98b23-07ff-49fb-a9ba-43515c4b7055",
+      "https://maps.gsi.go.jp/#17/33.3640296/129.6705472/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。岸から西へ延びる桟橋と生けす群の接続部。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-ddd98b23-07ff-49fb-a9ba-43515c4b7055"
+    ]
+  },
+  {
+    "id": "jp-880f378813f0",
+    "structureId": "jp-880f378813f0",
+    "name": "淡路じゃのひれフィッシングパーク",
+    "aliases": [],
+    "prefecture": "兵庫県",
+    "municipality": "南あわじ市",
+    "lat": 34.2402865,
+    "lon": 134.712553,
+    "kind": "floating-platform",
+    "status": "restricted",
+    "note": "利用コースによって時間と尾数の上限が異なります。予約時に確認。",
+    "authorityUrl": "https://janohire.co.jp/play/fishing-park/",
+    "sources": [
+      "https://janohire.co.jp/play/fishing-park/",
+      "https://explore.overturemaps.org/?id=aa323e70-62af-410b-be2a-c8df9a56977b",
+      "https://maps.gsi.go.jp/#17/34.2402865/134.712553/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。南の岸壁と連絡する海上釣り堀の四区画の中央通路。沖の筏とは別施設。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "replaces": [
+      "overture-aa323e70-62af-410b-be2a-c8df9a56977b"
+    ]
   }
 ]

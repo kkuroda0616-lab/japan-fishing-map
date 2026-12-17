@@ -40,6 +40,7 @@ def main(path):
     data=json.loads(Path(path).read_text())
     reviews=json.loads(Path('verified-spots.json').read_text())
     used={s:r['id'] for r in reviews for s in r.get('replaces',[])}
+    closed={s for r in json.loads(Path("closed-facilities.json").read_text()) for s in r["ids"]}
     decisions=Counter()
     pins=[]
     fresh=[r for r in data if 'possibleMatches' in r]
@@ -49,12 +50,14 @@ def main(path):
         for r in data:
             result=r.get('coordinateStatus')
             matches=r.get('possibleMatches',[])
-            if 'possibleMatches' in r:
+            if r['id'] in closed:
+                result='閉場'
+            elif r['id'] in used:
+                result='審査済み統合'
+                matches=[used[r['id']]]
+            elif 'possibleMatches' in r:
                 result=decision(r)
-                if r['id'] in used:
-                    result='審査済み統合'
-                    matches=[used[r['id']]]
-                elif result=='確認保留ピン':
+                if result=='確認保留ピン':
                     pins.append(pin(r))
                 decisions[result]+=1
             elif r['kind']=='portcandidate':

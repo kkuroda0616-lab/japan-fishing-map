@@ -1,5 +1,5 @@
 import unittest
-from reviewed import integrate
+from reviewed import integrate, exclude_closed
 
 
 class ReviewTests(unittest.TestCase):
@@ -9,6 +9,15 @@ class ReviewTests(unittest.TestCase):
                         municipality="試験市", coordinateBasis="test", note="test",
                         sources=["https://example.org/test"], status="unknown",
                         checkedAt="2025-01-01", coordinateStatus="verified")
+
+    def test_closure(self):
+        evidence = [dict(ids=["a"], authorityUrl="https://example.org/",
+                         closedAt="2024-01-01", checkedAt="2025-01-01")]
+        pending = dict(self.row, coordinateStatus="pending")
+        other = dict(pending, id="b")
+        self.assertEqual(exclude_closed([pending, other], evidence), [other])
+        with self.assertRaises(ValueError):
+            exclude_closed([dict(self.row, id="b", replaces=["a"])], evidence)
 
     def test_alias_and_sources(self):
         raw = dict(self.row, name="別名", sources=["https://example.org/other"])
