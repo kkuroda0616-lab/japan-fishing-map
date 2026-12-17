@@ -94,6 +94,16 @@ try:
         num+=1
     print("PORT_CANDIDATES",num,flush=True)
 except Exception as e:print("PORT_ERROR",repr(e),flush=True)
+# Licensed fishing-facility importer; keep source failures explicit.
+try:
+    from collect_fishing_facilities import collect
+    fixed=json.loads(pathlib.Path("index.html").read_text(encoding="utf-8").split("const spots=",1)[1].split("; const $",1)[0])
+    added,report=collect(fixed+points)
+    points.extend(added)
+    print("FACILITY_IMPORT",dump(report),flush=True)
+except Exception as exc:
+    print("FACILITY_IMPORT_FAILED",repr(exc),flush=True)
+    error=(error+" / " if error else "")+"追加釣り施設の取得失敗"
 if not points:raise RuntimeError("No locations retrieved; keeping last deployed data")
 print("OSM_COUNT",sum(p["kind"]=="osm" for p in points),flush=True)
 write("points-v2.js","window.receiveFishingPoints("+dump({"points":points,"error":error})+");")
