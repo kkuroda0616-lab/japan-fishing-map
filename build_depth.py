@@ -46,15 +46,15 @@ write("manifest.js","window.marineManifest="+dump(manifest)+";")
 # Public OSM fishing features; spatially bounded regional queries with alternate endpoints.
 import concurrent.futures
 regions=[("北海道",41,139,46,146),("東北",37,138,41,142),("関東・中部",34,136,37,142),("北陸・近畿",33,134,37,138),("中国・四国",32,130,36,135),("九州",29,128,34,132),("沖縄・離島",24,122,29,132)]
-endpoints=["https://overpass.openstreetmap.jp/api/interpreter","https://overpass-api.de/api/interpreter","https://overpass.kumi.systems/api/interpreter"]
+endpoints=["https://overpass.private.coffee/api/interpreter"]
 def region_query(region):
     name,s,w,n,e=region
     bbox=f"({s},{w},{n},{e})"
-    query=f'[out:json][timeout:18];(nwr["leisure"="fishing"]{bbox};nwr["fishing"="yes"]["name"]{bbox};nwr["sport"="fishing"]["name"]{bbox};);out center;'
+    query=f'[out:json][timeout:30];(nwr["leisure"="fishing"]{bbox};nwr["fishing"="yes"]["name"]{bbox};nwr["sport"="fishing"]["name"]{bbox};);out center;'
     last=None
     for endpoint in endpoints:
         try:
-            data=get(endpoint+"?"+urllib.parse.urlencode({"data":query}),timeout=25)
+            data=get(endpoint+"?"+urllib.parse.urlencode({"data":query}),timeout=40)
             if data.get("remark") or "elements" not in data:raise ValueError(str(data.get("remark","missing elements")))
             print("REGION",name,len(data["elements"]),flush=True)
             return name,data["elements"],None
@@ -75,7 +75,27 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
             name=t.get("name:ja") or t.get("name") or "釣り場（名称未登録）"
             points.append({"name":name[:150],"lat":p["lat"],"lon":p["lon"],"url":f"https://www.openstreetmap.org/{e['type']}/{e['id']}","kind":"osm","note":"OSMの釣り関連タグ。代表点・釣り可否は現地確認。"})
 error="取得できない地域："+ "、".join(errors) if errors else None
-if not points:raise RuntimeError("No fishing features retrieved; keeping last deployed data")
+# Separate port locations from documented fishing spots, using existing MSIL export.
+try:
+    pd=get(base+"ports.geojson")
+    print("PORT_SCHEMA",str(pd["features"][0])[:1500],flush=True)
+    seenports=set();num=0
+    for f in pd["features"]:
+        g=f.get("geometry") or {};t=f.get("properties") or {}
+        if g.get("type")!="Point":continue
+        name=next((str(t[k]).strip() for k in ("漁港名","港湾名","港名","名称","name","Name","NAME","PortName","port_name","name_ja","Name_JP") if t.get(k)),None)
+        if not name:continue
+        lon,lat=g["coordinates"][:2]
+        if not (24<=lat<=46 and 122<=lon<=146):continue
+        k=(name,round(lat,5),round(lon,5))
+        if k in seenports:continue
+        seenports.add(k)
+        points.append({"name":name,"lat":lat,"lon":lon,"url":"https://www.msil.go.jp/","kind":"portcandidate","note":"海しる由来の港の代表地点（2025年取得）。釣り可能か未確認。釣り場ピンとは区別。"})
+        num+=1
+    print("PORT_CANDIDATES",num,flush=True)
+except Exception as e:print("PORT_ERROR",repr(e),flush=True)
+if not points:raise RuntimeError("No locations retrieved; keeping last deployed data")
+print("OSM_COUNT",sum(p["kind"]=="osm" for p in points),flush=True)
 write("points-v2.js","window.receiveFishingPoints("+dump({"points":points,"error":error})+");")
 print("POINTS_COUNT",len(points),flush=True)
 write("index.html","<!doctype html><meta charset=utf-8><title>Marine depth data</title><p>Source: Japan Coast Guard MSIL, via shiwaku/msil-api-geojson-get (2025-10-14). Fishing points: OpenStreetMap contributors, ODbL. Not for navigation.</p>")
