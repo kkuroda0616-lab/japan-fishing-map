@@ -110,5 +110,169 @@
     "coordinateBasis": "国土地理院の全国最新写真で橋の西側の防波堤上にあることを確認。人工磯・護岸とは別。",
     "coordinateStatus": "verified",
     "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "ichigaya",
+    "structureId": "ichigaya",
+    "name": "市ヶ谷フィッシュセンター",
+    "prefecture": "東京都",
+    "municipality": "新宿区",
+    "lat": 35.6920623,
+    "lon": 139.7359657,
+    "kind": "managed-pond",
+    "aliases": [
+      "市ヶ谷 フィッシュ センター"
+    ],
+    "authorityUrl": "https://www.ichigaya-fc.com/hp2025/carp.html",
+    "replaces": [
+      "https://www.openstreetmap.org/way/152626993",
+      "https://choka-archive.com/spot/b97a38f06b/"
+    ],
+    "sources": [
+      "https://www.ichigaya-fc.com/hp2025/carp.html",
+      "https://www.openstreetmap.org/way/152626993",
+      "https://choka-archive.com/spot/b97a38f06b/",
+      "https://maps.gsi.go.jp/#17/35.6920623/139.7359657/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "コイ釣りは生き餌禁止。受付で料金・利用時間を確認してください。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。外濠沿いの長方形の釣り池を仕切る中央の桟橋。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "hamanako-resort",
+    "structureId": "hamanako-resort",
+    "name": "浜名湖フィッシングリゾート",
+    "prefecture": "静岡県",
+    "municipality": "浜松市中央区",
+    "lat": 34.7087744,
+    "lon": 137.6160121,
+    "kind": "managed-pond",
+    "aliases": [],
+    "authorityUrl": "https://www.hamanako-fr.com/regulation/",
+    "replaces": [
+      "https://www.openstreetmap.org/way/598536932",
+      "https://choka-archive.com/spot/fdb56245db/"
+    ],
+    "sources": [
+      "https://www.hamanako-fr.com/regulation/",
+      "https://www.openstreetmap.org/way/598536932",
+      "https://choka-archive.com/spot/fdb56245db/",
+      "https://maps.gsi.go.jp/#17/34.7087744/137.6160121/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "場内へのクーラーボックス持ち込み禁止。池ごとの釣法・フック規定を確認してください。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。中央の大きな池と西隣の池の間の岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "hirayako",
+    "structureId": "hirayako",
+    "name": "平谷湖フィッシングスポット",
+    "prefecture": "長野県",
+    "municipality": "平谷村",
+    "lat": 35.3057573,
+    "lon": 137.6425123,
+    "kind": "managed-pond",
+    "aliases": [],
+    "authorityUrl": "https://www.hirayako.com/reg.php",
+    "replaces": [
+      "https://www.openstreetmap.org/way/461844912",
+      "https://choka-archive.com/spot/f89625af82/"
+    ],
+    "sources": [
+      "https://www.hirayako.com/reg.php",
+      "https://www.openstreetmap.org/way/461844912",
+      "https://choka-archive.com/spot/f89625af82/",
+      "https://maps.gsi.go.jp/#17/35.3057573/137.6425123/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "ルアー・フライ・テンカラはシングルバーブレスフック必須。営業期間と各区画の規則を確認してください。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。駐車場北側にある池の東岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "nagakuma",
+    "structureId": "nagakuma",
+    "name": "旭市長熊釣堀センター",
+    "prefecture": "千葉県",
+    "municipality": "旭市",
+    "lat": 35.7608873,
+    "lon": 140.5964506,
+    "kind": "floating-platform",
+    "aliases": [],
+    "authorityUrl": "https://www.city.asahi.lg.jp/soshiki/14/2367.html",
+    "replaces": [
+      "https://www.openstreetmap.org/node/10813145768",
+      "https://choka-archive.com/spot/71a890867b/"
+    ],
+    "sources": [
+      "https://www.city.asahi.lg.jp/soshiki/14/2367.html",
+      "https://www.openstreetmap.org/node/10813145768",
+      "https://choka-archive.com/spot/71a890867b/",
+      "https://maps.gsi.go.jp/#17/35.7608873/140.5964506/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "ヘラブナ専用。毎月第3木曜と12月29日～1月3日は休場。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。西岸の駐車場から東に延びる浮桟橋上。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "kosuge-trout",
+    "structureId": "kosuge-trout",
+    "name": "小菅トラウトガーデン",
+    "prefecture": "山梨県",
+    "municipality": "小菅村",
+    "lat": 35.7572219,
+    "lon": 138.9507329,
+    "kind": "managed-pond",
+    "aliases": [],
+    "authorityUrl": "https://kosuge-tg.com/",
+    "replaces": [
+      "https://www.openstreetmap.org/node/5792153315",
+      "https://choka-archive.com/spot/aa5e0cfcb1/"
+    ],
+    "sources": [
+      "https://kosuge-tg.com/",
+      "https://www.openstreetmap.org/node/5792153315",
+      "https://choka-archive.com/spot/aa5e0cfcb1/",
+      "https://maps.gsi.go.jp/#17/35.7572219/138.9507329/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "シングルバーブレスフックを使用。フェザージグ禁止。2026年12月29日～2027年1月3日は休業。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。集落南側の三角形の池の北西岸。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "hikawa-masu",
+    "structureId": "hikawa-masu",
+    "name": "氷川国際ます釣場",
+    "prefecture": "東京都",
+    "municipality": "奥多摩町",
+    "lat": 35.8125757,
+    "lon": 139.0961194,
+    "kind": "managed-river",
+    "aliases": [],
+    "authorityUrl": "https://www.okutamas.co.jp/kokusai/",
+    "replaces": [
+      "https://www.openstreetmap.org/node/2433991018",
+      "https://choka-archive.com/spot/c946ee84cf/"
+    ],
+    "sources": [
+      "https://www.okutamas.co.jp/kokusai/",
+      "https://www.openstreetmap.org/node/2433991018",
+      "https://choka-archive.com/spot/c946ee84cf/",
+      "https://maps.gsi.go.jp/#17/35.8125757/139.0961194/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "2026年3月31日でルアー釣りの営業終了。天候による臨時休業に注意。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。日原川の区切られた流れに面した河原。釣り区画は受付で確認。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
   }
 ]
