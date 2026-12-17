@@ -37,3 +37,56 @@ https://www.biodic.go.jp/copyright/terms_of_service.html
 再生成時は同ページの沿岸39都道府県分（北海道は51,52,53,54,56,57）のZIPを
 kgXX.zip の形式で作業ディレクトリに置き、pyshp 3 で prepare_contours.py を実行する。
 通常ビルドは標準ライブラリのみで展開する。利用者によるZIP取得は不要。
+
+## 全国一括照合（2026年12月17日実行）
+
+通常の Render ビルドでは処理済みの batch-pending.json を使う。
+初期表示では非表示。検索と登録数に含めない。航空写真・管理者資料の確認後に
+verified-spots.json の replaces に元IDを列挙すると、同一施設の候補をまとめて置換できる。
+
+### 調査環境での再実行
+
+Python 3.12、osmium 4.4、shapely 2.2、pyarrow 26 を使用。調査用の依存パッケージは Render では不要。
+Geofabrik の日次版は更新される。今回使った Japan PBF の MD5 は 228c249e5ad6a6a3e062249bfb57f39d。
+入力版を更新する場合は出典、ライセンス、掲載範囲、件数差を再確認する。
+
+```sh
+python -m pip install osmium shapely pyarrow
+curl -fLO https://download.geofabrik.de/asia/japan-latest.osm.pbf
+curl -fLO https://download.geofabrik.de/asia/japan-latest.osm.pbf.md5
+md5sum -c japan-latest.osm.pbf.md5
+curl -fLO https://raw.githubusercontent.com/dataofjapan/land/master/japan.geojson
+python fetch_places.py 2026-12-16.0 places-20261216
+python national.py japan-latest.osm.pbf japan.geojson review-run places-20261216/*.parquet
+```
+
+review-run には未使用のディレクトリ名を指定する。全国抽出、地物復元、既存データとの照合、
+配信データ生成、検査を別ディレクトリで行う。差分を確認した後に batch-pending.json と
+location-audit.csv をまとめて反映する。新しい出典の利用許諾は自動判定しない。
+--baseline は追加の保留ピンだけを除外して照合前の状態を作る。既存の --refresh は別系統の調査用。
+
+### 結果の読み方
+
+- location-audit.csv は今回の処理開始時の1,451行と追加調査733行。審査済み統合の6行は3施設に置換。
+  同一IDを再収集した行は省く。近接60m未満、または正規化した名称・別名が一致し1,500m未満の場合は要照合とする。
+  別の桟橋を距離だけで同一視しない。重複要照合の件数は確定した重複数に含めない。
+- 地理院写真欄は確認用リンクで、閲覧済みを意味しない。距離は OSM の線形に対する近似値。
+  陸水面の輪郭・河川中心線・海岸線と、桟橋・防波堤・護岸等を別々に集計し、120m圏内で該当なしなら空欄。
+  駐車場ポリゴン内部を0mとする。駐車場まで3m以下、両方の地物群から40m超、
+  名称が不明確なものや線の中点等は保留ピンからも外す。対岸、私有地、建物、工事区間を判定しきれない。
+- port-review.csv は国土交通省港湾局「港湾における釣り施設一覧」（令和8年3月時点）
+  https://www.mlit.go.jp/kowan/content/002026808.pdf の港名を抽出して海しるに完全一致で照合。
+  資料の堺泉北港は港名欄の堺泉北を使用。 https://www.mlit.go.jp/link.html
+- rule-links.csv は水産庁 https://www.jfa.maff.go.jp/j/enoki/yugyo/rule.html の
+  海面・内水面のリンクを整理。HTTP欄は取得時の応答で、個別施設の釣り可否を表さない。
+
+### 出典と加工
+
+- © OpenStreetMap contributors、Geofabrik Japan。https://www.openstreetmap.org/copyright
+  OSM を使用した照合データベースは ODbL 1.0 で提供。元レコードの権利表示は引き続き適用される。
+- Overture Maps Foundation, Places 2026-12-16.0。https://docs.overturemaps.org/attribution/
+  施設名・座標等を抽出、絞り込み、照合。Meta、Overture、Foursquare 等。Foursquare のデータは
+  Overture スキーマへの変換後に抽出。© 2024 Foursquare Labs, Inc. All rights reserved.
+  licenses/NOTICE.txt、Apache-2.0.txt、CDLA-Permissive-2.0.txt を参照し再配布時に同梱。
+- 都道府県参考値は地球地図日本（国土地理院、dataofjapan/land 経由）を用いた最寄りの推定。
+  https://github.com/dataofjapan/land 。境界や沖合の所属は要確認。釣り台の確認には国土地理院の全国最新写真を使用。

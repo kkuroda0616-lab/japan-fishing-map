@@ -274,5 +274,92 @@
     "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。日原川の区切られた流れに面した河原。釣り区画は受付で確認。",
     "coordinateStatus": "verified",
     "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "hiraiso-seawall",
+    "structureId": "hiraiso-seawall",
+    "name": "神戸市立平磯海づり公園",
+    "prefecture": "兵庫県",
+    "municipality": "神戸市垂水区",
+    "lat": 34.6276109,
+    "lon": 135.0703812,
+    "kind": "seawall",
+    "aliases": [
+      "平磯海づり公園",
+      "平磯海釣り公園"
+    ],
+    "authorityUrl": "https://www.kobeumiduri.jp/",
+    "replaces": [
+      "overture-18dc093a-0278-4c01-a46b-73e365547bd7",
+      "overture-ea63709b-2aea-43a6-8f20-acfc3163e9ef",
+      "https://www.openstreetmap.org/way/384869205"
+    ],
+    "sources": [
+      "https://www.kobeumiduri.jp/",
+      "https://www.kobeumiduri.jp/inc/map37.png",
+      "https://explore.overturemaps.org/?id=18dc093a-0278-4c01-a46b-73e365547bd7",
+      "https://explore.overturemaps.org/?id=ea63709b-2aea-43a6-8f20-acfc3163e9ef",
+      "https://www.openstreetmap.org/way/384869205",
+      "https://maps.gsi.go.jp/#17/34.6276109/135.0703812/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "手すり工事で一部立入禁止（2026年11月27日～2027年2月末予定）。公式規制図を確認。竿は1人3本まで。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真と管理者案内を照合。池の南側、駐車帯より海側に延びる釣り台。個別の釣り座は現地表示に従ってください。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "amagasaki-pier",
+    "structureId": "amagasaki-pier",
+    "name": "尼崎市立魚つり公園",
+    "prefecture": "兵庫県",
+    "municipality": "尼崎市",
+    "lat": 34.6816052,
+    "lon": 135.3690505,
+    "kind": "pier",
+    "aliases": [
+      "尼崎市海釣り公園"
+    ],
+    "authorityUrl": "https://www.amagasaki-uoturikouen.com/guide.html",
+    "replaces": [
+      "overture-1a8ab7d2-e18f-4231-a049-e73f3847599c",
+      "overture-a399d854-a940-42c7-9b5c-d481fed85f76"
+    ],
+    "sources": [
+      "https://www.amagasaki-uoturikouen.com/guide.html",
+      "https://explore.overturemaps.org/?id=1a8ab7d2-e18f-4231-a049-e73f3847599c",
+      "https://explore.overturemaps.org/?id=a399d854-a940-42c7-9b5c-d481fed85f76",
+      "https://maps.gsi.go.jp/#17/34.6816052/135.3690505/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "竿釣りと手釣りのみ。危険な投げ釣り・ルアー釣りは禁止。天候による入場制限に注意。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真と管理者案内を照合。管理棟から連絡橋を渡り南東へ延びる沖の釣台中央。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
+  },
+  {
+    "id": "ichihara-pier",
+    "structureId": "ichihara-pier",
+    "name": "オリジナルメーカー海づり公園",
+    "prefecture": "千葉県",
+    "municipality": "市原市",
+    "lat": 35.5439598,
+    "lon": 140.0601161,
+    "kind": "pier",
+    "aliases": [],
+    "authorityUrl": "https://ichihara-umizuri.com/guide/",
+    "replaces": [
+      "overture-563567c5-a7d7-45c4-bbdd-b8f941a34ae7"
+    ],
+    "sources": [
+      "https://ichihara-umizuri.com/guide/",
+      "https://explore.overturemaps.org/?id=563567c5-a7d7-45c4-bbdd-b8f941a34ae7",
+      "https://maps.gsi.go.jp/#17/35.5439598/140.0601161/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "note": "指定の釣り禁止区域・立入禁止区域を避けてください。小学生以下と小さな子どもの同伴者は救命胴衣を着用してください。",
+    "status": "restricted",
+    "coordinateBasis": "国土地理院の全国最新写真と管理者案内を照合。岸から北西に延びる渡り桟橋の先、北東側の釣り桟橋。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17"
   }
 ]

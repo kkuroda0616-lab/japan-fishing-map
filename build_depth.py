@@ -99,6 +99,16 @@ snapshot=pathlib.Path("survey-candidates.json")
 use_snapshot=snapshot.exists() and "--refresh" not in sys.argv
 if use_snapshot:
     points=json.loads(snapshot.read_text(encoding="utf-8"))
+    batch=pathlib.Path("batch-pending.json")
+    if batch.exists() and "--baseline" not in sys.argv:
+        pending=json.loads(batch.read_text(encoding="utf-8"))
+        for row in pending:
+            if (row.get("coordinateStatus")!="pending" or row.get("status")!="unknown"
+                    or row.get("kind")!="facility" or row.get("checkedAt") is not None):
+                raise ValueError("Batch imports may only add pending facilities")
+        points.extend(pending)
+    for license_name in ("Apache-2.0.txt","NOTICE.txt","CDLA-Permissive-2.0.txt"):
+        write(license_name,(pathlib.Path("licenses")/license_name).read_text(encoding="utf-8"))
     error=None
 else:
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:

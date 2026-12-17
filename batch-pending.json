@@ -1,0 +1,3622 @@
+[
+ {
+  "id": "overture-9bdbd057-304a-4c80-8444-9db3be302647",
+  "name": "浜本総合釣りセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=9bdbd057-304a-4c80-8444-9db3be302647",
+  "sources": [
+   "https://explore.overturemaps.org/?id=9bdbd057-304a-4c80-8444-9db3be302647",
+   "https://www.openstreetmap.org/way/130935980"
+  ],
+  "aliases": [],
+  "lat": 33.248654695256214,
+  "lon": 129.4149122990255,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-447c5a4e-0b29-4864-84a1-cce3a3e37f77",
+  "name": "サニーフィッシング",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=447c5a4e-0b29-4864-84a1-cce3a3e37f77",
+  "sources": [
+   "https://explore.overturemaps.org/?id=447c5a4e-0b29-4864-84a1-cce3a3e37f77",
+   "https://www.openstreetmap.org/way/131103237",
+   "https://www.openstreetmap.org/way/852022443"
+  ],
+  "aliases": [],
+  "lat": 31.481094,
+  "lon": 130.514473,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-451c0c56-d0c7-454c-bdc6-070cb12eac03",
+  "name": "海上釣堀・イカダ『つり一』",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=451c0c56-d0c7-454c-bdc6-070cb12eac03",
+  "sources": [
+   "https://explore.overturemaps.org/?id=451c0c56-d0c7-454c-bdc6-070cb12eac03",
+   "https://www.openstreetmap.org/way/130900908"
+  ],
+  "aliases": [],
+  "lat": 32.5506889,
+  "lon": 130.4136442,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-61622a90-6b28-45f4-b372-b1df7f3137fe",
+  "name": "海釣りランド",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=61622a90-6b28-45f4-b372-b1df7f3137fe",
+  "sources": [
+   "https://explore.overturemaps.org/?id=61622a90-6b28-45f4-b372-b1df7f3137fe",
+   "https://www.openstreetmap.org/way/130898874"
+  ],
+  "aliases": [],
+  "lat": 32.35997029764002,
+  "lon": 130.48664840896518,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-bf3c44f5-8a96-413d-8743-e2375053a18f",
+  "name": "天草釣り堀レジャーランド",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=bf3c44f5-8a96-413d-8743-e2375053a18f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=bf3c44f5-8a96-413d-8743-e2375053a18f",
+   "https://www.openstreetmap.org/way/130900327"
+  ],
+  "aliases": [],
+  "lat": 32.587831178029,
+  "lon": 130.45224481568,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-ddd98b23-07ff-49fb-a9ba-43515c4b7055",
+  "name": "釣り堀ハマカツ",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=ddd98b23-07ff-49fb-a9ba-43515c4b7055",
+  "sources": [
+   "https://explore.overturemaps.org/?id=ddd98b23-07ff-49fb-a9ba-43515c4b7055",
+   "https://www.openstreetmap.org/way/130949117",
+   "https://www.openstreetmap.org/way/1385332551"
+  ],
+  "aliases": [],
+  "lat": 33.363622,
+  "lon": 129.67085319,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-0292bdaa-f8e1-4d8c-8eae-6c951f377e15",
+  "name": "釣りセンター玄海",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=0292bdaa-f8e1-4d8c-8eae-6c951f377e15",
+  "sources": [
+   "https://explore.overturemaps.org/?id=0292bdaa-f8e1-4d8c-8eae-6c951f377e15",
+   "https://www.openstreetmap.org/way/1313533740",
+   "https://www.openstreetmap.org/way/130939856"
+  ],
+  "aliases": [],
+  "lat": 33.507699542898976,
+  "lon": 129.85073546893898,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-401aee25-65e8-4fdb-a564-65b946099ef2",
+  "name": "釣り堀仮屋湾遊魚センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=401aee25-65e8-4fdb-a564-65b946099ef2",
+  "sources": [
+   "https://explore.overturemaps.org/?id=401aee25-65e8-4fdb-a564-65b946099ef2",
+   "https://www.openstreetmap.org/way/130939779",
+   "https://www.openstreetmap.org/way/1572392143"
+  ],
+  "aliases": [],
+  "lat": 33.460099695456,
+  "lon": 129.85719098746,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-34155f4b-ddf5-4bf9-a241-6a7c32358629",
+  "name": "自然の森つり堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=34155f4b-ddf5-4bf9-a241-6a7c32358629",
+  "sources": [
+   "https://explore.overturemaps.org/?id=34155f4b-ddf5-4bf9-a241-6a7c32358629",
+   "https://www.openstreetmap.org/way/1270904713",
+   "https://www.openstreetmap.org/way/1270904354"
+  ],
+  "aliases": [],
+  "lat": 33.375894861443605,
+  "lon": 130.45806972384946,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-3f7e9e24-cabe-4b5d-a585-b9f25e323b4d",
+  "name": "鴨池海釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=3f7e9e24-cabe-4b5d-a585-b9f25e323b4d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=3f7e9e24-cabe-4b5d-a585-b9f25e323b4d",
+   "https://www.openstreetmap.org/way/858151461"
+  ],
+  "aliases": [],
+  "lat": 31.557993745363206,
+  "lon": 130.56199047259798,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c67ceb46-15fd-46b8-9a9b-0a41a37c910c",
+  "name": "桜島海釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c67ceb46-15fd-46b8-9a9b-0a41a37c910c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c67ceb46-15fd-46b8-9a9b-0a41a37c910c",
+   "https://www.openstreetmap.org/way/131071310",
+   "https://www.openstreetmap.org/way/206187927"
+  ],
+  "aliases": [],
+  "lat": 31.59246429266237,
+  "lon": 130.59465266798344,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-cc782fdd-3b3d-43d3-a55c-3cb5768c76ad",
+  "name": "蓮台寺つりぼりセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=cc782fdd-3b3d-43d3-a55c-3cb5768c76ad",
+  "sources": [
+   "https://explore.overturemaps.org/?id=cc782fdd-3b3d-43d3-a55c-3cb5768c76ad",
+   "https://www.openstreetmap.org/way/410462755"
+  ],
+  "aliases": [],
+  "lat": 32.77738558,
+  "lon": 130.68545433,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-d9a195f5-6b4c-4a95-a9b4-b8b1ea6ca029",
+  "name": "奥花瀬ニジマス釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=d9a195f5-6b4c-4a95-a9b4-b8b1ea6ca029",
+  "sources": [
+   "https://explore.overturemaps.org/?id=d9a195f5-6b4c-4a95-a9b4-b8b1ea6ca029",
+   "https://www.openstreetmap.org/way/59902802"
+  ],
+  "aliases": [],
+  "lat": 31.1732032869,
+  "lon": 130.899585793,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-aa18e439-a201-4612-a03f-5c171a77bebc",
+  "name": "カネミつりぼりランド",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=aa18e439-a201-4612-a03f-5c171a77bebc",
+  "sources": [
+   "https://explore.overturemaps.org/?id=aa18e439-a201-4612-a03f-5c171a77bebc",
+   "https://www.openstreetmap.org/way/1530355390"
+  ],
+  "aliases": [],
+  "lat": 31.78261773,
+  "lon": 131.0040716,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-a0da41b1-583c-4e50-9a08-e939d8caedc8",
+  "name": "蛍が池 自然釣り堀センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a0da41b1-583c-4e50-9a08-e939d8caedc8",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a0da41b1-583c-4e50-9a08-e939d8caedc8",
+   "https://www.openstreetmap.org/way/59930051"
+  ],
+  "aliases": [],
+  "lat": 32.98123005,
+  "lon": 130.88333813,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-8d99f55f-ec97-4cf4-a19f-39511b36b70a",
+  "name": "上津江フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=8d99f55f-ec97-4cf4-a19f-39511b36b70a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=8d99f55f-ec97-4cf4-a19f-39511b36b70a",
+   "https://www.openstreetmap.org/way/59961565"
+  ],
+  "aliases": [],
+  "lat": 33.07273225,
+  "lon": 130.9044509,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-9dfb484e-9e17-4e6c-967c-30745d8d12b1",
+  "name": "木郷滝自然つりセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=9dfb484e-9e17-4e6c-967c-30745d8d12b1",
+  "sources": [
+   "https://explore.overturemaps.org/?id=9dfb484e-9e17-4e6c-967c-30745d8d12b1",
+   "https://www.openstreetmap.org/way/59928830"
+  ],
+  "aliases": [],
+  "lat": 32.80538,
+  "lon": 131.19579,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-cfce25ad-f9e6-4375-bbbe-8f2e2077db08",
+  "name": "釣っちゃ王",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=cfce25ad-f9e6-4375-bbbe-8f2e2077db08",
+  "sources": [
+   "https://explore.overturemaps.org/?id=cfce25ad-f9e6-4375-bbbe-8f2e2077db08",
+   "https://www.openstreetmap.org/way/130930191"
+  ],
+  "aliases": [],
+  "lat": 32.79198729055402,
+  "lon": 131.8861439757146,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-0c8a8944-cbe8-4f8b-b199-235b70d4d898",
+  "name": "片島磯釣りセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=0c8a8944-cbe8-4f8b-b199-235b70d4d898",
+  "sources": [
+   "https://explore.overturemaps.org/?id=0c8a8944-cbe8-4f8b-b199-235b70d4d898",
+   "https://www.openstreetmap.org/way/554129331",
+   "https://www.openstreetmap.org/way/130955207"
+  ],
+  "aliases": [],
+  "lat": 32.92163175,
+  "lon": 132.69727778,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-13ca8582-4da6-42eb-b299-0d3cde898e9f",
+  "name": "仁淀川 冬季あまご釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=13ca8582-4da6-42eb-b299-0d3cde898e9f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=13ca8582-4da6-42eb-b299-0d3cde898e9f",
+   "https://www.openstreetmap.org/way/909606726"
+  ],
+  "aliases": [],
+  "lat": 33.62288652871,
+  "lon": 133.30115318298,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-7f016a17-e012-4908-88e6-15ebd9016455",
+  "name": "大可賀釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=7f016a17-e012-4908-88e6-15ebd9016455",
+  "sources": [
+   "https://explore.overturemaps.org/?id=7f016a17-e012-4908-88e6-15ebd9016455",
+   "https://www.openstreetmap.org/way/131072453"
+  ],
+  "aliases": [],
+  "lat": 33.851324,
+  "lon": 132.696228,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-4f2f8f0e-5b2a-4efa-8b1e-e2c49f2f73c5",
+  "name": "脇田海釣り桟橋",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4f2f8f0e-5b2a-4efa-8b1e-e2c49f2f73c5",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4f2f8f0e-5b2a-4efa-8b1e-e2c49f2f73c5",
+   "https://www.openstreetmap.org/way/130967476"
+  ],
+  "aliases": [],
+  "lat": 33.935555,
+  "lon": 130.72849,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-e716a96d-c691-4a20-8c35-18e03e5ca489",
+  "name": "ファミリーランド鹿野つりぼりセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=e716a96d-c691-4a20-8c35-18e03e5ca489",
+  "sources": [
+   "https://explore.overturemaps.org/?id=e716a96d-c691-4a20-8c35-18e03e5ca489",
+   "https://www.openstreetmap.org/way/280190850"
+  ],
+  "aliases": [],
+  "lat": 34.245152,
+  "lon": 131.827517,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-23c6860b-7db0-444d-af0b-33d2f345e9ed",
+  "name": "七瀬川渓流釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=23c6860b-7db0-444d-af0b-33d2f345e9ed",
+  "sources": [
+   "https://explore.overturemaps.org/?id=23c6860b-7db0-444d-af0b-33d2f345e9ed",
+   "https://www.openstreetmap.org/way/60368646"
+  ],
+  "aliases": [],
+  "lat": 34.41401249,
+  "lon": 132.157644,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-f2a8759f-b68c-4b7f-96ea-4c3898c0f7b3",
+  "name": "しまなみ街道 つりぼり公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=f2a8759f-b68c-4b7f-96ea-4c3898c0f7b3",
+  "sources": [
+   "https://explore.overturemaps.org/?id=f2a8759f-b68c-4b7f-96ea-4c3898c0f7b3",
+   "https://www.openstreetmap.org/way/869048050"
+  ],
+  "aliases": [],
+  "lat": 34.27557953000001,
+  "lon": 133.11712434,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-1d15d732-f316-4149-b831-2d0f9617fe40",
+  "name": "フィッシュフック・安戸池釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=1d15d732-f316-4149-b831-2d0f9617fe40",
+  "sources": [
+   "https://explore.overturemaps.org/?id=1d15d732-f316-4149-b831-2d0f9617fe40",
+   "https://www.openstreetmap.org/way/22750658"
+  ],
+  "aliases": [],
+  "lat": 34.23906876,
+  "lon": 134.39581779,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-8ab62b2c-0b00-453d-9c56-92e44eeae49f",
+  "name": "フィッシングガーデン吸谷",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=8ab62b2c-0b00-453d-9c56-92e44eeae49f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=8ab62b2c-0b00-453d-9c56-92e44eeae49f",
+   "https://www.openstreetmap.org/way/60382209"
+  ],
+  "aliases": [],
+  "lat": 34.957389415006226,
+  "lon": 132.76563872376855,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-b5d2a25a-825b-499a-be48-a2ed76fa2e54",
+  "name": "釣り堀 穂里山",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=b5d2a25a-825b-499a-be48-a2ed76fa2e54",
+  "sources": [
+   "https://explore.overturemaps.org/?id=b5d2a25a-825b-499a-be48-a2ed76fa2e54",
+   "https://www.openstreetmap.org/way/60380655"
+  ],
+  "aliases": [],
+  "lat": 34.7052076,
+  "lon": 133.67059151,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-3d9d6504-e902-4a8b-8fbe-aeef80e96a15",
+  "name": "白賀釣センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=3d9d6504-e902-4a8b-8fbe-aeef80e96a15",
+  "sources": [
+   "https://explore.overturemaps.org/?id=3d9d6504-e902-4a8b-8fbe-aeef80e96a15",
+   "https://www.openstreetmap.org/way/60380832"
+  ],
+  "aliases": [],
+  "lat": 35.162877488964,
+  "lon": 133.84314748838,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-69e83b0f-2651-4394-83c0-c41b193dad28",
+  "name": "遊ユウ村フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=69e83b0f-2651-4394-83c0-c41b193dad28",
+  "sources": [
+   "https://explore.overturemaps.org/?id=69e83b0f-2651-4394-83c0-c41b193dad28",
+   "https://www.openstreetmap.org/way/60289634"
+  ],
+  "aliases": [],
+  "lat": 35.36324609,
+  "lon": 133.65479645,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-5320fd64-af3d-4693-874e-f2a774ceb6aa",
+  "name": "三室渓谷フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=5320fd64-af3d-4693-874e-f2a774ceb6aa",
+  "sources": [
+   "https://explore.overturemaps.org/?id=5320fd64-af3d-4693-874e-f2a774ceb6aa",
+   "https://www.openstreetmap.org/way/83398185"
+  ],
+  "aliases": [],
+  "lat": 35.20789096,
+  "lon": 134.45590321,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-aa323e70-62af-410b-be2a-c8df9a56977b",
+  "name": "淡路じゃのひれフィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=aa323e70-62af-410b-be2a-c8df9a56977b",
+  "sources": [
+   "https://explore.overturemaps.org/?id=aa323e70-62af-410b-be2a-c8df9a56977b",
+   "https://www.openstreetmap.org/way/131020121"
+  ],
+  "aliases": [],
+  "lat": 34.23994,
+  "lon": 134.7137378,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-a90420e8-3f19-479b-aea0-09c4a48ffa12",
+  "name": "じゃのひれ筏釣りセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a90420e8-3f19-479b-aea0-09c4a48ffa12",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a90420e8-3f19-479b-aea0-09c4a48ffa12",
+   "https://www.openstreetmap.org/way/131020121"
+  ],
+  "aliases": [],
+  "lat": 34.2393428,
+  "lon": 134.7125378,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-b0d75114-e765-4593-b976-d59672b7830b",
+  "name": "淡路島メガフロート海釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=b0d75114-e765-4593-b976-d59672b7830b",
+  "sources": [
+   "https://explore.overturemaps.org/?id=b0d75114-e765-4593-b976-d59672b7830b",
+   "https://www.openstreetmap.org/way/131020121"
+  ],
+  "aliases": [],
+  "lat": 34.23026814020111,
+  "lon": 134.70168072426495,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-58305690-8f2b-46b3-84b2-9cf869ee1f24",
+  "name": "由良海つり公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=58305690-8f2b-46b3-84b2-9cf869ee1f24",
+  "sources": [
+   "https://explore.overturemaps.org/?id=58305690-8f2b-46b3-84b2-9cf869ee1f24",
+   "https://www.openstreetmap.org/way/131089762"
+  ],
+  "aliases": [],
+  "lat": 33.95690567756888,
+  "lon": 135.0961507963089,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-679a4d05-8c7f-40ac-b607-626cd118489f",
+  "name": "海上釣り堀オーパ",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=679a4d05-8c7f-40ac-b607-626cd118489f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=679a4d05-8c7f-40ac-b607-626cd118489f",
+   "https://www.openstreetmap.org/way/131095132",
+   "https://www.openstreetmap.org/way/382975496"
+  ],
+  "aliases": [],
+  "lat": 34.32134425,
+  "lon": 135.11904602,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-28af3105-9309-455c-8b99-ca81105b1c6d",
+  "name": "和歌山北港海釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=28af3105-9309-455c-8b99-ca81105b1c6d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=28af3105-9309-455c-8b99-ca81105b1c6d",
+   "https://www.openstreetmap.org/way/131095093"
+  ],
+  "aliases": [],
+  "lat": 34.234925398457726,
+  "lon": 135.10117499120986,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-2c672d29-8ca9-4cd1-8556-865a9a2ed01c",
+  "name": "和歌山マリーナシティ海釣り公園・釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=2c672d29-8ca9-4cd1-8556-865a9a2ed01c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=2c672d29-8ca9-4cd1-8556-865a9a2ed01c",
+   "https://www.openstreetmap.org/way/131093975"
+  ],
+  "aliases": [],
+  "lat": 34.1510444,
+  "lon": 135.1812464,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-bfbf87f2-bd8c-4dd0-a203-08875927ef22",
+  "name": "親子つりパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=bfbf87f2-bd8c-4dd0-a203-08875927ef22",
+  "sources": [
+   "https://explore.overturemaps.org/?id=bfbf87f2-bd8c-4dd0-a203-08875927ef22",
+   "https://www.openstreetmap.org/way/131092611"
+  ],
+  "aliases": [],
+  "lat": 34.18831272,
+  "lon": 135.14821687,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-716a6824-21cc-4a1a-8b0f-17ecb29e58ad",
+  "name": "釣り堀みさき",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=716a6824-21cc-4a1a-8b0f-17ecb29e58ad",
+  "sources": [
+   "https://explore.overturemaps.org/?id=716a6824-21cc-4a1a-8b0f-17ecb29e58ad",
+   "https://www.openstreetmap.org/way/131091317",
+   "https://www.openstreetmap.org/way/627948258"
+  ],
+  "aliases": [],
+  "lat": 34.325406412164,
+  "lon": 135.14660229338,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-1bb84aa8-0e0e-4704-b68f-a8b6a89d5831",
+  "name": "みさき公園釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=1bb84aa8-0e0e-4704-b68f-a8b6a89d5831",
+  "sources": [
+   "https://explore.overturemaps.org/?id=1bb84aa8-0e0e-4704-b68f-a8b6a89d5831",
+   "https://www.openstreetmap.org/way/710632120",
+   "https://www.openstreetmap.org/way/131095431"
+  ],
+  "aliases": [],
+  "lat": 34.33282442,
+  "lon": 135.16604165,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-5ebe8510-28e0-4c27-a574-062ac04f46f2",
+  "name": "釣堀センター 菊水",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=5ebe8510-28e0-4c27-a574-062ac04f46f2",
+  "sources": [
+   "https://explore.overturemaps.org/?id=5ebe8510-28e0-4c27-a574-062ac04f46f2",
+   "https://www.openstreetmap.org/way/83745083"
+  ],
+  "aliases": [],
+  "lat": 34.288152,
+  "lon": 135.33299721,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-fad43f27-ec96-4390-9d00-fcfb1381a88f",
+  "name": "関空連絡橋下釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=fad43f27-ec96-4390-9d00-fcfb1381a88f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=fad43f27-ec96-4390-9d00-fcfb1381a88f",
+   "https://www.openstreetmap.org/way/131093981"
+  ],
+  "aliases": [],
+  "lat": 34.414955,
+  "lon": 135.29436,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-4c273bcd-e6c3-4671-a159-53e83344bcc5",
+  "name": "新庄漁協鳥の巣魚釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4c273bcd-e6c3-4671-a159-53e83344bcc5",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4c273bcd-e6c3-4671-a159-53e83344bcc5",
+   "https://www.openstreetmap.org/way/131094900"
+  ],
+  "aliases": [],
+  "lat": 33.701983759036096,
+  "lon": 135.38451261653617,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-9eb2f120-e0e8-418f-bc80-47b85ff8544f",
+  "name": "海上つり堀丸長",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=9eb2f120-e0e8-418f-bc80-47b85ff8544f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=9eb2f120-e0e8-418f-bc80-47b85ff8544f",
+   "https://www.openstreetmap.org/way/131094900"
+  ],
+  "aliases": [],
+  "lat": 33.69657228,
+  "lon": 135.3877053,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-4ecca190-515d-4efc-8ed9-3b49f80f903c",
+  "name": "桜池管理釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4ecca190-515d-4efc-8ed9-3b49f80f903c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4ecca190-515d-4efc-8ed9-3b49f80f903c",
+   "https://www.openstreetmap.org/way/83741045"
+  ],
+  "aliases": [],
+  "lat": 34.29150134,
+  "lon": 135.38354372,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-ee275c57-982f-439e-b915-a7839fd2b732",
+  "name": "築港(釣り場)",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=ee275c57-982f-439e-b915-a7839fd2b732",
+  "sources": [
+   "https://explore.overturemaps.org/?id=ee275c57-982f-439e-b915-a7839fd2b732",
+   "https://www.openstreetmap.org/way/131097636",
+   "https://www.openstreetmap.org/way/1377217198"
+  ],
+  "aliases": [],
+  "lat": 34.567988243550296,
+  "lon": 135.4088460792621,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-fcb2e311-8f6c-404d-9cfa-14ee8ce7a9e1",
+  "name": "へら鮒釣り堀こしが池",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=fcb2e311-8f6c-404d-9cfa-14ee8ce7a9e1",
+  "sources": [
+   "https://explore.overturemaps.org/?id=fcb2e311-8f6c-404d-9cfa-14ee8ce7a9e1",
+   "https://www.openstreetmap.org/way/589574448"
+  ],
+  "aliases": [],
+  "lat": 34.5070871,
+  "lon": 135.51916149,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-7e5a02e9-73ca-4e55-bca7-6ad190b67830",
+  "name": "小深の里マス釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=7e5a02e9-73ca-4e55-bca7-6ad190b67830",
+  "sources": [
+   "https://explore.overturemaps.org/?id=7e5a02e9-73ca-4e55-bca7-6ad190b67830",
+   "https://www.openstreetmap.org/way/82728795"
+  ],
+  "aliases": [],
+  "lat": 34.41299108,
+  "lon": 135.62870277,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-bab11c03-2783-4c4e-83bb-b4130a3823fd",
+  "name": "木地ヶ森渓流釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=bab11c03-2783-4c4e-83bb-b4130a3823fd",
+  "sources": [
+   "https://explore.overturemaps.org/?id=bab11c03-2783-4c4e-83bb-b4130a3823fd",
+   "https://www.openstreetmap.org/way/83486274"
+  ],
+  "aliases": [],
+  "lat": 34.32146815919906,
+  "lon": 135.95412584897946,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-695a665b-c67d-46e1-9af1-a8c3278dd8a4",
+  "name": "フィッシングつむら",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=695a665b-c67d-46e1-9af1-a8c3278dd8a4",
+  "sources": [
+   "https://explore.overturemaps.org/?id=695a665b-c67d-46e1-9af1-a8c3278dd8a4",
+   "https://www.openstreetmap.org/way/131053598"
+  ],
+  "aliases": [],
+  "lat": 34.125132,
+  "lon": 136.265899,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-6f081e7e-a6be-4cbb-8abf-96c1aeb85e52",
+  "name": "海上釣堀 辨屋",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=6f081e7e-a6be-4cbb-8abf-96c1aeb85e52",
+  "sources": [
+   "https://explore.overturemaps.org/?id=6f081e7e-a6be-4cbb-8abf-96c1aeb85e52",
+   "https://www.openstreetmap.org/way/131052951"
+  ],
+  "aliases": [],
+  "lat": 34.31445898,
+  "lon": 136.67340304,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-ebbc3dff-d586-4ca1-9509-78c8d8e8f62f",
+  "name": "ハルキチ屋 歩いて行ける海上釣り堀 筏釣 五目釣",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=ebbc3dff-d586-4ca1-9509-78c8d8e8f62f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=ebbc3dff-d586-4ca1-9509-78c8d8e8f62f",
+   "https://www.openstreetmap.org/way/131050990"
+  ],
+  "aliases": [],
+  "lat": 34.31173291,
+  "lon": 136.64903004,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-462d5a00-a1e5-4aa5-9fa4-0e9e83cdd819",
+  "name": "釣り堀 マルヨ",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=462d5a00-a1e5-4aa5-9fa4-0e9e83cdd819",
+  "sources": [
+   "https://explore.overturemaps.org/?id=462d5a00-a1e5-4aa5-9fa4-0e9e83cdd819",
+   "https://www.openstreetmap.org/way/131050268"
+  ],
+  "aliases": [],
+  "lat": 34.256364895522,
+  "lon": 136.4961211726,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-25f8d4a1-1547-4b1b-b1eb-2157ccbfaad6",
+  "name": "はさま浦釣堀センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=25f8d4a1-1547-4b1b-b1eb-2157ccbfaad6",
+  "sources": [
+   "https://explore.overturemaps.org/?id=25f8d4a1-1547-4b1b-b1eb-2157ccbfaad6",
+   "https://www.openstreetmap.org/way/131048895"
+  ],
+  "aliases": [],
+  "lat": 34.3161039334,
+  "lon": 136.647295514,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-095bcffd-1fcb-4cf8-9f19-2658cffb341d",
+  "name": "内瀬釣りセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=095bcffd-1fcb-4cf8-9f19-2658cffb341d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=095bcffd-1fcb-4cf8-9f19-2658cffb341d",
+   "https://www.openstreetmap.org/way/131052235"
+  ],
+  "aliases": [],
+  "lat": 34.3451999,
+  "lon": 136.6665178,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-4254692b-b5e0-4f38-8c0d-909be950db8e",
+  "name": "登茂山フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4254692b-b5e0-4f38-8c0d-909be950db8e",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4254692b-b5e0-4f38-8c0d-909be950db8e",
+   "https://www.openstreetmap.org/way/131055156"
+  ],
+  "aliases": [],
+  "lat": 34.29162502000029,
+  "lon": 136.83576746666938,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-7964a6ff-9dcc-43ee-b29d-2881d898e11b",
+  "name": "大崎筏釣センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=7964a6ff-9dcc-43ee-b29d-2881d898e11b",
+  "sources": [
+   "https://explore.overturemaps.org/?id=7964a6ff-9dcc-43ee-b29d-2881d898e11b",
+   "https://www.openstreetmap.org/way/131051104"
+  ],
+  "aliases": [],
+  "lat": 34.307974384,
+  "lon": 136.792132037,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-5a842d7f-c57d-4782-9587-af082ccb97cd",
+  "name": "フィッシングビレッジりなちゃん",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=5a842d7f-c57d-4782-9587-af082ccb97cd",
+  "sources": [
+   "https://explore.overturemaps.org/?id=5a842d7f-c57d-4782-9587-af082ccb97cd",
+   "https://www.openstreetmap.org/way/131055090",
+   "https://www.openstreetmap.org/way/363576294"
+  ],
+  "aliases": [],
+  "lat": 34.2952341986064,
+  "lon": 136.76201073295832,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-d8a108df-24e2-4b87-ad44-777d4e938410",
+  "name": "フィッシングセンター竹の内大日池",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=d8a108df-24e2-4b87-ad44-777d4e938410",
+  "sources": [
+   "https://explore.overturemaps.org/?id=d8a108df-24e2-4b87-ad44-777d4e938410",
+   "https://www.openstreetmap.org/way/1150167010"
+  ],
+  "aliases": [],
+  "lat": 34.518605444694,
+  "lon": 135.66885283899,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-4327b29a-7b29-4467-befd-fd812cae7bdf",
+  "name": "分川池釣センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4327b29a-7b29-4467-befd-fd812cae7bdf",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4327b29a-7b29-4467-befd-fd812cae7bdf",
+   "https://www.openstreetmap.org/way/202280141"
+  ],
+  "aliases": [],
+  "lat": 34.558826228922,
+  "lon": 135.6834887185983,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-4a5f3954-95f0-463b-b97f-a32a518ba275",
+  "name": "寺口釣り池",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4a5f3954-95f0-463b-b97f-a32a518ba275",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4a5f3954-95f0-463b-b97f-a32a518ba275",
+   "https://www.openstreetmap.org/way/1233639492"
+  ],
+  "aliases": [],
+  "lat": 34.61764951,
+  "lon": 135.70184004,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-94239bae-b2ed-4bf2-9b54-c4d8c23fae6a",
+  "name": "松名瀬フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=94239bae-b2ed-4bf2-9b54-c4d8c23fae6a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=94239bae-b2ed-4bf2-9b54-c4d8c23fae6a",
+   "https://www.openstreetmap.org/way/1501261472"
+  ],
+  "aliases": [],
+  "lat": 34.6031622,
+  "lon": 136.5765631,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-2a963ccb-47f9-494a-8fe8-493950d421be",
+  "name": "道頓堀つりぼり",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=2a963ccb-47f9-494a-8fe8-493950d421be",
+  "sources": [
+   "https://explore.overturemaps.org/?id=2a963ccb-47f9-494a-8fe8-493950d421be",
+   "https://www.openstreetmap.org/way/154400835"
+  ],
+  "aliases": [],
+  "lat": 34.668841,
+  "lon": 135.502511,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-1ebc9858-b28a-4cfb-a13e-a843ac84a1d6",
+  "name": "茨木新池釣堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=1ebc9858-b28a-4cfb-a13e-a843ac84a1d6",
+  "sources": [
+   "https://explore.overturemaps.org/?id=1ebc9858-b28a-4cfb-a13e-a843ac84a1d6",
+   "https://www.openstreetmap.org/way/879157505"
+  ],
+  "aliases": [],
+  "lat": 34.848685097682896,
+  "lon": 135.60772016611298,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-4e4a0daa-0b33-44ea-a5e8-d57f9bd569c0",
+  "name": "小柿渓谷放流釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4e4a0daa-0b33-44ea-a5e8-d57f9bd569c0",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4e4a0daa-0b33-44ea-a5e8-d57f9bd569c0",
+   "https://www.openstreetmap.org/way/83414616"
+  ],
+  "aliases": [],
+  "lat": 34.99695175,
+  "lon": 135.26064133,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-bff93687-819d-4b7d-b19a-43e751cd0256",
+  "name": "しつかわ渓流釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=bff93687-819d-4b7d-b19a-43e751cd0256",
+  "sources": [
+   "https://explore.overturemaps.org/?id=bff93687-819d-4b7d-b19a-43e751cd0256",
+   "https://www.openstreetmap.org/way/83422352"
+  ],
+  "aliases": [],
+  "lat": 35.0302651,
+  "lon": 135.32066956,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-b8614a4c-62f5-4f54-bec1-153c048749cf",
+  "name": "北田原ます釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=b8614a4c-62f5-4f54-bec1-153c048749cf",
+  "sources": [
+   "https://explore.overturemaps.org/?id=b8614a4c-62f5-4f54-bec1-153c048749cf",
+   "https://www.openstreetmap.org/way/83412683"
+  ],
+  "aliases": [],
+  "lat": 34.91481535,
+  "lon": 135.36033027,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-515637f4-975d-412e-8929-d451b1d43f52",
+  "name": "止々呂美バーベキュー&渓流釣り",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=515637f4-975d-412e-8929-d451b1d43f52",
+  "sources": [
+   "https://explore.overturemaps.org/?id=515637f4-975d-412e-8929-d451b1d43f52",
+   "https://www.openstreetmap.org/way/82721140"
+  ],
+  "aliases": [],
+  "lat": 34.8938944,
+  "lon": 135.4730764,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-076d8d24-d8fb-46da-ade2-60ebd1b781bb",
+  "name": "尺代あまご・ます釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=076d8d24-d8fb-46da-ade2-60ebd1b781bb",
+  "sources": [
+   "https://explore.overturemaps.org/?id=076d8d24-d8fb-46da-ade2-60ebd1b781bb",
+   "https://www.openstreetmap.org/way/82730358"
+  ],
+  "aliases": [],
+  "lat": 34.89672019,
+  "lon": 135.65319922,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-45401760-8354-40d4-84fd-2ba3fe0b33d3",
+  "name": "嵐山フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=45401760-8354-40d4-84fd-2ba3fe0b33d3",
+  "sources": [
+   "https://explore.overturemaps.org/?id=45401760-8354-40d4-84fd-2ba3fe0b33d3",
+   "https://www.openstreetmap.org/way/554576501"
+  ],
+  "aliases": [],
+  "lat": 35.044116055816446,
+  "lon": 135.67333889294633,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-a6bc0f83-8a09-4c4b-8909-06faaa18e1f4",
+  "name": "フィッシング (Fishing)",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a6bc0f83-8a09-4c4b-8909-06faaa18e1f4",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a6bc0f83-8a09-4c4b-8909-06faaa18e1f4",
+   "https://www.openstreetmap.org/way/413460728"
+  ],
+  "aliases": [],
+  "lat": 35.65640768077133,
+  "lon": 134.82295409001858,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-9244cdff-a61d-4840-a36e-bff26cfd9386",
+  "name": "十戸国際虹鱒川釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=9244cdff-a61d-4840-a36e-bff26cfd9386",
+  "sources": [
+   "https://explore.overturemaps.org/?id=9244cdff-a61d-4840-a36e-bff26cfd9386",
+   "https://www.openstreetmap.org/way/83419059"
+  ],
+  "aliases": [],
+  "lat": 35.47219113,
+  "lon": 134.7178958,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-2d72e3cc-68bf-40f1-bb8b-2f968bb795c9",
+  "name": "長谷大池つり池",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=2d72e3cc-68bf-40f1-bb8b-2f968bb795c9",
+  "sources": [
+   "https://explore.overturemaps.org/?id=2d72e3cc-68bf-40f1-bb8b-2f968bb795c9",
+   "https://www.openstreetmap.org/way/734486361"
+  ],
+  "aliases": [],
+  "lat": 35.13508848,
+  "lon": 135.12303121,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-08e45d31-19d6-479f-aa8d-9053bf4e3cde",
+  "name": "あかぐり海釣公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=08e45d31-19d6-479f-aa8d-9053bf4e3cde",
+  "sources": [
+   "https://explore.overturemaps.org/?id=08e45d31-19d6-479f-aa8d-9053bf4e3cde",
+   "https://www.openstreetmap.org/way/131038929"
+  ],
+  "aliases": [],
+  "lat": 35.526163020289,
+  "lon": 135.66168213197,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-40e7392b-63b4-4260-ac98-c927c70642d3",
+  "name": "くつわ池釣センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=40e7392b-63b4-4260-ac98-c927c70642d3",
+  "sources": [
+   "https://explore.overturemaps.org/?id=40e7392b-63b4-4260-ac98-c927c70642d3",
+   "https://www.openstreetmap.org/way/284250474"
+  ],
+  "aliases": [],
+  "lat": 34.85969331,
+  "lon": 135.83671009,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-3293eea4-3487-4ed7-b491-7882aad83f42",
+  "name": "新舞子マリンパーク 魚釣り施設",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=3293eea4-3487-4ed7-b491-7882aad83f42",
+  "sources": [
+   "https://explore.overturemaps.org/?id=3293eea4-3487-4ed7-b491-7882aad83f42",
+   "https://www.openstreetmap.org/way/131025053"
+  ],
+  "aliases": [],
+  "lat": 34.95117129,
+  "lon": 136.81764148,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-91654e40-2816-44ef-9896-63e3e3f64742",
+  "name": "霞釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=91654e40-2816-44ef-9896-63e3e3f64742",
+  "sources": [
+   "https://explore.overturemaps.org/?id=91654e40-2816-44ef-9896-63e3e3f64742",
+   "https://www.openstreetmap.org/way/131048578"
+  ],
+  "aliases": [],
+  "lat": 34.9826061875,
+  "lon": 136.672522831,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-34de250c-6956-43cf-831f-697c81975431",
+  "name": "トラウト ルアーフィッシングエリア　 アクアヘヴン",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=34de250c-6956-43cf-831f-697c81975431",
+  "sources": [
+   "https://explore.overturemaps.org/?id=34de250c-6956-43cf-831f-697c81975431",
+   "https://www.openstreetmap.org/way/83448156"
+  ],
+  "aliases": [],
+  "lat": 35.133430725231,
+  "lon": 135.90228438377,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c7b8d873-3a5f-44cd-88a1-739dab263cf0",
+  "name": "ガリバーフィッシングガーデン",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c7b8d873-3a5f-44cd-88a1-739dab263cf0",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c7b8d873-3a5f-44cd-88a1-739dab263cf0",
+   "https://www.openstreetmap.org/way/503892607"
+  ],
+  "aliases": [],
+  "lat": 35.282687,
+  "lon": 135.934882,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-4632ce25-322f-4dc6-bff9-2214d9d88dc2",
+  "name": "三方海釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=4632ce25-322f-4dc6-bff9-2214d9d88dc2",
+  "sources": [
+   "https://explore.overturemaps.org/?id=4632ce25-322f-4dc6-bff9-2214d9d88dc2",
+   "https://www.openstreetmap.org/way/131038530",
+   "https://www.openstreetmap.org/way/1062633195"
+  ],
+  "aliases": [],
+  "lat": 35.60765641282288,
+  "lon": 135.84072012578886,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-234b822f-b163-4010-837e-c0f1b33db58b",
+  "name": "美浜町漁協直営ひるが海上釣堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=234b822f-b163-4010-837e-c0f1b33db58b",
+  "sources": [
+   "https://explore.overturemaps.org/?id=234b822f-b163-4010-837e-c0f1b33db58b",
+   "https://www.openstreetmap.org/way/131037665",
+   "https://www.openstreetmap.org/way/755801073"
+  ],
+  "aliases": [],
+  "lat": 35.6136303,
+  "lon": 135.8957694,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-a7322e95-2bd7-496b-ba7d-8b36fe32ae11",
+  "name": "海上釣堀フィッシングレインボー",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a7322e95-2bd7-496b-ba7d-8b36fe32ae11",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a7322e95-2bd7-496b-ba7d-8b36fe32ae11",
+   "https://www.openstreetmap.org/way/183546096"
+  ],
+  "aliases": [],
+  "lat": 35.603638,
+  "lon": 135.885582,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-63c6bdcf-395e-4975-b4f7-6b45bdb3c911",
+  "name": "フィッシングランド日向",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=63c6bdcf-395e-4975-b4f7-6b45bdb3c911",
+  "sources": [
+   "https://explore.overturemaps.org/?id=63c6bdcf-395e-4975-b4f7-6b45bdb3c911",
+   "https://www.openstreetmap.org/way/183546096"
+  ],
+  "aliases": [],
+  "lat": 35.59974279,
+  "lon": 135.88687363,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-9c6c3efa-fdeb-4121-8e6c-046a33a301e7",
+  "name": "木曽川管理釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=9c6c3efa-fdeb-4121-8e6c-046a33a301e7",
+  "sources": [
+   "https://explore.overturemaps.org/?id=9c6c3efa-fdeb-4121-8e6c-046a33a301e7",
+   "https://www.openstreetmap.org/way/58684942"
+  ],
+  "aliases": [],
+  "lat": 35.36495292986214,
+  "lon": 136.7905705969709,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-07630a7a-820a-409f-abf8-101215f99763",
+  "name": "美濃フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=07630a7a-820a-409f-abf8-101215f99763",
+  "sources": [
+   "https://explore.overturemaps.org/?id=07630a7a-820a-409f-abf8-101215f99763",
+   "https://www.openstreetmap.org/way/58640656"
+  ],
+  "aliases": [],
+  "lat": 35.61570774,
+  "lon": 136.89202909,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-93b264af-942a-4163-af2e-84a813fd235e",
+  "name": "ファイザー前釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=93b264af-942a-4163-af2e-84a813fd235e",
+  "sources": [
+   "https://explore.overturemaps.org/?id=93b264af-942a-4163-af2e-84a813fd235e",
+   "https://www.openstreetmap.org/way/131024436"
+  ],
+  "aliases": [],
+  "lat": 34.85650274531338,
+  "lon": 136.93567226574444,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-dcc975ae-d58f-4af3-8ea1-ec9b5e2d45fb",
+  "name": "碧南釣り広場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=dcc975ae-d58f-4af3-8ea1-ec9b5e2d45fb",
+  "sources": [
+   "https://explore.overturemaps.org/?id=dcc975ae-d58f-4af3-8ea1-ec9b5e2d45fb",
+   "https://www.openstreetmap.org/way/82207158"
+  ],
+  "aliases": [],
+  "lat": 34.850103625610124,
+  "lon": 136.9597784714433,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-aa458a6b-d366-4d2e-a557-e5596af0d79a",
+  "name": "本多つり堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=aa458a6b-d366-4d2e-a557-e5596af0d79a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=aa458a6b-d366-4d2e-a557-e5596af0d79a",
+   "https://www.openstreetmap.org/way/464533258"
+  ],
+  "aliases": [],
+  "lat": 34.9083284361606,
+  "lon": 137.19022327938683,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-69227c99-2092-41e8-9999-47a2f88aea2a",
+  "name": "東境釣堀総合センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=69227c99-2092-41e8-9999-47a2f88aea2a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=69227c99-2092-41e8-9999-47a2f88aea2a",
+   "https://www.openstreetmap.org/way/514013461"
+  ],
+  "aliases": [],
+  "lat": 35.041712,
+  "lon": 137.037626,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-2e36161d-d615-459b-9b37-08e4991fa317",
+  "name": "段戸湖ルアーフライ管理釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=2e36161d-d615-459b-9b37-08e4991fa317",
+  "sources": [
+   "https://explore.overturemaps.org/?id=2e36161d-d615-459b-9b37-08e4991fa317",
+   "https://www.openstreetmap.org/way/81147322"
+  ],
+  "aliases": [],
+  "lat": 35.11992713,
+  "lon": 137.47842826,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-beb913bb-08e6-4c15-9545-1ee81973b486",
+  "name": "瑞浪フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=beb913bb-08e6-4c15-9545-1ee81973b486",
+  "sources": [
+   "https://explore.overturemaps.org/?id=beb913bb-08e6-4c15-9545-1ee81973b486",
+   "https://www.openstreetmap.org/way/1022440542"
+  ],
+  "aliases": [],
+  "lat": 35.42716661,
+  "lon": 137.28316845,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c3cad82f-a50c-4a9d-840d-9c6831f11f9f",
+  "name": "焼津つり堀センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c3cad82f-a50c-4a9d-840d-9c6831f11f9f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c3cad82f-a50c-4a9d-840d-9c6831f11f9f",
+   "https://www.openstreetmap.org/way/589328984"
+  ],
+  "aliases": [],
+  "lat": 34.86426891,
+  "lon": 138.31027483,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-be39c1ed-bfeb-42f5-929a-4073b135bdb4",
+  "name": "フィッシングパークToi",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=be39c1ed-bfeb-42f5-929a-4073b135bdb4",
+  "sources": [
+   "https://explore.overturemaps.org/?id=be39c1ed-bfeb-42f5-929a-4073b135bdb4",
+   "https://www.openstreetmap.org/way/130999686"
+  ],
+  "aliases": [],
+  "lat": 34.90475776,
+  "lon": 138.783447,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-a3ce008a-503a-4e54-99dc-665fef172034",
+  "name": "外神釣堀センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a3ce008a-503a-4e54-99dc-665fef172034",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a3ce008a-503a-4e54-99dc-665fef172034",
+   "https://www.openstreetmap.org/way/771543438"
+  ],
+  "aliases": [],
+  "lat": 35.25972,
+  "lon": 138.598352,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-38f41bf6-edb5-4cd8-9e00-9ce0937c54a0",
+  "name": "まるや 海上釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=38f41bf6-edb5-4cd8-9e00-9ce0937c54a0",
+  "sources": [
+   "https://explore.overturemaps.org/?id=38f41bf6-edb5-4cd8-9e00-9ce0937c54a0",
+   "https://www.openstreetmap.org/way/131000462"
+  ],
+  "aliases": [],
+  "lat": 35.01877516956938,
+  "lon": 138.83686984878503,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-95579cf3-6a71-4454-bb57-6969a93a6209",
+  "name": "堤防の釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=95579cf3-6a71-4454-bb57-6969a93a6209",
+  "sources": [
+   "https://explore.overturemaps.org/?id=95579cf3-6a71-4454-bb57-6969a93a6209",
+   "https://www.openstreetmap.org/way/131000136",
+   "https://www.openstreetmap.org/way/409155727"
+  ],
+  "aliases": [],
+  "lat": 35.020509461752,
+  "lon": 138.86088915538,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c705e871-fbf4-48e0-a86d-2c40dbaa4168",
+  "name": "天城国際鱒釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c705e871-fbf4-48e0-a86d-2c40dbaa4168",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c705e871-fbf4-48e0-a86d-2c40dbaa4168",
+   "https://www.openstreetmap.org/way/1204629322"
+  ],
+  "aliases": [],
+  "lat": 34.87206185196868,
+  "lon": 138.92275454046512,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-d4dfaa68-e93c-4460-a208-dce7b7e23dd4",
+  "name": "中伊豆フィッシュファーム マス釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=d4dfaa68-e93c-4460-a208-dce7b7e23dd4",
+  "sources": [
+   "https://explore.overturemaps.org/?id=d4dfaa68-e93c-4460-a208-dce7b7e23dd4",
+   "https://www.openstreetmap.org/way/1220268613"
+  ],
+  "aliases": [],
+  "lat": 34.93723866,
+  "lon": 138.99652228,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-54cc2482-fd7a-44a1-955e-5b7b7a5c3a9a",
+  "name": "熱海港海釣り施設",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=54cc2482-fd7a-44a1-955e-5b7b7a5c3a9a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=54cc2482-fd7a-44a1-955e-5b7b7a5c3a9a",
+   "https://www.openstreetmap.org/way/130999487"
+  ],
+  "aliases": [],
+  "lat": 35.0920211,
+  "lon": 139.0797286,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-feabed59-76b2-4c4f-8b8f-fb92aee1a164",
+  "name": "新崎川 ヤマメマス釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=feabed59-76b2-4c4f-8b8f-fb92aee1a164",
+  "sources": [
+   "https://explore.overturemaps.org/?id=feabed59-76b2-4c4f-8b8f-fb92aee1a164",
+   "https://www.openstreetmap.org/way/90336246"
+  ],
+  "aliases": [],
+  "lat": 35.16544281593888,
+  "lon": 139.09295197856937,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-dc60a3b3-4d82-428e-93c4-88b35bba6f62",
+  "name": "すそのフィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=dc60a3b3-4d82-428e-93c4-88b35bba6f62",
+  "sources": [
+   "https://explore.overturemaps.org/?id=dc60a3b3-4d82-428e-93c4-88b35bba6f62",
+   "https://www.openstreetmap.org/way/59327645"
+  ],
+  "aliases": [],
+  "lat": 35.16375881,
+  "lon": 138.89378513,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-11581a5b-6731-4e53-8e8a-4d3ede683114",
+  "name": "畑宿清流マス釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=11581a5b-6731-4e53-8e8a-4d3ede683114",
+  "sources": [
+   "https://explore.overturemaps.org/?id=11581a5b-6731-4e53-8e8a-4d3ede683114",
+   "https://www.openstreetmap.org/way/90329147"
+  ],
+  "aliases": [],
+  "lat": 35.20862994,
+  "lon": 139.06195109,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-e39573fd-ae2f-4d92-bde6-cd3c23d5fcfc",
+  "name": "白糸マス釣りセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=e39573fd-ae2f-4d92-bde6-cd3c23d5fcfc",
+  "sources": [
+   "https://explore.overturemaps.org/?id=e39573fd-ae2f-4d92-bde6-cd3c23d5fcfc",
+   "https://www.openstreetmap.org/way/974975021"
+  ],
+  "aliases": [],
+  "lat": 35.20175339,
+  "lon": 139.13068789,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-b2773578-8d8f-4e15-bb5a-2501f31ed9e1",
+  "name": "長井かかり釣りセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=b2773578-8d8f-4e15-bb5a-2501f31ed9e1",
+  "sources": [
+   "https://explore.overturemaps.org/?id=b2773578-8d8f-4e15-bb5a-2501f31ed9e1",
+   "https://www.openstreetmap.org/way/130990552"
+  ],
+  "aliases": [],
+  "lat": 35.206616545143,
+  "lon": 139.61177228511,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-32b66458-7c5d-421f-aa18-c137a80376b1",
+  "name": "釣り堀 亀山園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=32b66458-7c5d-421f-aa18-c137a80376b1",
+  "sources": [
+   "https://explore.overturemaps.org/?id=32b66458-7c5d-421f-aa18-c137a80376b1",
+   "https://www.openstreetmap.org/way/673776511"
+  ],
+  "aliases": [],
+  "lat": 35.228825,
+  "lon": 140.08301,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-23a0120c-9395-42fa-83b5-ff0c2d6921c3",
+  "name": "東山湖フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=23a0120c-9395-42fa-83b5-ff0c2d6921c3",
+  "sources": [
+   "https://explore.overturemaps.org/?id=23a0120c-9395-42fa-83b5-ff0c2d6921c3",
+   "https://www.openstreetmap.org/way/91433537"
+  ],
+  "aliases": [],
+  "lat": 35.29171653,
+  "lon": 138.95802036,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c1b3f19b-546c-433a-9d00-1d5806f7e1d7",
+  "name": "みのげマス釣りセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c1b3f19b-546c-433a-9d00-1d5806f7e1d7",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c1b3f19b-546c-433a-9d00-1d5806f7e1d7",
+   "https://www.openstreetmap.org/way/90333026"
+  ],
+  "aliases": [],
+  "lat": 35.41731077428842,
+  "lon": 139.22889063528717,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-dd73f426-93b1-441d-8409-a5b99d1d664d",
+  "name": "大山フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=dd73f426-93b1-441d-8409-a5b99d1d664d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=dd73f426-93b1-441d-8409-a5b99d1d664d",
+   "https://www.openstreetmap.org/way/90335009"
+  ],
+  "aliases": [],
+  "lat": 35.4151305,
+  "lon": 139.3001656,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-266100f9-9a3d-4986-9464-084ed162e165",
+  "name": "寄清流マス釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=266100f9-9a3d-4986-9464-084ed162e165",
+  "sources": [
+   "https://explore.overturemaps.org/?id=266100f9-9a3d-4986-9464-084ed162e165",
+   "https://www.openstreetmap.org/way/90333030"
+  ],
+  "aliases": [],
+  "lat": 35.38404968,
+  "lon": 139.13122515,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-249142ba-6900-436d-b86b-1dd9e48a47e3",
+  "name": "海辺つり公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=249142ba-6900-436d-b86b-1dd9e48a47e3",
+  "sources": [
+   "https://explore.overturemaps.org/?id=249142ba-6900-436d-b86b-1dd9e48a47e3",
+   "https://www.openstreetmap.org/way/130991996"
+  ],
+  "aliases": [],
+  "lat": 35.26708716210658,
+  "lon": 139.69069123129847,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-5d46de02-b96d-457f-af85-904588a19f2a",
+  "name": "下洲港 (釣り場)",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=5d46de02-b96d-457f-af85-904588a19f2a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=5d46de02-b96d-457f-af85-904588a19f2a",
+   "https://www.openstreetmap.org/way/130930784"
+  ],
+  "aliases": [],
+  "lat": 35.302977303035,
+  "lon": 139.81930522502,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-60a81e14-8679-496d-8c18-c5b21e33fa35",
+  "name": "谷太郎川ます釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=60a81e14-8679-496d-8c18-c5b21e33fa35",
+  "sources": [
+   "https://explore.overturemaps.org/?id=60a81e14-8679-496d-8c18-c5b21e33fa35",
+   "https://www.openstreetmap.org/way/90323641"
+  ],
+  "aliases": [],
+  "lat": 35.469842,
+  "lon": 139.269167,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-76749ae7-a3e5-4ed2-8b59-372c408482fd",
+  "name": "西丹沢渓流釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=76749ae7-a3e5-4ed2-8b59-372c408482fd",
+  "sources": [
+   "https://explore.overturemaps.org/?id=76749ae7-a3e5-4ed2-8b59-372c408482fd",
+   "https://www.openstreetmap.org/way/90328115"
+  ],
+  "aliases": [],
+  "lat": 35.470237933810566,
+  "lon": 139.06249446933936,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-954b1522-6005-4b0c-bdf9-538c5cc6e2d9",
+  "name": "忍野フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=954b1522-6005-4b0c-bdf9-538c5cc6e2d9",
+  "sources": [
+   "https://explore.overturemaps.org/?id=954b1522-6005-4b0c-bdf9-538c5cc6e2d9",
+   "https://www.openstreetmap.org/way/835616694"
+  ],
+  "aliases": [],
+  "lat": 35.460964639075,
+  "lon": 138.85061005839,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-407313bd-c475-4ae2-89a1-82897ec3b43b",
+  "name": "柏ふれあい釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=407313bd-c475-4ae2-89a1-82897ec3b43b",
+  "sources": [
+   "https://explore.overturemaps.org/?id=407313bd-c475-4ae2-89a1-82897ec3b43b",
+   "https://www.openstreetmap.org/way/162379911"
+  ],
+  "aliases": [],
+  "lat": 35.46412431,
+  "lon": 139.40915824,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-439b0c05-6885-4882-b8ac-913d736e0cc0",
+  "name": "道志川渓流フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=439b0c05-6885-4882-b8ac-913d736e0cc0",
+  "sources": [
+   "https://explore.overturemaps.org/?id=439b0c05-6885-4882-b8ac-913d736e0cc0",
+   "https://www.openstreetmap.org/way/60652423"
+  ],
+  "aliases": [],
+  "lat": 35.51015239,
+  "lon": 139.00005082,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-db431b2f-7408-4086-b27c-c8550f7ca02b",
+  "name": "清川つくしフィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=db431b2f-7408-4086-b27c-c8550f7ca02b",
+  "sources": [
+   "https://explore.overturemaps.org/?id=db431b2f-7408-4086-b27c-c8550f7ca02b",
+   "https://www.openstreetmap.org/way/90335098"
+  ],
+  "aliases": [],
+  "lat": 35.485541,
+  "lon": 139.274126,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-679f95e5-d02f-41e0-b95d-e169f0154f4a",
+  "name": "やま喜フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=679f95e5-d02f-41e0-b95d-e169f0154f4a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=679f95e5-d02f-41e0-b95d-e169f0154f4a",
+   "https://www.openstreetmap.org/way/1242564103",
+   "https://www.openstreetmap.org/way/984376305"
+  ],
+  "aliases": [],
+  "lat": 35.51797353,
+  "lon": 139.55070467,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-ac0fef2d-e8c2-4a75-a34b-edbe5dbd5fcf",
+  "name": "秋山マス釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=ac0fef2d-e8c2-4a75-a34b-edbe5dbd5fcf",
+  "sources": [
+   "https://explore.overturemaps.org/?id=ac0fef2d-e8c2-4a75-a34b-edbe5dbd5fcf",
+   "https://www.openstreetmap.org/way/60655293"
+  ],
+  "aliases": [],
+  "lat": 35.56931292,
+  "lon": 139.07465867,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-7c166c03-c8a5-448e-b0ff-463803464eb5",
+  "name": "鶴見川　上流の釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=7c166c03-c8a5-448e-b0ff-463803464eb5",
+  "sources": [
+   "https://explore.overturemaps.org/?id=7c166c03-c8a5-448e-b0ff-463803464eb5",
+   "https://www.openstreetmap.org/way/1011353835"
+  ],
+  "aliases": [],
+  "lat": 35.58487809172,
+  "lon": 139.43941034777,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-d63a63b9-4b2b-49fd-a662-c13a520eac0a",
+  "name": "夕森国際ますつり場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=d63a63b9-4b2b-49fd-a662-c13a520eac0a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=d63a63b9-4b2b-49fd-a662-c13a520eac0a",
+   "https://www.openstreetmap.org/way/58624293"
+  ],
+  "aliases": [],
+  "lat": 35.64010063,
+  "lon": 137.50637494,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-427391ac-e521-47ba-825e-25900de08d9c",
+  "name": "浅川国際マス釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=427391ac-e521-47ba-825e-25900de08d9c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=427391ac-e521-47ba-825e-25900de08d9c",
+   "https://www.openstreetmap.org/way/292815483"
+  ],
+  "aliases": [],
+  "lat": 35.63998630344808,
+  "lon": 139.2447117390006,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-84e5325c-4832-4675-9cb0-1bcc0d340c89",
+  "name": "桂川フライルアー釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=84e5325c-4832-4675-9cb0-1bcc0d340c89",
+  "sources": [
+   "https://explore.overturemaps.org/?id=84e5325c-4832-4675-9cb0-1bcc0d340c89",
+   "https://www.openstreetmap.org/way/197383920"
+  ],
+  "aliases": [],
+  "lat": 35.62233769,
+  "lon": 139.10461034,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-ae0aa95a-43f0-4acb-a761-88a7449e65b1",
+  "name": "郷土の森公園 釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=ae0aa95a-43f0-4acb-a761-88a7449e65b1",
+  "sources": [
+   "https://explore.overturemaps.org/?id=ae0aa95a-43f0-4acb-a761-88a7449e65b1",
+   "https://www.openstreetmap.org/way/343138831"
+  ],
+  "aliases": [],
+  "lat": 35.657223,
+  "lon": 139.47495,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-bfe7159f-fd8d-4e2c-8663-55f446befd7f",
+  "name": "矢上川フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=bfe7159f-fd8d-4e2c-8663-55f446befd7f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=bfe7159f-fd8d-4e2c-8663-55f446befd7f",
+   "https://www.openstreetmap.org/way/90322695"
+  ],
+  "aliases": [],
+  "lat": 35.560544,
+  "lon": 139.644641,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-cb8e2a63-111d-4b6a-a8f4-e56b2861e34a",
+  "name": "九十九里海釣りセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=cb8e2a63-111d-4b6a-a8f4-e56b2861e34a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=cb8e2a63-111d-4b6a-a8f4-e56b2861e34a",
+   "https://www.openstreetmap.org/way/1082654215"
+  ],
+  "aliases": [],
+  "lat": 35.51451126452717,
+  "lon": 140.43902473936274,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-dc1ccd82-bfbe-4bde-ae42-ef60b7e1e467",
+  "name": "つりぼり衆楽園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=dc1ccd82-bfbe-4bde-ae42-ef60b7e1e467",
+  "sources": [
+   "https://explore.overturemaps.org/?id=dc1ccd82-bfbe-4bde-ae42-ef60b7e1e467",
+   "https://www.openstreetmap.org/way/1461959277"
+  ],
+  "aliases": [],
+  "lat": 35.649667068632574,
+  "lon": 139.73048982601935,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-0f539f5a-2416-4a4b-a932-c5e83fb93c68",
+  "name": "鞠山北魚釣り護岸",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=0f539f5a-2416-4a4b-a932-c5e83fb93c68",
+  "sources": [
+   "https://explore.overturemaps.org/?id=0f539f5a-2416-4a4b-a932-c5e83fb93c68",
+   "https://www.openstreetmap.org/way/193491325"
+  ],
+  "aliases": [],
+  "lat": 35.679408,
+  "lon": 136.074564,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-fb16b888-3811-4848-88b0-115d625a604d",
+  "name": "釣堀 shylph",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=fb16b888-3811-4848-88b0-115d625a604d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=fb16b888-3811-4848-88b0-115d625a604d",
+   "https://www.openstreetmap.org/way/1023094176"
+  ],
+  "aliases": [],
+  "lat": 35.76714219,
+  "lon": 138.31330656,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-262e62c5-19de-4d4b-b946-a087763a1fa4",
+  "name": "小菅川冬季釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=262e62c5-19de-4d4b-b946-a087763a1fa4",
+  "sources": [
+   "https://explore.overturemaps.org/?id=262e62c5-19de-4d4b-b946-a087763a1fa4",
+   "https://www.openstreetmap.org/way/60651461"
+  ],
+  "aliases": [],
+  "lat": 35.7600413676133,
+  "lon": 138.93808264006518,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-60c04d8f-8312-4652-8e49-b94effb9ee6e",
+  "name": "養沢フィッシングランド",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=60c04d8f-8312-4652-8e49-b94effb9ee6e",
+  "sources": [
+   "https://explore.overturemaps.org/?id=60c04d8f-8312-4652-8e49-b94effb9ee6e",
+   "https://www.openstreetmap.org/way/56026297"
+  ],
+  "aliases": [],
+  "lat": 35.75084308,
+  "lon": 139.1819795,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-d441b96c-a314-46c1-8ef6-4a5f6d9b016e",
+  "name": "檜原村神戸国際マス釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=d441b96c-a314-46c1-8ef6-4a5f6d9b016e",
+  "sources": [
+   "https://explore.overturemaps.org/?id=d441b96c-a314-46c1-8ef6-4a5f6d9b016e",
+   "https://www.openstreetmap.org/way/600574955"
+  ],
+  "aliases": [],
+  "lat": 35.7458064,
+  "lon": 139.1228792,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-1c38a105-c2d3-43e8-951b-df25fa8e4147",
+  "name": "養沢毛鉤専用釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=1c38a105-c2d3-43e8-951b-df25fa8e4147",
+  "sources": [
+   "https://explore.overturemaps.org/?id=1c38a105-c2d3-43e8-951b-df25fa8e4147",
+   "https://www.openstreetmap.org/way/56026297"
+  ],
+  "aliases": [],
+  "lat": 35.74250471,
+  "lon": 139.18955537,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-16e02d53-602a-4adf-aaf0-5599e81f9e2a",
+  "name": "秋川国際マス釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=16e02d53-602a-4adf-aaf0-5599e81f9e2a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=16e02d53-602a-4adf-aaf0-5599e81f9e2a",
+   "https://www.openstreetmap.org/way/56026297"
+  ],
+  "aliases": [],
+  "lat": 35.736359920144935,
+  "lon": 139.18673027591723,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-35667845-45e8-4654-9b7f-8c27e29385d8",
+  "name": "弁天フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=35667845-45e8-4654-9b7f-8c27e29385d8",
+  "sources": [
+   "https://explore.overturemaps.org/?id=35667845-45e8-4654-9b7f-8c27e29385d8",
+   "https://www.openstreetmap.org/way/58198247"
+  ],
+  "aliases": [],
+  "lat": 35.752532,
+  "lon": 139.517262,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-868cac06-36e0-4569-8d15-9560b232715a",
+  "name": "道満河岸へら鮒釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=868cac06-36e0-4569-8d15-9560b232715a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=868cac06-36e0-4569-8d15-9560b232715a",
+   "https://www.openstreetmap.org/way/150594261"
+  ],
+  "aliases": [],
+  "lat": 35.8272893974735,
+  "lon": 139.63070209076764,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-a1f7f7c1-29c5-40c2-b846-f104e5a96fbe",
+  "name": "弁慶フィッシングクラブ",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a1f7f7c1-29c5-40c2-b846-f104e5a96fbe",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a1f7f7c1-29c5-40c2-b846-f104e5a96fbe",
+   "https://www.openstreetmap.org/way/666471138"
+  ],
+  "aliases": [],
+  "lat": 35.67895162879634,
+  "lon": 139.73538637161252,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-117ffdbe-2ff3-4ef0-a3d1-0ac60425c922",
+  "name": "氷川つり堀公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=117ffdbe-2ff3-4ef0-a3d1-0ac60425c922",
+  "sources": [
+   "https://explore.overturemaps.org/?id=117ffdbe-2ff3-4ef0-a3d1-0ac60425c922",
+   "https://www.openstreetmap.org/way/200884396"
+  ],
+  "aliases": [],
+  "lat": 35.75613575,
+  "lon": 139.70673301,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-f161c32c-f151-41fe-b663-39b7d8bc064f",
+  "name": "小黒川釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=f161c32c-f151-41fe-b663-39b7d8bc064f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=f161c32c-f151-41fe-b663-39b7d8bc064f",
+   "https://www.openstreetmap.org/way/58635772"
+  ],
+  "aliases": [],
+  "lat": 35.941651664047974,
+  "lon": 137.3282256454807,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-916ad6b4-d1be-4481-b8d6-ef7f4c000ce0",
+  "name": "美ヶ原フィッシングランド大道",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=916ad6b4-d1be-4481-b8d6-ef7f4c000ce0",
+  "sources": [
+   "https://explore.overturemaps.org/?id=916ad6b4-d1be-4481-b8d6-ef7f4c000ce0",
+   "https://www.openstreetmap.org/way/60245066"
+  ],
+  "aliases": [],
+  "lat": 36.19870119499731,
+  "lon": 138.06420554754456,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-7197eb34-1a20-4d33-ace0-27ef0b10f83c",
+  "name": "八ヶ岳川俣川渓流釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=7197eb34-1a20-4d33-ace0-27ef0b10f83c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=7197eb34-1a20-4d33-ace0-27ef0b10f83c",
+   "https://www.openstreetmap.org/way/60658892"
+  ],
+  "aliases": [],
+  "lat": 35.88630338,
+  "lon": 138.426477,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-5271e11c-6527-418b-aa00-fa49e39e6d47",
+  "name": "つりぼり&Bbqガーテン 清流",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=5271e11c-6527-418b-aa00-fa49e39e6d47",
+  "sources": [
+   "https://explore.overturemaps.org/?id=5271e11c-6527-418b-aa00-fa49e39e6d47",
+   "https://www.openstreetmap.org/way/60244995"
+  ],
+  "aliases": [],
+  "lat": 36.12410449,
+  "lon": 138.22994739,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-2587d592-3467-4028-808b-abd7bae2a849",
+  "name": "陣内つりぼり園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=2587d592-3467-4028-808b-abd7bae2a849",
+  "sources": [
+   "https://explore.overturemaps.org/?id=2587d592-3467-4028-808b-abd7bae2a849",
+   "https://www.openstreetmap.org/way/60250116"
+  ],
+  "aliases": [],
+  "lat": 36.20748577,
+  "lon": 138.2912606,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-f406e271-7778-4c6c-8b69-c6eb57705fb8",
+  "name": "ハーブの里 フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=f406e271-7778-4c6c-8b69-c6eb57705fb8",
+  "sources": [
+   "https://explore.overturemaps.org/?id=f406e271-7778-4c6c-8b69-c6eb57705fb8",
+   "https://www.openstreetmap.org/way/495102594"
+  ],
+  "aliases": [],
+  "lat": 36.39095999,
+  "lon": 137.88473237,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-a69827a1-127f-4921-92a3-fb11e9cb77fa",
+  "name": "真田フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a69827a1-127f-4921-92a3-fb11e9cb77fa",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a69827a1-127f-4921-92a3-fb11e9cb77fa",
+   "https://www.openstreetmap.org/way/60240402"
+  ],
+  "aliases": [],
+  "lat": 36.48891798,
+  "lon": 138.24496019,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c2242218-2606-4aa2-a248-43b0a7f9fda3",
+  "name": "鎌原つりぼり",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c2242218-2606-4aa2-a248-43b0a7f9fda3",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c2242218-2606-4aa2-a248-43b0a7f9fda3",
+   "https://www.openstreetmap.org/way/1025048222"
+  ],
+  "aliases": [],
+  "lat": 36.50677493505073,
+  "lon": 138.54993975008298,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-06fb37b7-ee73-4ab1-b687-22942eb5aa38",
+  "name": "押切場つり堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=06fb37b7-ee73-4ab1-b687-22942eb5aa38",
+  "sources": [
+   "https://explore.overturemaps.org/?id=06fb37b7-ee73-4ab1-b687-22942eb5aa38",
+   "https://www.openstreetmap.org/way/785079536"
+  ],
+  "aliases": [],
+  "lat": 36.4528689,
+  "lon": 138.57500965,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-a774d558-6ed6-4562-8655-547416e25aed",
+  "name": "中関つりぼり",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a774d558-6ed6-4562-8655-547416e25aed",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a774d558-6ed6-4562-8655-547416e25aed",
+   "https://www.openstreetmap.org/way/60715523"
+  ],
+  "aliases": [],
+  "lat": 36.36041107,
+  "lon": 138.82066663,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-bba45b9e-7991-4c75-accf-3cf22ab7a35a",
+  "name": "白馬八方ニレ池フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=bba45b9e-7991-4c75-accf-3cf22ab7a35a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=bba45b9e-7991-4c75-accf-3cf22ab7a35a",
+   "https://www.openstreetmap.org/way/837383585"
+  ],
+  "aliases": [],
+  "lat": 36.70679024,
+  "lon": 137.84309083,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-0214c2c5-f989-4c5a-9ff9-89076db60c6d",
+  "name": "北志賀フィッシングパーク清流の里",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=0214c2c5-f989-4c5a-9ff9-89076db60c6d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=0214c2c5-f989-4c5a-9ff9-89076db60c6d",
+   "https://www.openstreetmap.org/way/60239368"
+  ],
+  "aliases": [],
+  "lat": 36.786437988281,
+  "lon": 138.44119262695,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-a62d3fe3-8d8c-453d-8fbc-46abf1a308ff",
+  "name": "湯沢フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a62d3fe3-8d8c-453d-8fbc-46abf1a308ff",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a62d3fe3-8d8c-453d-8fbc-46abf1a308ff",
+   "https://www.openstreetmap.org/way/593622391"
+  ],
+  "aliases": [],
+  "lat": 36.91474929958078,
+  "lon": 138.83795219361122,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-61c021ec-10b4-4627-a609-36e8c821abf1",
+  "name": "上越市海洋フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=61c021ec-10b4-4627-a609-36e8c821abf1",
+  "sources": [
+   "https://explore.overturemaps.org/?id=61c021ec-10b4-4627-a609-36e8c821abf1",
+   "https://www.openstreetmap.org/way/131154401"
+  ],
+  "aliases": [],
+  "lat": 37.17073059,
+  "lon": 138.19819404,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-8017880c-8d3f-4866-9771-58e54f64872c",
+  "name": "芦ヶ久保渓谷国際釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=8017880c-8d3f-4866-9771-58e54f64872c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=8017880c-8d3f-4866-9771-58e54f64872c",
+   "https://www.openstreetmap.org/way/90405857"
+  ],
+  "aliases": [],
+  "lat": 35.974755996,
+  "lon": 139.14896057,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-a9a42894-db89-47e2-a228-71140c16d351",
+  "name": "槻川フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=a9a42894-db89-47e2-a228-71140c16d351",
+  "sources": [
+   "https://explore.overturemaps.org/?id=a9a42894-db89-47e2-a228-71140c16d351",
+   "https://www.openstreetmap.org/way/90431444"
+  ],
+  "aliases": [],
+  "lat": 36.044821,
+  "lon": 139.285995,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-97d0a449-7a19-422f-aaa1-f3d066313047",
+  "name": "伊古の里フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=97d0a449-7a19-422f-aaa1-f3d066313047",
+  "sources": [
+   "https://explore.overturemaps.org/?id=97d0a449-7a19-422f-aaa1-f3d066313047",
+   "https://www.openstreetmap.org/way/592215087"
+  ],
+  "aliases": [],
+  "lat": 36.07288199,
+  "lon": 139.33258578,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c879a90a-b794-4e32-8416-308200245902",
+  "name": "西部マス釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c879a90a-b794-4e32-8416-308200245902",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c879a90a-b794-4e32-8416-308200245902",
+   "https://www.openstreetmap.org/way/90424152"
+  ],
+  "aliases": [],
+  "lat": 35.8795586137,
+  "lon": 139.297558866,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-577ab870-2f00-462b-9d26-755cfcbb9adb",
+  "name": "ファミリー釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=577ab870-2f00-462b-9d26-755cfcbb9adb",
+  "sources": [
+   "https://explore.overturemaps.org/?id=577ab870-2f00-462b-9d26-755cfcbb9adb",
+   "https://www.openstreetmap.org/way/583671575"
+  ],
+  "aliases": [],
+  "lat": 35.88049651,
+  "lon": 139.39085513,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-8bad5f31-d69e-4954-a7c0-3e0904f1fb9c",
+  "name": "長瀞フィッシングセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=8bad5f31-d69e-4954-a7c0-3e0904f1fb9c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=8bad5f31-d69e-4954-a7c0-3e0904f1fb9c",
+   "https://www.openstreetmap.org/way/612505749",
+   "https://www.openstreetmap.org/way/1158403041"
+  ],
+  "aliases": [],
+  "lat": 36.00418372,
+  "lon": 139.38788112,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-16803899-8148-4826-a3ee-c468c85b37c8",
+  "name": "フィッシングステージ彩の国",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=16803899-8148-4826-a3ee-c468c85b37c8",
+  "sources": [
+   "https://explore.overturemaps.org/?id=16803899-8148-4826-a3ee-c468c85b37c8",
+   "https://www.openstreetmap.org/way/1096850458"
+  ],
+  "aliases": [],
+  "lat": 35.997046615253566,
+  "lon": 139.46514935021327,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-0cf20e0d-b1a4-43e4-94b3-20c2e4d7ca8a",
+  "name": "フィッシングフィールド川越",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=0cf20e0d-b1a4-43e4-94b3-20c2e4d7ca8a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=0cf20e0d-b1a4-43e4-94b3-20c2e4d7ca8a",
+   "https://www.openstreetmap.org/way/121905692"
+  ],
+  "aliases": [],
+  "lat": 35.996539481018,
+  "lon": 139.46556427529,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-643a5430-134e-4a21-a626-c27a2caff929",
+  "name": "川島釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=643a5430-134e-4a21-a626-c27a2caff929",
+  "sources": [
+   "https://explore.overturemaps.org/?id=643a5430-134e-4a21-a626-c27a2caff929",
+   "https://www.openstreetmap.org/way/1099750256"
+  ],
+  "aliases": [],
+  "lat": 35.97196299,
+  "lon": 139.47495145,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-8ad8b506-ec66-4cb6-a5c4-2791637589b4",
+  "name": "大崎公園 子供釣り池",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=8ad8b506-ec66-4cb6-a5c4-2791637589b4",
+  "sources": [
+   "https://explore.overturemaps.org/?id=8ad8b506-ec66-4cb6-a5c4-2791637589b4",
+   "https://www.openstreetmap.org/way/460262473"
+  ],
+  "aliases": [],
+  "lat": 35.88463105,
+  "lon": 139.71438897,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-07688656-9a8d-4d03-970b-6505340afd58",
+  "name": "釣堀 上尾園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=07688656-9a8d-4d03-970b-6505340afd58",
+  "sources": [
+   "https://explore.overturemaps.org/?id=07688656-9a8d-4d03-970b-6505340afd58",
+   "https://www.openstreetmap.org/way/425029269"
+  ],
+  "aliases": [],
+  "lat": 35.986365,
+  "lon": 139.59326,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-07d39293-eeec-4ac1-99f3-cc222734cd07",
+  "name": "西城沼公園 釣り池",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=07d39293-eeec-4ac1-99f3-cc222734cd07",
+  "sources": [
+   "https://explore.overturemaps.org/?id=07d39293-eeec-4ac1-99f3-cc222734cd07",
+   "https://www.openstreetmap.org/way/190044912",
+   "https://www.openstreetmap.org/way/549102870"
+  ],
+  "aliases": [],
+  "lat": 35.99837986,
+  "lon": 139.65689984,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-cecd1f89-26eb-4b9f-98b0-ad4d938f7716",
+  "name": "東武動物公園釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=cecd1f89-26eb-4b9f-98b0-ad4d938f7716",
+  "sources": [
+   "https://explore.overturemaps.org/?id=cecd1f89-26eb-4b9f-98b0-ad4d938f7716",
+   "https://www.openstreetmap.org/way/311110110",
+   "https://www.openstreetmap.org/way/388689245"
+  ],
+  "aliases": [],
+  "lat": 36.01993018,
+  "lon": 139.7198762,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-99539fd6-4fd2-45fb-9968-ef1ad1a3ee5b",
+  "name": "かねまん釣堀センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=99539fd6-4fd2-45fb-9968-ef1ad1a3ee5b",
+  "sources": [
+   "https://explore.overturemaps.org/?id=99539fd6-4fd2-45fb-9968-ef1ad1a3ee5b",
+   "https://www.openstreetmap.org/way/688112128"
+  ],
+  "aliases": [],
+  "lat": 36.65960762,
+  "lon": 139.06267577,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-6d1536b4-67a3-4ada-876a-f3cd5779cf44",
+  "name": "発知渓流つりセンター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=6d1536b4-67a3-4ada-876a-f3cd5779cf44",
+  "sources": [
+   "https://explore.overturemaps.org/?id=6d1536b4-67a3-4ada-876a-f3cd5779cf44",
+   "https://www.openstreetmap.org/way/60713402"
+  ],
+  "aliases": [],
+  "lat": 36.69919553,
+  "lon": 139.0664773,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-00c83271-a12e-4d5f-aa2d-9e0f0d9a9835",
+  "name": "栃尾フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=00c83271-a12e-4d5f-aa2d-9e0f0d9a9835",
+  "sources": [
+   "https://explore.overturemaps.org/?id=00c83271-a12e-4d5f-aa2d-9e0f0d9a9835",
+   "https://www.openstreetmap.org/way/60628776"
+  ],
+  "aliases": [],
+  "lat": 37.43837397,
+  "lon": 139.04028512,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-d6ddacd4-0a3a-4202-96cc-d6096b7bb5ca",
+  "name": "薄根川河川つり場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=d6ddacd4-0a3a-4202-96cc-d6096b7bb5ca",
+  "sources": [
+   "https://explore.overturemaps.org/?id=d6ddacd4-0a3a-4202-96cc-d6096b7bb5ca",
+   "https://www.openstreetmap.org/way/60717174"
+  ],
+  "aliases": [],
+  "lat": 36.67548398,
+  "lon": 139.08175101,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-be84350e-3f77-43f4-a18e-bcfd40c72312",
+  "name": "奥利根フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=be84350e-3f77-43f4-a18e-bcfd40c72312",
+  "sources": [
+   "https://explore.overturemaps.org/?id=be84350e-3f77-43f4-a18e-bcfd40c72312",
+   "https://www.openstreetmap.org/way/60717949"
+  ],
+  "aliases": [],
+  "lat": 36.66638973091559,
+  "lon": 139.15395738594785,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-b5571ede-196a-4f99-8795-e63d4d8d3fa4",
+  "name": "六本木つり堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=b5571ede-196a-4f99-8795-e63d4d8d3fa4",
+  "sources": [
+   "https://explore.overturemaps.org/?id=b5571ede-196a-4f99-8795-e63d4d8d3fa4",
+   "https://www.openstreetmap.org/way/60714070"
+  ],
+  "aliases": [],
+  "lat": 36.467942158478,
+  "lon": 139.15434143092,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-d51c2402-5f70-4f1f-ab7c-b5148c910424",
+  "name": "釣り堀 清滝",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=d51c2402-5f70-4f1f-ab7c-b5148c910424",
+  "sources": [
+   "https://explore.overturemaps.org/?id=d51c2402-5f70-4f1f-ab7c-b5148c910424",
+   "https://www.openstreetmap.org/way/1311907397"
+  ],
+  "aliases": [],
+  "lat": 36.46212703,
+  "lon": 139.33798796,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c175ca35-9e2c-4943-893c-2462d769cf32",
+  "name": "脇川大橋海洋釣堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c175ca35-9e2c-4943-893c-2462d769cf32",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c175ca35-9e2c-4943-893c-2462d769cf32",
+   "https://www.openstreetmap.org/way/131150525"
+  ],
+  "aliases": [],
+  "lat": 38.43887436,
+  "lon": 139.48242015,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-2c2d9968-c3e6-4dc3-a42e-a3f81f91309a",
+  "name": "天神橋自然魚釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=2c2d9968-c3e6-4dc3-a42e-a3f81f91309a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=2c2d9968-c3e6-4dc3-a42e-a3f81f91309a",
+   "https://www.openstreetmap.org/way/71275211"
+  ],
+  "aliases": [],
+  "lat": 35.70116309790494,
+  "lon": 139.8192885518074,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-68a752d3-db56-4fe3-83f3-33ea7faa32d9",
+  "name": "陶芸安行焼釣堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=68a752d3-db56-4fe3-83f3-33ea7faa32d9",
+  "sources": [
+   "https://explore.overturemaps.org/?id=68a752d3-db56-4fe3-83f3-33ea7faa32d9",
+   "https://www.openstreetmap.org/way/1050952238"
+  ],
+  "aliases": [],
+  "lat": 35.837199,
+  "lon": 139.777526,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-b5a73d81-e0bf-4357-958d-2eb8bcbcaca9",
+  "name": "逆井へら鮒センター",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=b5a73d81-e0bf-4357-958d-2eb8bcbcaca9",
+  "sources": [
+   "https://explore.overturemaps.org/?id=b5a73d81-e0bf-4357-958d-2eb8bcbcaca9",
+   "https://www.openstreetmap.org/way/1278408855"
+  ],
+  "aliases": [],
+  "lat": 35.813242142284956,
+  "lon": 139.98081863343708,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-8dda9b89-d290-4a95-99af-e21a1dc9f88a",
+  "name": "常総市吉野公園ヘラブナ管理釣場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=8dda9b89-d290-4a95-99af-e21a1dc9f88a",
+  "sources": [
+   "https://explore.overturemaps.org/?id=8dda9b89-d290-4a95-99af-e21a1dc9f88a",
+   "https://www.openstreetmap.org/way/379235089"
+  ],
+  "aliases": [],
+  "lat": 36.07645040861787,
+  "lon": 140.00018452814447,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-553cc516-93a3-496f-b370-ba6eac2fea2e",
+  "name": "大川戸釣り堀",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=553cc516-93a3-496f-b370-ba6eac2fea2e",
+  "sources": [
+   "https://explore.overturemaps.org/?id=553cc516-93a3-496f-b370-ba6eac2fea2e",
+   "https://www.openstreetmap.org/way/60665768"
+  ],
+  "aliases": [],
+  "lat": 36.43901866571088,
+  "lon": 140.14057761884484,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-58d6e0a4-5b88-4d1d-8c42-aba961f9f908",
+  "name": "蛇尾川フィッシングパーク",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=58d6e0a4-5b88-4d1d-8c42-aba961f9f908",
+  "sources": [
+   "https://explore.overturemaps.org/?id=58d6e0a4-5b88-4d1d-8c42-aba961f9f908",
+   "https://www.openstreetmap.org/way/1175883746"
+  ],
+  "aliases": [],
+  "lat": 36.98479698,
+  "lon": 139.89487646,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-84e590a0-0326-4918-9942-857f85046862",
+  "name": "鬼怒川フィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=84e590a0-0326-4918-9942-857f85046862",
+  "sources": [
+   "https://explore.overturemaps.org/?id=84e590a0-0326-4918-9942-857f85046862",
+   "https://www.openstreetmap.org/way/686427405"
+  ],
+  "aliases": [],
+  "lat": 36.60515473,
+  "lon": 139.96776709,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-7b22de1d-bba2-468a-9d83-cd4a965fc6f0",
+  "name": "みどりフィッシングエリア",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=7b22de1d-bba2-468a-9d83-cd4a965fc6f0",
+  "sources": [
+   "https://explore.overturemaps.org/?id=7b22de1d-bba2-468a-9d83-cd4a965fc6f0",
+   "https://www.openstreetmap.org/way/1378337266"
+  ],
+  "aliases": [],
+  "lat": 36.83354242,
+  "lon": 140.00563433,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-1e6d10bc-079c-4a7a-bbe4-9deba01a515f",
+  "name": "磐梯釣公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=1e6d10bc-079c-4a7a-bbe4-9deba01a515f",
+  "sources": [
+   "https://explore.overturemaps.org/?id=1e6d10bc-079c-4a7a-bbe4-9deba01a515f",
+   "https://www.openstreetmap.org/way/255999004"
+  ],
+  "aliases": [],
+  "lat": 37.5573697,
+  "lon": 140.08245194,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-399d7776-1800-4c54-9174-4b2921108058",
+  "name": "那珂川河口釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=399d7776-1800-4c54-9174-4b2921108058",
+  "sources": [
+   "https://explore.overturemaps.org/?id=399d7776-1800-4c54-9174-4b2921108058",
+   "https://www.openstreetmap.org/way/130920623"
+  ],
+  "aliases": [],
+  "lat": 36.337441816354,
+  "lon": 140.5937835833,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-bad4a04a-8426-4dcf-94a7-162b9fdb2d53",
+  "name": "フィッシングパーク遠野",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=bad4a04a-8426-4dcf-94a7-162b9fdb2d53",
+  "sources": [
+   "https://explore.overturemaps.org/?id=bad4a04a-8426-4dcf-94a7-162b9fdb2d53",
+   "https://www.openstreetmap.org/way/60604807"
+  ],
+  "aliases": [],
+  "lat": 37.062474,
+  "lon": 140.69381952,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-f37f6a0a-5f23-42b9-9c7c-9aada5731c25",
+  "name": "渓流釣り堀 ぼん天",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=f37f6a0a-5f23-42b9-9c7c-9aada5731c25",
+  "sources": [
+   "https://explore.overturemaps.org/?id=f37f6a0a-5f23-42b9-9c7c-9aada5731c25",
+   "https://www.openstreetmap.org/way/60605910"
+  ],
+  "aliases": [],
+  "lat": 37.64781709,
+  "lon": 140.22572666,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-28e626f6-f9a3-436b-9271-2c6cf791250c",
+  "name": "作並渓流つり場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=28e626f6-f9a3-436b-9271-2c6cf791250c",
+  "sources": [
+   "https://explore.overturemaps.org/?id=28e626f6-f9a3-436b-9271-2c6cf791250c",
+   "https://www.openstreetmap.org/way/60514009"
+  ],
+  "aliases": [],
+  "lat": 38.34954295,
+  "lon": 140.60006624,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c74e3505-da51-4c29-ab7a-c0b30d400b26",
+  "name": "新地町海釣り公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c74e3505-da51-4c29-ab7a-c0b30d400b26",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c74e3505-da51-4c29-ab7a-c0b30d400b26",
+   "https://www.openstreetmap.org/way/131171684"
+  ],
+  "aliases": [],
+  "lat": 37.85932,
+  "lon": 140.95575,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-15084633-335d-49d8-b6ff-b466ddbf4ed4",
+  "name": "座頭石つり堀広場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=15084633-335d-49d8-b6ff-b466ddbf4ed4",
+  "sources": [
+   "https://explore.overturemaps.org/?id=15084633-335d-49d8-b6ff-b466ddbf4ed4",
+   "https://www.openstreetmap.org/way/60483356"
+  ],
+  "aliases": [],
+  "lat": 40.53816386,
+  "lon": 140.44988638,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-e87d52a3-88eb-494e-8542-8c2db2263600",
+  "name": "岩姫フィッシング",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=e87d52a3-88eb-494e-8542-8c2db2263600",
+  "sources": [
+   "https://explore.overturemaps.org/?id=e87d52a3-88eb-494e-8542-8c2db2263600",
+   "https://www.openstreetmap.org/way/1528169154"
+  ],
+  "aliases": [],
+  "lat": 39.831861,
+  "lon": 141.092137,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-526d65da-6310-4b28-834f-1b010e8252a4",
+  "name": "フィッシングエリアウキウキランド",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=526d65da-6310-4b28-834f-1b010e8252a4",
+  "sources": [
+   "https://explore.overturemaps.org/?id=526d65da-6310-4b28-834f-1b010e8252a4",
+   "https://www.openstreetmap.org/way/60483284"
+  ],
+  "aliases": [],
+  "lat": 40.43879498,
+  "lon": 141.1075045,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-0ee00e80-20f4-4663-8935-1262a1c822d3",
+  "name": "虎杖浜さいとう釣堀園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=0ee00e80-20f4-4663-8935-1262a1c822d3",
+  "sources": [
+   "https://explore.overturemaps.org/?id=0ee00e80-20f4-4663-8935-1262a1c822d3",
+   "https://www.openstreetmap.org/way/505498543"
+  ],
+  "aliases": [],
+  "lat": 42.46812331,
+  "lon": 141.18931458,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-0b69c374-06a3-49fb-9f11-bf779d268734",
+  "name": "姉沼 ワカサギ釣り場",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=0b69c374-06a3-49fb-9f11-bf779d268734",
+  "sources": [
+   "https://explore.overturemaps.org/?id=0b69c374-06a3-49fb-9f11-bf779d268734",
+   "https://www.openstreetmap.org/way/27275277"
+  ],
+  "aliases": [],
+  "lat": 40.71183142,
+  "lon": 141.34014751,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-2faa9118-e843-46c5-ba5e-a7756025bf57",
+  "name": "釣堀フィッシング・タキノ",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=2faa9118-e843-46c5-ba5e-a7756025bf57",
+  "sources": [
+   "https://explore.overturemaps.org/?id=2faa9118-e843-46c5-ba5e-a7756025bf57",
+   "https://www.openstreetmap.org/way/132997460"
+  ],
+  "aliases": [],
+  "lat": 42.91745,
+  "lon": 141.37775,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Foursquare, Overture"
+ },
+ {
+  "id": "overture-59d9e76a-ad4d-4c90-95e4-25cfae152d2d",
+  "name": "やまべつりぼり 仁世宇園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=59d9e76a-ad4d-4c90-95e4-25cfae152d2d",
+  "sources": [
+   "https://explore.overturemaps.org/?id=59d9e76a-ad4d-4c90-95e4-25cfae152d2d",
+   "https://www.openstreetmap.org/way/132731771"
+  ],
+  "aliases": [],
+  "lat": 42.74267176931576,
+  "lon": 142.3427355157194,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-85e8bdb4-5235-42d2-8c05-8975e7ec23c6",
+  "name": "大津つり公園",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=85e8bdb4-5235-42d2-8c05-8975e7ec23c6",
+  "sources": [
+   "https://explore.overturemaps.org/?id=85e8bdb4-5235-42d2-8c05-8975e7ec23c6",
+   "https://www.openstreetmap.org/way/721833869"
+  ],
+  "aliases": [],
+  "lat": 43.23954022,
+  "lon": 144.32040917,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "overture-c9922356-ba0d-4e27-8be6-6ecec9512a8b",
+  "name": "大雪つりぼり",
+  "kind": "facility",
+  "url": "https://explore.overturemaps.org/?id=c9922356-ba0d-4e27-8be6-6ecec9512a8b",
+  "sources": [
+   "https://explore.overturemaps.org/?id=c9922356-ba0d-4e27-8be6-6ecec9512a8b",
+   "https://www.openstreetmap.org/way/132731994"
+  ],
+  "aliases": [],
+  "lat": 43.83306451,
+  "lon": 142.75354597,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 Overture, meta"
+ },
+ {
+  "id": "https://www.openstreetmap.org/node/1558684273",
+  "name": "茶臼山山麓マス釣り場",
+  "kind": "facility",
+  "url": "https://www.openstreetmap.org/node/1558684273",
+  "sources": [
+   "https://www.openstreetmap.org/node/1558684273",
+   "https://www.openstreetmap.org/way/58685474"
+  ],
+  "aliases": [],
+  "lat": 35.2096456,
+  "lon": 137.6859808,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 OSM"
+ },
+ {
+  "id": "https://www.openstreetmap.org/node/2144057061",
+  "name": "湊２丁目釣公園",
+  "kind": "facility",
+  "url": "https://www.openstreetmap.org/node/2144057061",
+  "sources": [
+   "https://www.openstreetmap.org/node/2144057061",
+   "https://www.openstreetmap.org/way/22672407"
+  ],
+  "aliases": [],
+  "lat": 36.635159,
+  "lon": 136.646898,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 OSM"
+ },
+ {
+  "id": "https://www.openstreetmap.org/node/6765547326",
+  "name": "大手口沼釣り公園",
+  "kind": "facility",
+  "url": "https://www.openstreetmap.org/node/6765547326",
+  "sources": [
+   "https://www.openstreetmap.org/node/6765547326",
+   "https://www.openstreetmap.org/way/721071620",
+   "https://www.openstreetmap.org/way/599511371"
+  ],
+  "aliases": [],
+  "lat": 38.7460964,
+  "lon": 141.254422,
+  "coordinateBasis": "施設の出典座標。OSM水際・構造物との近接のみ機械照合。釣り座は未確定。",
+  "coordinateStatus": "pending",
+  "status": "unknown",
+  "checkedAt": null,
+  "note": "確認保留。営業・釣り可否・立入範囲は未確認。出典 OSM"
+ }
+]
