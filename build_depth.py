@@ -193,6 +193,14 @@ reviews=pathlib.Path("verified-spots.json")
 if reviews.exists():
     points=integrate(fixed,points,json.loads(reviews.read_text(encoding="utf-8")))
 points=exclude_closed(points,json.loads(pathlib.Path("closed-facilities.json").read_text(encoding="utf-8")))
+if "--baseline" not in sys.argv:
+    from coastal import reference_points
+    points.extend(reference_points())
+    from port_catches import CONFIRMED
+    facilities={p['id']:p for p in points if p['coordinateStatus']=='verified'}
+    for point in points:
+        if point['kind']=='portcandidate' and point['id'] in CONFIRMED:
+            point['fishingFacility']=facilities[CONFIRMED[point['id']]]
 for row in fixed+points:
     x,y=math.floor(row["lon"]*100),math.floor(row["lat"]*100)
     for dx in (-1,0,1):

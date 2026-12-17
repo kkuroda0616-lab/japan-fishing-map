@@ -318,7 +318,8 @@
       "https://explore.overturemaps.org/?id=18dc093a-0278-4c01-a46b-73e365547bd7",
       "https://explore.overturemaps.org/?id=ea63709b-2aea-43a6-8f20-acfc3163e9ef",
       "https://www.openstreetmap.org/way/384869205",
-      "https://maps.gsi.go.jp/#17/34.6276109/135.0703812/&base=seamlessphoto&ls=seamlessphoto"
+      "https://maps.gsi.go.jp/#17/34.6276109/135.0703812/&base=seamlessphoto&ls=seamlessphoto",
+      "https://kobeumiduri.jp/fishresult/"
     ],
     "note": "手すり工事で一部立入禁止（2026年11月27日～2027年2月末予定）。公式規制図を確認。竿は1人3本まで。",
     "status": "restricted",
@@ -396,7 +397,8 @@
     "sources": [
       "https://waita-fishingpier.com",
       "https://explore.overturemaps.org/?id=4f2f8f0e-5b2a-4efa-8b1e-e2c49f2f73c5",
-      "https://maps.gsi.go.jp/#17/33.93842/130.7287216/&base=seamlessphoto&ls=seamlessphoto"
+      "https://maps.gsi.go.jp/#17/33.93842/130.7287216/&base=seamlessphoto&ls=seamlessphoto",
+      "https://waita-fishingpier.com/?p=5233"
     ],
     "coordinateBasis": "国土地理院の全国最新写真と施設案内を照合。沖まで延びる連絡橋の北側、幅が広がる釣り桟橋上。",
     "coordinateStatus": "verified",
@@ -1068,5 +1070,107 @@
     "replaces": [
       "overture-08e45d31-19d6-479f-aa8d-9053bf4e3cde"
     ]
+  },
+  {
+    "id": "kashima-park",
+    "structureId": "kashima-park",
+    "name": "鹿島港魚釣園",
+    "aliases": [
+      "鹿島港 海釣り公園"
+    ],
+    "prefecture": "茨城県",
+    "municipality": "鹿嶋市",
+    "lat": 35.9385095,
+    "lon": 140.7029557,
+    "kind": "breakwater",
+    "status": "restricted",
+    "note": "火曜（祝日は翌日）と12月29日〜1月3日は休園。救命胴衣を着用し、荒天時は休園情報を確認。",
+    "authorityUrl": "https://kashima-fa.com/infomation/",
+    "sources": [
+      "https://kashima-fa.com/infomation/",
+      "https://kashima-fa.com/fishingsopt/",
+      "https://kashima-fa.com/2026%e5%b9%b412%e6%9c%88%ef%bc%88%e6%9c%80%e6%96%b0%e6%9b%b4%e6%96%b0%e6%97%a512%e6%9c%881%e6%97%a5%ef%bc%89/",
+      "https://kashima-fa.com/",
+      "https://explore.overturemaps.org/?id=371c6cf3-9cbe-4525-bd6f-ef5a0fe88f7e",
+      "https://explore.overturemaps.org/?id=b8435366-3214-4b33-9453-50f1b2e3cf59",
+      "https://maps.gsi.go.jp/#17/35.9385095/140.7029557/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "施設図と国土地理院の全国最新写真を照合。北防波堤の張り出しより先端側の釣り区画。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "catchEvidence": {
+      "date": "2026-12-13",
+      "url": "https://kashima-fa.com/2026%e5%b9%b412%e6%9c%88%ef%bc%88%e6%9c%80%e6%96%b0%e6%9b%b4%e6%96%b0%e6%97%a512%e6%9c%881%e6%97%a5%ef%bc%89/"
+    },
+    "replaces": [
+      "overture-371c6cf3-9cbe-4525-bd6f-ef5a0fe88f7e",
+      "overture-b8435366-3214-4b33-9453-50f1b2e3cf59"
+    ]
+  },
+  {
+    "id": "niigata-east-2",
+    "structureId": "niigata-east-2",
+    "name": "新潟東港第2東防波堤管理釣り場",
+    "aliases": [
+      "ハッピーフィッシング 新潟東港第２東防波堤管理 釣り場",
+      "新潟東港 第2東防波堤"
+    ],
+    "prefecture": "新潟県",
+    "municipality": "聖籠町",
+    "lat": 38.007373,
+    "lon": 139.2451859,
+    "kind": "breakwater",
+    "status": "restricted",
+    "note": "2026年の開放は11月15日で終了。再開までは立入禁止。開放時も受付・救命胴衣着用が必要。指定された片側のみで釣り可能。",
+    "authorityUrl": "https://happyfishing.jp/rule/",
+    "sources": [
+      "https://happyfishing.jp/rule/",
+      "https://happyfishing.jp/guide/",
+      "https://happyfishing.jp/153659/",
+      "https://happyfishing.jp/",
+      "https://explore.overturemaps.org/?id=e489fac8-82cf-4258-987e-f3e8f29502fe",
+      "https://explore.overturemaps.org/?id=2ddd11fe-060c-45a1-993e-4f8918ce485e",
+      "https://maps.gsi.go.jp/#17/38.007373/139.2451859/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "施設図と国土地理院の全国最新写真を照合。発電所北側から北東に延びる防波堤の中央部。地理院標準地図も照合。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "catchEvidence": {
+      "date": "2026-11-15",
+      "url": "https://happyfishing.jp/153659/"
+    },
+    "replaces": [
+      "overture-e489fac8-82cf-4258-987e-f3e8f29502fe",
+      "overture-2ddd11fe-060c-45a1-993e-4f8918ce485e"
+    ]
+  },
+  {
+    "id": "naoetsu-east-3",
+    "structureId": "naoetsu-east-3",
+    "name": "直江津港第3東防波堤管理釣り場",
+    "aliases": [],
+    "prefecture": "新潟県",
+    "municipality": "上越市",
+    "lat": 37.2141046,
+    "lon": 138.2754171,
+    "kind": "breakwater",
+    "status": "restricted",
+    "note": "2026年の開放は11月15日で終了。再開までは立入禁止。受付・救命胴衣着用が必要。内外で開放範囲が異なります。",
+    "authorityUrl": "https://happyfishing-n.jp/rule/",
+    "sources": [
+      "https://happyfishing-n.jp/rule/",
+      "https://happyfishing-n.jp/guide/",
+      "https://happyfishing-n.jp/79150/",
+      "https://happyfishing-n.jp/",
+      "https://maps.gsi.go.jp/#17/37.2141046/138.2754171/&base=seamlessphoto&ls=seamlessphoto"
+    ],
+    "coordinateBasis": "施設図と国土地理院の全国最新写真を照合。上越火力発電所の北西に延びる防波堤の屈曲部より陸側。開放区間図と地理院標準地図も照合。",
+    "coordinateStatus": "verified",
+    "checkedAt": "2026-12-17",
+    "catchEvidence": {
+      "date": "2026-11-15",
+      "url": "https://happyfishing-n.jp/79150/"
+    },
+    "replaces": []
   }
 ]
