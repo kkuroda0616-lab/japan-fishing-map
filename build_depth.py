@@ -8,10 +8,24 @@ def get(url,body=None,timeout=45):
     return json.loads(raw)
 def dump(obj):return json.dumps(obj,ensure_ascii=False,separators=(",",":"))
 def write(name,content):(out/name).write_text(content,encoding="utf-8")
+import sys,zipfile
 manifest={}
+ten_only="--ten-only" in sys.argv
 # Optional reviewed WGS84 marine contour export. No interpolated lines.
 ten_file=pathlib.Path("marine-10.json")
-for depth in ([10] if ten_file.is_file() else [])+[20,50,100]:
+if ten_only and not ten_file.is_file():
+    raise RuntimeError("Missing reviewed input")
+if not ten_file.exists() and pathlib.Path("coastal-cells.zip").exists():
+    with zipfile.ZipFile("coastal-cells.zip") as bundle:
+        meta=json.loads(bundle.read("index.json"))
+        for key in meta["cells"]:
+            if key.count("_")!=1 or not key.replace("_","").isdigit():
+                raise ValueError(key)
+            name=f"d2-10-{key}.js"
+            write(name,bundle.read(name).decode())
+        manifest["10"]=meta
+        print("DEPTH 10",len(meta["cells"]),meta["features"],flush=True)
+for depth in ([10] if ten_file.is_file() else [])+([] if ten_only else [20,50,100]):
     url=base+f"depth_contour_{depth}m.geojson"
     if depth==10:
         data=json.loads(ten_file.read_text(encoding="utf-8"))
@@ -61,6 +75,7 @@ for depth in ([10] if ten_file.is_file() else [])+[20,50,100]:
     print("DEPTH",depth,"cells",len(keys),"max_bytes",max(sizes),"median_bytes",sorted(sizes)[len(sizes)//2],"features",len(features),flush=True)
 write("index-v2.js","window.receiveDepthIndex("+dump(manifest)+");")
 write("manifest.js","window.marineManifest="+dump(manifest)+";")
+if ten_only:sys.exit(0)
 # Public OSM fishing features; spatially bounded regional queries with alternate endpoints.
 import concurrent.futures
 import re
@@ -80,20 +95,26 @@ def region_query(region):
         except Exception as exc:last=str(exc);print("REGION_RETRY",name,endpoint,last,flush=True)
     return name,[],last
 points=[];errors=[];seen=set()
-with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-    for name,items,err in pool.map(region_query,regions):
-        if err:errors.append(name)
-        for e in items:
-            key=(e["type"],e["id"])
-            if key in seen:continue
-            seen.add(key);t=e.get("tags",{});p=e.get("center",e)
-            if t.get("access") in ("private","no") or t.get("fishing")=="no":continue
-            if not all(k in p for k in ("lat","lon")):continue
-            if t.get("shop") or t.get("office") or t.get("club") or t.get("craft"):continue
-            # Exclude indoor tackle venues and clubs; only retain explicitly tagged fishing places.
-            name=t.get("name:ja") or t.get("name") or "釣り場（名称未登録）"
-            points.append({"name":name[:150],"lat":p["lat"],"lon":p["lon"],"url":f"https://www.openstreetmap.org/{e['type']}/{e['id']}","kind":"osm","aliases":t.get("alt_name","").split(";") if t.get("alt_name") else [],"note":"OSMの釣り関連タグ。代表点・釣り可否は現地確認。"})
-error="取得できない地域："+ "、".join(errors) if errors else None
+snapshot=pathlib.Path("survey-candidates.json")
+use_snapshot=snapshot.exists() and "--refresh" not in sys.argv
+if use_snapshot:
+    points=json.loads(snapshot.read_text(encoding="utf-8"))
+    error=None
+else:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        for name,items,err in pool.map(region_query,regions):
+            if err:errors.append(name)
+            for e in items:
+                key=(e["type"],e["id"])
+                if key in seen:continue
+                seen.add(key);t=e.get("tags",{});p=e.get("center",e)
+                if t.get("access") in ("private","no") or t.get("fishing")=="no":continue
+                if not all(k in p for k in ("lat","lon")):continue
+                if t.get("shop") or t.get("office") or t.get("club") or t.get("craft"):continue
+                # Exclude indoor tackle venues and clubs; only retain explicitly tagged fishing places.
+                name=t.get("name:ja") or t.get("name") or "釣り場（名称未登録）"
+                points.append({"name":name[:150],"lat":p["lat"],"lon":p["lon"],"url":f"https://www.openstreetmap.org/{e['type']}/{e['id']}","kind":"osm","aliases":t.get("alt_name","").split(";") if t.get("alt_name") else [],"note":"OSMの釣り関連タグ。代表点・釣り可否は現地確認。"})
+    error="取得できない地域："+ "、".join(errors) if errors else None
 # Separate port locations from documented fishing spots, using existing MSIL export.
 try:
     pd=get(base+"ports.geojson")
@@ -121,15 +142,16 @@ try:
 except Exception as e:
     raise RuntimeError("Port data unavailable") from e
 # Licensed fishing-facility importer; keep source failures explicit.
-try:
-    from collect_fishing_facilities import collect
-    fixed=json.loads(pathlib.Path("index.html").read_text(encoding="utf-8").split("const spots=",1)[1].split("; const $",1)[0])
-    added,report=collect(fixed+points)
-    points.extend(added)
-    print("FACILITY_IMPORT",dump(report),flush=True)
-except Exception as exc:
-    print("FACILITY_IMPORT_FAILED",repr(exc),flush=True)
-    error=(error+" / " if error else "")+"追加釣り施設の取得失敗"
+if not use_snapshot:
+    try:
+        from collect_fishing_facilities import collect
+        fixed=json.loads(pathlib.Path("index.html").read_text(encoding="utf-8").split("const spots=",1)[1].split("; const $",1)[0])
+        added,report=collect(fixed+points)
+        points.extend(added)
+        print("FACILITY_IMPORT",dump(report),flush=True)
+    except Exception as exc:
+        print("FACILITY_IMPORT_FAILED",repr(exc),flush=True)
+        error=(error+" / " if error else "")+"追加釣り施設の取得失敗"
 if not points:raise RuntimeError("No locations retrieved; keeping last deployed data")
 from collect_fishing_facilities import norm, metres
 fixed=json.loads(pathlib.Path("index.html").read_text(encoding="utf-8").split("const spots=",1)[1].split("; const $",1)[0])
@@ -181,4 +203,4 @@ write("point-index.js","window.receivePointIndex("+dump({"cells":sorted(tiles),"
 print("OSM_COUNT",sum(p["kind"]=="osm" for p in points),flush=True)
 write("points-v2.js","window.receiveFishingPoints("+dump({"points":points,"error":error})+");")
 print("POINTS_COUNT",len(points),flush=True)
-write("index.html","<!doctype html><meta charset=utf-8><title>Marine depth data</title><p>Source: Japan Coast Guard MSIL, via shiwaku/msil-api-geojson-get (2025-10-14). Fishing points: OpenStreetMap contributors, ODbL. Not for navigation.</p>")
+write("index.html","<!doctype html><meta charset=utf-8><title>Marine depth data</title><p>Source: Japan Coast Guard MSIL, via shiwaku/msil-api-geojson-get (2025-10-14). Fishing points: OpenStreetMap contributors, ODbL. Fishing candidates: OpenStreetMap contributors (ODbL) via Overpass and choka-archive.com. 10m: <a href='https://www.biodic.go.jp/shapedata/kg.html'>環境省 第5回海辺調査（加工）</a> 1997–2001. Not for navigation.</p>")

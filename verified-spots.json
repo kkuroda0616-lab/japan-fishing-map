@@ -1,0 +1,34 @@
+[
+  {
+    "id":"miyazu-marine",
+    "structureId":"miyazu-floating-platform",
+    "name":"宮津市海洋つり場",
+    "aliases":["宮津市海洋釣り場"],
+    "prefecture":"京都府","municipality":"宮津市",
+    "lat":35.5537802,"lon":135.2639723,
+    "kind":"floating-platform",
+    "status":"restricted",
+    "note":"【当面休業】宮津市が2026年度からの休業を公表。再開の公式発表を確認するまで利用しないでください。",
+    "authorityUrl":"https://www.city.miyazu.kyoto.jp/site/turiba/",
+    "sources":["https://www.city.miyazu.kyoto.jp/site/turiba/","https://www.openstreetmap.org/way/1091806656","https://maps.gsi.go.jp/#17/35.5537802/135.2639723/&base=seamlessphoto&ls=seamlessphoto"],
+    "coordinateBasis":"国土地理院の全国最新写真とOSMの施設外形を照合し、中央の水面から矩形浮桟橋の北辺に修正。施設位置を示し、入場は不可。",
+    "coordinateStatus":"verified","checkedAt":"2026-12-17",
+    "replaces":["https://www.openstreetmap.org/way/1091806656","https://choka-archive.com/spot/3f2ba020a3/"]
+  },
+  {
+    "id":"jogashima-js",
+    "structureId":"jogashima-js-platform",
+    "name":"城ケ島海上釣り堀Ｊ’ｓフィッシング",
+    "aliases":["城ヶ島海上釣り堀","ジェイズフィッシング","J's Fishing"],
+    "prefecture":"神奈川県","municipality":"三浦市",
+    "lat":35.1375896,"lon":139.6130776,
+    "kind":"floating-platform",
+    "status":"restricted",
+    "note":"有料施設。上投げ・釣り座の移動は禁止。指定の釣り座で下投げのみ。予約状況と営業日を施設サイトで確認してください。",
+    "authorityUrl":"https://js-fishing.com/",
+    "sources":["https://js-fishing.com/","https://www.openstreetmap.org/way/420045013","https://maps.gsi.go.jp/#17/35.1375896/139.6130776/&base=seamlessphoto&ls=seamlessphoto"],
+    "coordinateBasis":"国土地理院の全国最新写真とOSMの施設外形を照合。生けすの水面を避け西側の浮桟橋上を表示。個別の釣り座は管理者指定。",
+    "coordinateStatus":"verified","checkedAt":"2026-12-17",
+    "replaces":["https://www.openstreetmap.org/way/420045013","https://choka-archive.com/spot/b5fe7a931f/"]
+  }
+]

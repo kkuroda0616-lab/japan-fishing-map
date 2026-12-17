@@ -21,3 +21,19 @@ authorityUrl と sources に含める。coordinateBasis には参照した地物
 同一地点として確認した候補の ID を replaces に列記すると、名称と出典を引き継ぐ。
 港湾代表点と店舗は統合対象外。既存固定地点との重複は登録前に照合し、既存地点に反映する。
 確認済み追加地点は全国検索と表示範囲別のピンに使用する。
+
+## 配信用スナップショット
+
+2026-12-17 に OpenStreetMap contributors の日本国内 leisure=fishing を Overpass で取得。
+またいこうの OSM 由来の施設と名称・座標を照合した。個々の出典は sources に保持。
+survey-candidates.json は ODbL 1.0（https://opendatacommons.org/licenses/odbl/1-0/）で提供する。
+通常ビルドではこのファイルを使用する。外部取得の調査は別の作業ディレクトリで
+python -B build_depth.py --refresh を使う。調査結果を直接配信しない。
+
+coastal-cells.zip は環境省生物多様性センター 第5回海辺調査 海辺浅海域を加工したもの。
+https://www.biodic.go.jp/shapedata/kg.html
+https://www.biodic.go.jp/copyright/terms_of_service.html
+調査期間は1997～2001年度。水深の現況や航行の判断には使用できない。
+再生成時は同ページの沿岸39都道府県分（北海道は51,52,53,54,56,57）のZIPを
+kgXX.zip の形式で作業ディレクトリに置き、pyshp 3 で prepare_contours.py を実行する。
+通常ビルドは標準ライブラリのみで展開する。利用者によるZIP取得は不要。

@@ -1,0 +1,2327 @@
+[
+ {
+  "name": "広見ヤナ",
+  "lat": 35.0022216,
+  "lon": 137.5230882,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/667229385",
+  "url": "https://www.openstreetmap.org/node/667229385",
+  "sources": [
+   "https://www.openstreetmap.org/node/667229385",
+   "https://choka-archive.com/spot/109b8714bf/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "等々力釣池",
+  "lat": 35.5874509,
+  "lon": 139.6504841,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/758678751",
+  "url": "https://www.openstreetmap.org/node/758678751",
+  "sources": [
+   "https://www.openstreetmap.org/node/758678751",
+   "https://choka-archive.com/spot/0611047cb9/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つり吉",
+  "lat": 37.4853569,
+  "lon": 139.9264179,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/876526853",
+  "url": "https://www.openstreetmap.org/node/876526853",
+  "sources": [
+   "https://www.openstreetmap.org/node/876526853",
+   "https://choka-archive.com/spot/04253e0867/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "鮎やな場",
+  "lat": 35.0020426,
+  "lon": 137.5225161,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/989866832",
+  "url": "https://www.openstreetmap.org/node/989866832",
+  "sources": [
+   "https://www.openstreetmap.org/node/989866832",
+   "https://choka-archive.com/spot/edeaa66244/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "照楽園",
+  "lat": 35.7063149,
+  "lon": 139.6177762,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1377185281",
+  "url": "https://www.openstreetmap.org/node/1377185281",
+  "sources": [
+   "https://www.openstreetmap.org/node/1377185281",
+   "https://choka-archive.com/spot/e006b786f4/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "太海フラワー磯釣りセンター",
+  "lat": 35.076705,
+  "lon": 140.097699,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1420732019",
+  "url": "https://www.openstreetmap.org/node/1420732019",
+  "sources": [
+   "https://www.openstreetmap.org/node/1420732019",
+   "https://choka-archive.com/spot/5efbc11e96/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "奥多摩フィッシングセンター",
+  "lat": 35.805059,
+  "lon": 139.1757711,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1656057760",
+  "url": "https://www.openstreetmap.org/node/1656057760",
+  "sources": [
+   "https://www.openstreetmap.org/node/1656057760",
+   "https://choka-archive.com/spot/708e663f25/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "辻野養魚場",
+  "lat": 35.6568521,
+  "lon": 139.1841251,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1740107801",
+  "url": "https://www.openstreetmap.org/node/1740107801",
+  "sources": [
+   "https://www.openstreetmap.org/node/1740107801",
+   "https://choka-archive.com/spot/1fd6bf68a8/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "狭山へら鮒センター",
+  "lat": 35.8808717,
+  "lon": 139.3916882,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1779355938",
+  "url": "https://www.openstreetmap.org/node/1779355938",
+  "sources": [
+   "https://www.openstreetmap.org/node/1779355938",
+   "https://choka-archive.com/spot/78506e72ed/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "佐屋川温泉前寄場",
+  "lat": 35.1347808,
+  "lon": 136.7771818,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1847807038",
+  "url": "https://www.openstreetmap.org/node/1847807038",
+  "sources": [
+   "https://www.openstreetmap.org/node/1847807038",
+   "https://choka-archive.com/spot/5d3a43c512/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "佐屋川西の森寄場",
+  "lat": 35.1366454,
+  "lon": 136.7737858,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1847807041",
+  "url": "https://www.openstreetmap.org/node/1847807041",
+  "sources": [
+   "https://www.openstreetmap.org/node/1847807041",
+   "https://choka-archive.com/spot/791437035e/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "三川フィッシュパーク",
+  "lat": 35.1625386,
+  "lon": 136.6633013,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1847813215",
+  "url": "https://www.openstreetmap.org/node/1847813215",
+  "sources": [
+   "https://www.openstreetmap.org/node/1847813215",
+   "https://choka-archive.com/spot/287da6d9c2/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "朝日池",
+  "lat": 35.1980505,
+  "lon": 136.638662,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1847813216",
+  "url": "https://www.openstreetmap.org/node/1847813216",
+  "sources": [
+   "https://www.openstreetmap.org/node/1847813216",
+   "https://choka-archive.com/spot/e5d80388d0/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つつじ池",
+  "lat": 35.1808073,
+  "lon": 136.6528385,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1847813217",
+  "url": "https://www.openstreetmap.org/node/1847813217",
+  "sources": [
+   "https://www.openstreetmap.org/node/1847813217",
+   "https://choka-archive.com/spot/c1a2a3bf8a/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "勝賀大池",
+  "lat": 35.2848854,
+  "lon": 136.669395,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1847815360",
+  "url": "https://www.openstreetmap.org/node/1847815360",
+  "sources": [
+   "https://www.openstreetmap.org/node/1847815360",
+   "https://choka-archive.com/spot/e7a449401f/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "ひだ池",
+  "lat": 35.1185929,
+  "lon": 137.2056051,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1847820958",
+  "url": "https://www.openstreetmap.org/node/1847820958",
+  "sources": [
+   "https://www.openstreetmap.org/node/1847820958",
+   "https://choka-archive.com/spot/e5210936cf/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "五町八幡大池",
+  "lat": 35.2004502,
+  "lon": 136.6416842,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1848385326",
+  "url": "https://www.openstreetmap.org/node/1848385326",
+  "sources": [
+   "https://www.openstreetmap.org/node/1848385326",
+   "https://choka-archive.com/spot/e44b66a258/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "堀津かっぱ池",
+  "lat": 35.3037457,
+  "lon": 136.6724458,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/1848393710",
+  "url": "https://www.openstreetmap.org/node/1848393710",
+  "sources": [
+   "https://www.openstreetmap.org/node/1848393710",
+   "https://choka-archive.com/spot/3bde157f0b/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "宝沢鱒釣場",
+  "lat": 35.7503479,
+  "lon": 139.1854319,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/2151399144",
+  "url": "https://www.openstreetmap.org/node/2151399144",
+  "sources": [
+   "https://www.openstreetmap.org/node/2151399144",
+   "https://choka-archive.com/spot/6ce79e4026/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "自然休養村 さかな園",
+  "lat": 35.7647526,
+  "lon": 139.208311,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/2153981474",
+  "url": "https://www.openstreetmap.org/node/2153981474",
+  "sources": [
+   "https://www.openstreetmap.org/node/2153981474",
+   "https://choka-archive.com/spot/991ec445fc/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "大宮へらの里",
+  "lat": 35.2710376,
+  "lon": 136.6213232,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/2158532015",
+  "url": "https://www.openstreetmap.org/node/2158532015",
+  "sources": [
+   "https://www.openstreetmap.org/node/2158532015",
+   "https://choka-archive.com/spot/94eb5de329/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "タックルベリー",
+  "lat": 35.681844,
+  "lon": 139.439784,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/2405744161",
+  "url": "https://www.openstreetmap.org/node/2405744161",
+  "sources": [
+   "https://www.openstreetmap.org/node/2405744161",
+   "https://choka-archive.com/spot/125485c379/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "氷川国際ます釣場",
+  "lat": 35.8134384,
+  "lon": 139.0956073,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/2433991018",
+  "url": "https://www.openstreetmap.org/node/2433991018",
+  "sources": [
+   "https://www.openstreetmap.org/node/2433991018",
+   "https://choka-archive.com/spot/c946ee84cf/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "札野池",
+  "lat": 35.1958954,
+  "lon": 136.6546224,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/2436601694",
+  "url": "https://www.openstreetmap.org/node/2436601694",
+  "sources": [
+   "https://www.openstreetmap.org/node/2436601694",
+   "https://choka-archive.com/spot/f3bbca3822/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "大丹波国際ます釣場",
+  "lat": 35.8272469,
+  "lon": 139.1647744,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/2442452447",
+  "url": "https://www.openstreetmap.org/node/2442452447",
+  "sources": [
+   "https://www.openstreetmap.org/node/2442452447",
+   "https://choka-archive.com/spot/2f42e48faf/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "多摩川養鱒",
+  "lat": 35.771818,
+  "lon": 139.294787,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/2870262743",
+  "url": "https://www.openstreetmap.org/node/2870262743",
+  "sources": [
+   "https://www.openstreetmap.org/node/2870262743",
+   "https://choka-archive.com/spot/36daf62882/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "STELLA磐遊",
+  "lat": 37.6667126,
+  "lon": 140.0468269,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/2928411190",
+  "url": "https://www.openstreetmap.org/node/2928411190",
+  "sources": [
+   "https://www.openstreetmap.org/node/2928411190",
+   "https://choka-archive.com/spot/a2a906a53f/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "下関フィッシングパーク",
+  "lat": 34.0628159,
+  "lon": 130.9017174,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/3304396752",
+  "url": "https://www.openstreetmap.org/node/3304396752",
+  "sources": [
+   "https://www.openstreetmap.org/node/3304396752",
+   "https://choka-archive.com/spot/ff6cd438f4/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "アミューズパーク",
+  "lat": 37.4843691,
+  "lon": 139.9024172,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/3346526390",
+  "url": "https://www.openstreetmap.org/node/3346526390",
+  "sources": [
+   "https://www.openstreetmap.org/node/3346526390",
+   "https://choka-archive.com/spot/e8cf8ffca8/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "王仁 釣池 センター",
+  "lat": 34.8153249,
+  "lon": 135.7043932,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/3972545163",
+  "url": "https://www.openstreetmap.org/node/3972545163",
+  "sources": [
+   "https://www.openstreetmap.org/node/3972545163",
+   "https://choka-archive.com/spot/0bff2eefef/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "賢島フィッシングパーク 海遊苑",
+  "lat": 34.3093061,
+  "lon": 136.8284352,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/4172848040",
+  "url": "https://www.openstreetmap.org/node/4172848040",
+  "sources": [
+   "https://www.openstreetmap.org/node/4172848040",
+   "https://choka-archive.com/spot/770f61da59/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "フィッシングパーク光",
+  "lat": 33.9280747,
+  "lon": 131.9642861,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/4362780093",
+  "url": "https://www.openstreetmap.org/node/4362780093",
+  "sources": [
+   "https://www.openstreetmap.org/node/4362780093",
+   "https://choka-archive.com/spot/4df1054be2/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "室内釣り堀 誠",
+  "lat": 36.1621832,
+  "lon": 139.4793191,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/4382004718",
+  "url": "https://www.openstreetmap.org/node/4382004718",
+  "sources": [
+   "https://www.openstreetmap.org/node/4382004718",
+   "https://choka-archive.com/spot/4142fb13f1/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "自由釣場",
+  "lat": 36.0554407,
+  "lon": 139.6413206,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/4555287290",
+  "url": "https://www.openstreetmap.org/node/4555287290",
+  "sources": [
+   "https://www.openstreetmap.org/node/4555287290",
+   "https://choka-archive.com/spot/b6d7fd0d64/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "有料釣場",
+  "lat": 36.0573478,
+  "lon": 139.6386679,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/4555287291",
+  "url": "https://www.openstreetmap.org/node/4555287291",
+  "sources": [
+   "https://www.openstreetmap.org/node/4555287291",
+   "https://choka-archive.com/spot/be604a95f7/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "観光つり堀場",
+  "lat": 34.1480566,
+  "lon": 130.9018836,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/4711014716",
+  "url": "https://www.openstreetmap.org/node/4711014716",
+  "sources": [
+   "https://www.openstreetmap.org/node/4711014716",
+   "https://choka-archive.com/spot/82cbc1ed4f/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つり処 椎の木湖",
+  "lat": 36.1664798,
+  "lon": 139.6015243,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5027407919",
+  "url": "https://www.openstreetmap.org/node/5027407919",
+  "sources": [
+   "https://www.openstreetmap.org/node/5027407919",
+   "https://choka-archive.com/spot/50e0d101a7/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "羽生吉沼",
+  "lat": 36.1718738,
+  "lon": 139.5813007,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5027436727",
+  "url": "https://www.openstreetmap.org/node/5027436727",
+  "sources": [
+   "https://www.openstreetmap.org/node/5027436727",
+   "https://choka-archive.com/spot/c2c6f263ee/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "加須吉沼",
+  "lat": 36.1600454,
+  "lon": 139.5904816,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5031577085",
+  "url": "https://www.openstreetmap.org/node/5031577085",
+  "sources": [
+   "https://www.openstreetmap.org/node/5031577085",
+   "https://choka-archive.com/spot/1518cfd205/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "TOKYOトラウトカントリー",
+  "lat": 35.8251837,
+  "lon": 139.0761517,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5064280895",
+  "url": "https://www.openstreetmap.org/node/5064280895",
+  "sources": [
+   "https://www.openstreetmap.org/node/5064280895",
+   "https://choka-archive.com/spot/82a8d0340a/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "保谷フィッシングセンター",
+  "lat": 35.7404968,
+  "lon": 139.5671882,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5448444140",
+  "url": "https://www.openstreetmap.org/node/5448444140",
+  "sources": [
+   "https://www.openstreetmap.org/node/5448444140",
+   "https://choka-archive.com/spot/c22fbd7ca2/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つり堀中の島センター",
+  "lat": 35.8676879,
+  "lon": 139.7652379,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5597967168",
+  "url": "https://www.openstreetmap.org/node/5597967168",
+  "sources": [
+   "https://www.openstreetmap.org/node/5597967168",
+   "https://choka-archive.com/spot/219b8a839c/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "峰谷渓流釣場",
+  "lat": 35.7944942,
+  "lon": 139.0043879,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5791882480",
+  "url": "https://www.openstreetmap.org/node/5791882480",
+  "sources": [
+   "https://www.openstreetmap.org/node/5791882480",
+   "https://choka-archive.com/spot/956908304f/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "小菅トラウトガーデン",
+  "lat": 35.7572698,
+  "lon": 138.9511192,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5792153315",
+  "url": "https://www.openstreetmap.org/node/5792153315",
+  "sources": [
+   "https://www.openstreetmap.org/node/5792153315",
+   "https://choka-archive.com/spot/aa5e0cfcb1/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "小菅村フィッシングビレッジ",
+  "lat": 35.7589915,
+  "lon": 138.9459479,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5792153318",
+  "url": "https://www.openstreetmap.org/node/5792153318",
+  "sources": [
+   "https://www.openstreetmap.org/node/5792153318",
+   "https://choka-archive.com/spot/3382a7fbcd/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つり堀小太郎",
+  "lat": 34.5799009,
+  "lon": 133.7690391,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5833751083",
+  "url": "https://www.openstreetmap.org/node/5833751083",
+  "sources": [
+   "https://www.openstreetmap.org/node/5833751083",
+   "https://choka-archive.com/spot/2960a73c6a/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "海づり公園",
+  "lat": 39.1834737,
+  "lon": 139.5487489,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/5928757337",
+  "url": "https://www.openstreetmap.org/node/5928757337",
+  "sources": [
+   "https://www.openstreetmap.org/node/5928757337",
+   "https://choka-archive.com/spot/7822751efb/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つり天国",
+  "lat": 37.0639817,
+  "lon": 140.0394061,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/6038410772",
+  "url": "https://www.openstreetmap.org/node/6038410772",
+  "sources": [
+   "https://www.openstreetmap.org/node/6038410772",
+   "https://choka-archive.com/spot/ed08bd270d/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つり堀 ニュー池田",
+  "lat": 37.0551442,
+  "lon": 140.0363374,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/6212032154",
+  "url": "https://www.openstreetmap.org/node/6212032154",
+  "sources": [
+   "https://www.openstreetmap.org/node/6212032154",
+   "https://choka-archive.com/spot/42d987ecbe/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "蒜山塩釜養魚センター",
+  "lat": 35.3006065,
+  "lon": 133.6790662,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/6435592988",
+  "url": "https://www.openstreetmap.org/node/6435592988",
+  "sources": [
+   "https://www.openstreetmap.org/node/6435592988",
+   "https://choka-archive.com/spot/d9ab17bfe0/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "風布にじます釣り堀センター",
+  "lat": 36.0983688,
+  "lon": 139.1494744,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/6466617062",
+  "url": "https://www.openstreetmap.org/node/6466617062",
+  "sources": [
+   "https://www.openstreetmap.org/node/6466617062",
+   "https://choka-archive.com/spot/9c91571865/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "大血川溪流観光釣場",
+  "lat": 35.9111991,
+  "lon": 138.979612,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/6840181956",
+  "url": "https://www.openstreetmap.org/node/6840181956",
+  "sources": [
+   "https://www.openstreetmap.org/node/6840181956",
+   "https://choka-archive.com/spot/59904fa75b/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "千早川マス釣り場",
+  "lat": 34.4102829,
+  "lon": 135.6541121,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/7023181827",
+  "url": "https://www.openstreetmap.org/node/7023181827",
+  "sources": [
+   "https://www.openstreetmap.org/node/7023181827",
+   "https://choka-archive.com/spot/d58e8311a2/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "釣り公園",
+  "lat": 39.4393801,
+  "lon": 140.4782632,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/7101413929",
+  "url": "https://www.openstreetmap.org/node/7101413929",
+  "sources": [
+   "https://www.openstreetmap.org/node/7101413929",
+   "https://choka-archive.com/spot/34b8fa8cc2/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "若洲海浜公園 海釣施設",
+  "lat": 35.6135998,
+  "lon": 139.8297395,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/7250657071",
+  "url": "https://www.openstreetmap.org/node/7250657071",
+  "sources": [
+   "https://www.openstreetmap.org/node/7250657071",
+   "https://choka-archive.com/spot/27ab2683a8/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "釣ってみんでフィッシング",
+  "lat": 34.0559516,
+  "lon": 134.5915183,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/7311246785",
+  "url": "https://www.openstreetmap.org/node/7311246785",
+  "sources": [
+   "https://www.openstreetmap.org/node/7311246785",
+   "https://choka-archive.com/spot/4d93d0f21c/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "右左口の里市営つり堀",
+  "lat": 35.5685133,
+  "lon": 138.5996836,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/7855964752",
+  "url": "https://www.openstreetmap.org/node/7855964752",
+  "sources": [
+   "https://www.openstreetmap.org/node/7855964752",
+   "https://choka-archive.com/spot/aa2ff96dd4/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "那須高原ルアーフィールド",
+  "lat": 37.0070252,
+  "lon": 140.1051185,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/8912621735",
+  "url": "https://www.openstreetmap.org/node/8912621735",
+  "sources": [
+   "https://www.openstreetmap.org/node/8912621735",
+   "https://choka-archive.com/spot/77deac59d2/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "FISH UP秋川湖",
+  "lat": 35.7185635,
+  "lon": 139.2625504,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/8949026287",
+  "url": "https://www.openstreetmap.org/node/8949026287",
+  "sources": [
+   "https://www.openstreetmap.org/node/8949026287",
+   "https://choka-archive.com/spot/b21a2d1d24/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "トラウトオン!入川",
+  "lat": 35.9421879,
+  "lon": 138.8350504,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/9076152954",
+  "url": "https://www.openstreetmap.org/node/9076152954",
+  "sources": [
+   "https://www.openstreetmap.org/node/9076152954",
+   "https://choka-archive.com/spot/f0c0a7be19/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "中津川渓流釣り場",
+  "lat": 35.9945543,
+  "lon": 138.8013933,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/9076602742",
+  "url": "https://www.openstreetmap.org/node/9076602742",
+  "sources": [
+   "https://www.openstreetmap.org/node/9076602742",
+   "https://choka-archive.com/spot/cbc264fe24/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "AKAIGAWA TOMO PLAYPARK",
+  "lat": 43.0383977,
+  "lon": 140.8625672,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/9087354269",
+  "url": "https://www.openstreetmap.org/node/9087354269",
+  "sources": [
+   "https://www.openstreetmap.org/node/9087354269",
+   "https://choka-archive.com/spot/8eda25ceb7/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つり堀弁天閣",
+  "lat": 35.895073,
+  "lon": 139.578482,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/9118225165",
+  "url": "https://www.openstreetmap.org/node/9118225165",
+  "sources": [
+   "https://www.openstreetmap.org/node/9118225165",
+   "https://choka-archive.com/spot/42a93b8b15/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "水遊び場",
+  "lat": 39.4277785,
+  "lon": 141.5244527,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/9432774576",
+  "url": "https://www.openstreetmap.org/node/9432774576",
+  "sources": [
+   "https://www.openstreetmap.org/node/9432774576",
+   "https://choka-archive.com/spot/fc36cf4466/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "太海フラワー磯釣りセンター 釣り堀",
+  "lat": 35.0756909,
+  "lon": 140.0971524,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/9591175154",
+  "url": "https://www.openstreetmap.org/node/9591175154",
+  "sources": [
+   "https://www.openstreetmap.org/node/9591175154",
+   "https://choka-archive.com/spot/d177fb73ae/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "大滝湧水つり堀",
+  "lat": 35.8554428,
+  "lon": 138.3291142,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/9671789089",
+  "url": "https://www.openstreetmap.org/node/9671789089",
+  "sources": [
+   "https://www.openstreetmap.org/node/9671789089",
+   "https://choka-archive.com/spot/10ff869b98/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "魚末あまごセンター",
+  "lat": 34.4861473,
+  "lon": 136.2711509,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/10088262517",
+  "url": "https://www.openstreetmap.org/node/10088262517",
+  "sources": [
+   "https://www.openstreetmap.org/node/10088262517",
+   "https://choka-archive.com/spot/55f38e30de/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "白潟公園",
+  "lat": 35.4657152,
+  "lon": 133.0528986,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/10147269256",
+  "url": "https://www.openstreetmap.org/node/10147269256",
+  "sources": [
+   "https://www.openstreetmap.org/node/10147269256",
+   "https://choka-archive.com/spot/400014b836/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "千鳥南公園",
+  "lat": 35.4662313,
+  "lon": 133.0475852,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/10147269257",
+  "url": "https://www.openstreetmap.org/node/10147269257",
+  "sources": [
+   "https://www.openstreetmap.org/node/10147269257",
+   "https://choka-archive.com/spot/de2497a6b7/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "フィッシングパーク高島の泉",
+  "lat": 35.3532968,
+  "lon": 136.0501219,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/10312452510",
+  "url": "https://www.openstreetmap.org/node/10312452510",
+  "sources": [
+   "https://www.openstreetmap.org/node/10312452510",
+   "https://choka-archive.com/spot/7b0f6043e2/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "石狩新港　樽川埠頭",
+  "lat": 43.1919564,
+  "lon": 141.2873147,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/10699107259",
+  "url": "https://www.openstreetmap.org/node/10699107259",
+  "sources": [
+   "https://www.openstreetmap.org/node/10699107259",
+   "https://choka-archive.com/spot/2294cf0e61/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "旭市長熊釣堀センター",
+  "lat": 35.7608813,
+  "lon": 140.5958035,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/10813145768",
+  "url": "https://www.openstreetmap.org/node/10813145768",
+  "sources": [
+   "https://www.openstreetmap.org/node/10813145768",
+   "https://choka-archive.com/spot/71a890867b/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つりぼり金ちゃん",
+  "lat": 35.7007534,
+  "lon": 139.9126564,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/10913276443",
+  "url": "https://www.openstreetmap.org/node/10913276443",
+  "sources": [
+   "https://www.openstreetmap.org/node/10913276443",
+   "https://choka-archive.com/spot/bcd7a500f7/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "ます釣り公園",
+  "lat": 37.1328015,
+  "lon": 140.1629343,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/11111176020",
+  "url": "https://www.openstreetmap.org/node/11111176020",
+  "sources": [
+   "https://www.openstreetmap.org/node/11111176020",
+   "https://choka-archive.com/spot/03db796a1f/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "清流の里 車屋",
+  "lat": 35.3670701,
+  "lon": 137.708494,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/11166135887",
+  "url": "https://www.openstreetmap.org/node/11166135887",
+  "sources": [
+   "https://www.openstreetmap.org/node/11166135887",
+   "https://choka-archive.com/spot/93ef8756ce/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "有間渓谷観光釣り場",
+  "lat": 35.8764924,
+  "lon": 139.1489257,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/11323104512",
+  "url": "https://www.openstreetmap.org/node/11323104512",
+  "sources": [
+   "https://www.openstreetmap.org/node/11323104512",
+   "https://choka-archive.com/spot/1aa7c209e4/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "大明神釣堀センター",
+  "lat": 35.8187933,
+  "lon": 138.078166,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/11505214660",
+  "url": "https://www.openstreetmap.org/node/11505214660",
+  "sources": [
+   "https://www.openstreetmap.org/node/11505214660",
+   "https://choka-archive.com/spot/14e630407f/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "常盤つり堀センター",
+  "lat": 35.5885925,
+  "lon": 139.3954598,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/11556419275",
+  "url": "https://www.openstreetmap.org/node/11556419275",
+  "sources": [
+   "https://www.openstreetmap.org/node/11556419275",
+   "https://choka-archive.com/spot/dc55522650/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "浦山渓流フィッシングセンター",
+  "lat": 35.8953913,
+  "lon": 139.0999669,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/11896676900",
+  "url": "https://www.openstreetmap.org/node/11896676900",
+  "sources": [
+   "https://www.openstreetmap.org/node/11896676900",
+   "https://choka-archive.com/spot/5c041efdc6/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "白石つり掘金魚園",
+  "lat": 36.2020508,
+  "lon": 139.9490603,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12005731683",
+  "url": "https://www.openstreetmap.org/node/12005731683",
+  "sources": [
+   "https://www.openstreetmap.org/node/12005731683",
+   "https://choka-archive.com/spot/6586ac288b/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "燈籠下",
+  "lat": 35.2989078,
+  "lon": 139.4744777,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049493",
+  "url": "https://www.openstreetmap.org/node/12065049493",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049493",
+   "https://choka-archive.com/spot/05b76af6f1/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "ニホンポックリ",
+  "lat": 35.2996858,
+  "lon": 139.4748414,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049495",
+  "url": "https://www.openstreetmap.org/node/12065049495",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049495",
+   "https://choka-archive.com/spot/880c0c6ee4/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "裂磯",
+  "lat": 35.3000384,
+  "lon": 139.4764267,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049496",
+  "url": "https://www.openstreetmap.org/node/12065049496",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049496",
+   "https://choka-archive.com/spot/97e0d788fb/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "木喰",
+  "lat": 35.3002823,
+  "lon": 139.4766639,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049497",
+  "url": "https://www.openstreetmap.org/node/12065049497",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049497",
+   "https://choka-archive.com/spot/f7b1ef06fa/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "稚児ヶ淵",
+  "lat": 35.2991139,
+  "lon": 139.4744491,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049498",
+  "url": "https://www.openstreetmap.org/node/12065049498",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049498",
+   "https://choka-archive.com/spot/cece393f95/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "ブッカケ",
+  "lat": 35.2996038,
+  "lon": 139.4743874,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049500",
+  "url": "https://www.openstreetmap.org/node/12065049500",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049500",
+   "https://choka-archive.com/spot/1cce92f0d8/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "下り口",
+  "lat": 35.2985951,
+  "lon": 139.4747072,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049501",
+  "url": "https://www.openstreetmap.org/node/12065049501",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049501",
+   "https://choka-archive.com/spot/b8cc240990/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "親不知",
+  "lat": 35.2982445,
+  "lon": 139.4752819,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049502",
+  "url": "https://www.openstreetmap.org/node/12065049502",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049502",
+   "https://choka-archive.com/spot/206477fac0/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "魚板石",
+  "lat": 35.2980521,
+  "lon": 139.4753789,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049503",
+  "url": "https://www.openstreetmap.org/node/12065049503",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049503",
+   "https://choka-archive.com/spot/25f9202fb6/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "寒鯛場",
+  "lat": 35.2978044,
+  "lon": 139.4755931,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049504",
+  "url": "https://www.openstreetmap.org/node/12065049504",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049504",
+   "https://choka-archive.com/spot/673284828e/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "天王前",
+  "lat": 35.2978962,
+  "lon": 139.4758734,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049505",
+  "url": "https://www.openstreetmap.org/node/12065049505",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049505",
+   "https://choka-archive.com/spot/3ac5e9ed44/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "籠場",
+  "lat": 35.2981949,
+  "lon": 139.4764591,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049508",
+  "url": "https://www.openstreetmap.org/node/12065049508",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049508",
+   "https://choka-archive.com/spot/b8924a96b5/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "竜池窟",
+  "lat": 35.2981132,
+  "lon": 139.4766147,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049509",
+  "url": "https://www.openstreetmap.org/node/12065049509",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049509",
+   "https://choka-archive.com/spot/910e403151/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "亀甲岩",
+  "lat": 35.2982729,
+  "lon": 139.4775836,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049511",
+  "url": "https://www.openstreetmap.org/node/12065049511",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049511",
+   "https://choka-archive.com/spot/6dbd70437d/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "おっこち場",
+  "lat": 35.2986977,
+  "lon": 139.4778749,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049512",
+  "url": "https://www.openstreetmap.org/node/12065049512",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049512",
+   "https://choka-archive.com/spot/8ceb0dfef2/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "ムコウジンイチ",
+  "lat": 35.2987644,
+  "lon": 139.4780337,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049513",
+  "url": "https://www.openstreetmap.org/node/12065049513",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049513",
+   "https://choka-archive.com/spot/56bcb0827c/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "トウノゴシ",
+  "lat": 35.2983266,
+  "lon": 139.4785444,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049514",
+  "url": "https://www.openstreetmap.org/node/12065049514",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049514",
+   "https://choka-archive.com/spot/10e76fbba2/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "鵜ノ鼻",
+  "lat": 35.2980288,
+  "lon": 139.4796494,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049515",
+  "url": "https://www.openstreetmap.org/node/12065049515",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049515",
+   "https://choka-archive.com/spot/e480f12fb7/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "水道口",
+  "lat": 35.2980319,
+  "lon": 139.4809194,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049517",
+  "url": "https://www.openstreetmap.org/node/12065049517",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049517",
+   "https://choka-archive.com/spot/aeeb5f2dbc/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "峰ヶ須",
+  "lat": 35.2982499,
+  "lon": 139.4809117,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049518",
+  "url": "https://www.openstreetmap.org/node/12065049518",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049518",
+   "https://choka-archive.com/spot/1f8fa2f4b7/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "釜の口",
+  "lat": 35.2977354,
+  "lon": 139.4813837,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049519",
+  "url": "https://www.openstreetmap.org/node/12065049519",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049519",
+   "https://choka-archive.com/spot/d747ee6a5a/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "おか磯",
+  "lat": 35.29795,
+  "lon": 139.4815768,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049520",
+  "url": "https://www.openstreetmap.org/node/12065049520",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049520",
+   "https://choka-archive.com/spot/e6073bb9d3/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "小浜",
+  "lat": 35.3023753,
+  "lon": 139.48036,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12065049522",
+  "url": "https://www.openstreetmap.org/node/12065049522",
+  "sources": [
+   "https://www.openstreetmap.org/node/12065049522",
+   "https://choka-archive.com/spot/0602adf12c/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "西楽園",
+  "lat": 36.6254719,
+  "lon": 138.5859102,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12103594115",
+  "url": "https://www.openstreetmap.org/node/12103594115",
+  "sources": [
+   "https://www.openstreetmap.org/node/12103594115",
+   "https://choka-archive.com/spot/9997cf6170/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "アクアマリンえっぐ 釣り場",
+  "lat": 36.9422562,
+  "lon": 140.900436,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12800281399",
+  "url": "https://www.openstreetmap.org/node/12800281399",
+  "sources": [
+   "https://www.openstreetmap.org/node/12800281399",
+   "https://choka-archive.com/spot/dbd5f7bfda/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "日向渓谷マス釣り場",
+  "lat": 35.4378519,
+  "lon": 139.2652062,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12811446566",
+  "url": "https://www.openstreetmap.org/node/12811446566",
+  "sources": [
+   "https://www.openstreetmap.org/node/12811446566",
+   "https://choka-archive.com/spot/e11c627127/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "藍鱗",
+  "lat": 42.9321349,
+  "lon": 141.4130596,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/12815901355",
+  "url": "https://www.openstreetmap.org/node/12815901355",
+  "sources": [
+   "https://www.openstreetmap.org/node/12815901355",
+   "https://choka-archive.com/spot/1a91577b46/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "北浅川恩方ます釣場",
+  "lat": 35.6744697,
+  "lon": 139.2223439,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/13056270970",
+  "url": "https://www.openstreetmap.org/node/13056270970",
+  "sources": [
+   "https://www.openstreetmap.org/node/13056270970",
+   "https://choka-archive.com/spot/fdba2f691e/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "大山フィッシングセンター",
+  "lat": 35.4126022,
+  "lon": 139.2601814,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/13074530074",
+  "url": "https://www.openstreetmap.org/node/13074530074",
+  "sources": [
+   "https://www.openstreetmap.org/node/13074530074",
+   "https://choka-archive.com/spot/4a0d17d226/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "RIKUSAKUエビ釣り堀（陸作）",
+  "lat": 35.6970457,
+  "lon": 138.4927784,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/14155772483",
+  "url": "https://www.openstreetmap.org/node/14155772483",
+  "sources": [
+   "https://www.openstreetmap.org/node/14155772483"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "湯の児フィッシングパーク",
+  "lat": 32.233769,
+  "lon": 130.4110165,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/node/14205327464",
+  "url": "https://www.openstreetmap.org/node/14205327464",
+  "sources": [
+   "https://www.openstreetmap.org/node/14205327464"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "マス釣り",
+  "lat": 35.1985228,
+  "lon": 137.6051109,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/85692420",
+  "url": "https://www.openstreetmap.org/way/85692420",
+  "sources": [
+   "https://www.openstreetmap.org/way/85692420",
+   "https://choka-archive.com/spot/c220e8bae1/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "湯崎湖",
+  "lat": 36.3093585,
+  "lon": 140.3259948,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/93297688",
+  "url": "https://www.openstreetmap.org/way/93297688",
+  "sources": [
+   "https://www.openstreetmap.org/way/93297688",
+   "https://choka-archive.com/spot/fe0de60187/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "釣堀センター",
+  "lat": 34.9465527,
+  "lon": 137.5445782,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/98683181",
+  "url": "https://www.openstreetmap.org/way/98683181",
+  "sources": [
+   "https://www.openstreetmap.org/way/98683181",
+   "https://choka-archive.com/spot/d465b927f8/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "兎谷津へら鮒センター",
+  "lat": 36.0666631,
+  "lon": 139.8331563,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/133805086",
+  "url": "https://www.openstreetmap.org/way/133805086",
+  "sources": [
+   "https://www.openstreetmap.org/way/133805086",
+   "https://choka-archive.com/spot/80c653f1ac/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "兎谷津へら鮒センター",
+  "lat": 36.0670646,
+  "lon": 139.8308658,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/133805087",
+  "url": "https://www.openstreetmap.org/way/133805087",
+  "sources": [
+   "https://www.openstreetmap.org/way/133805087"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "魚釣り場",
+  "lat": 35.1850766,
+  "lon": 137.0113116,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/150885432",
+  "url": "https://www.openstreetmap.org/way/150885432",
+  "sources": [
+   "https://www.openstreetmap.org/way/150885432",
+   "https://choka-archive.com/spot/3fdc60134f/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "市ヶ谷 フィッシュ センター",
+  "lat": 35.6919968,
+  "lon": 139.7358404,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/152626993",
+  "url": "https://www.openstreetmap.org/way/152626993",
+  "sources": [
+   "https://www.openstreetmap.org/way/152626993",
+   "https://choka-archive.com/spot/b97a38f06b/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "魚魚の里",
+  "lat": 35.2837325,
+  "lon": 138.3439638,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/184934258",
+  "url": "https://www.openstreetmap.org/way/184934258",
+  "sources": [
+   "https://www.openstreetmap.org/way/184934258",
+   "https://choka-archive.com/spot/ad7dea032b/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "筏川本寄",
+  "lat": 35.0987851,
+  "lon": 136.7514376,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/263741067",
+  "url": "https://www.openstreetmap.org/way/263741067",
+  "sources": [
+   "https://www.openstreetmap.org/way/263741067",
+   "https://choka-archive.com/spot/70072cf5ae/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "本郷釣り堀センター",
+  "lat": 35.7941103,
+  "lon": 139.5262791,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/299439834",
+  "url": "https://www.openstreetmap.org/way/299439834",
+  "sources": [
+   "https://www.openstreetmap.org/way/299439834",
+   "https://choka-archive.com/spot/a966551783/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "伊藤園",
+  "lat": 35.7903044,
+  "lon": 139.522992,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/299512141",
+  "url": "https://www.openstreetmap.org/way/299512141",
+  "sources": [
+   "https://www.openstreetmap.org/way/299512141",
+   "https://choka-archive.com/spot/91f60451f1/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "アオアヲビーチランド",
+  "lat": 34.2213328,
+  "lon": 134.6338598,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/310459896",
+  "url": "https://www.openstreetmap.org/way/310459896",
+  "sources": [
+   "https://www.openstreetmap.org/way/310459896",
+   "https://choka-archive.com/spot/21782cf28f/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "田園へら鮒釣堀",
+  "lat": 35.7867157,
+  "lon": 139.9647041,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/332259004",
+  "url": "https://www.openstreetmap.org/way/332259004",
+  "sources": [
+   "https://www.openstreetmap.org/way/332259004",
+   "https://choka-archive.com/spot/73768721ce/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "草柳園",
+  "lat": 35.4755738,
+  "lon": 139.4479417,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/342656892",
+  "url": "https://www.openstreetmap.org/way/342656892",
+  "sources": [
+   "https://www.openstreetmap.org/way/342656892",
+   "https://choka-archive.com/spot/6f70a6fa4c/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "国際ます釣りセンター",
+  "lat": 36.3652899,
+  "lon": 138.7160917,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/391524390",
+  "url": "https://www.openstreetmap.org/way/391524390",
+  "sources": [
+   "https://www.openstreetmap.org/way/391524390",
+   "https://choka-archive.com/spot/78004868bb/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "海上イケス釣り堀　J's Fishing",
+  "lat": 35.1374731,
+  "lon": 139.6131975,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/420045013",
+  "url": "https://www.openstreetmap.org/way/420045013",
+  "sources": [
+   "https://www.openstreetmap.org/way/420045013",
+   "https://choka-archive.com/spot/b5fe7a931f/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "海釣り広場",
+  "lat": 34.6926474,
+  "lon": 135.3586524,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/424587454",
+  "url": "https://www.openstreetmap.org/way/424587454",
+  "sources": [
+   "https://www.openstreetmap.org/way/424587454",
+   "https://choka-archive.com/spot/410d56fc90/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "弁天つり堀",
+  "lat": 36.4287845,
+  "lon": 139.4523639,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/436086193",
+  "url": "https://www.openstreetmap.org/way/436086193",
+  "sources": [
+   "https://www.openstreetmap.org/way/436086193",
+   "https://choka-archive.com/spot/977e5d7386/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "平谷湖フィッシングスポット",
+  "lat": 35.3051693,
+  "lon": 137.6422266,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/461844912",
+  "url": "https://www.openstreetmap.org/way/461844912",
+  "sources": [
+   "https://www.openstreetmap.org/way/461844912",
+   "https://choka-archive.com/spot/f89625af82/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "手賀沼フィッシングセンター",
+  "lat": 35.8524443,
+  "lon": 140.0656755,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/471845644",
+  "url": "https://www.openstreetmap.org/way/471845644",
+  "sources": [
+   "https://www.openstreetmap.org/way/471845644",
+   "https://choka-archive.com/spot/d94019a4ad/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "フィッシングフィールド中津川",
+  "lat": 35.5247335,
+  "lon": 139.2838526,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/491318750",
+  "url": "https://www.openstreetmap.org/way/491318750",
+  "sources": [
+   "https://www.openstreetmap.org/way/491318750",
+   "https://choka-archive.com/spot/ba17a54264/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "青池",
+  "lat": 35.1713258,
+  "lon": 136.7184001,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/492009883",
+  "url": "https://www.openstreetmap.org/way/492009883",
+  "sources": [
+   "https://www.openstreetmap.org/way/492009883",
+   "https://choka-archive.com/spot/faebda64b4/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "恩方国際釣堀場",
+  "lat": 35.6835156,
+  "lon": 139.2730487,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/560445758",
+  "url": "https://www.openstreetmap.org/way/560445758",
+  "sources": [
+   "https://www.openstreetmap.org/way/560445758",
+   "https://choka-archive.com/spot/a6e6c6b5af/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "魚つり広場",
+  "lat": 35.753272,
+  "lon": 139.7595108,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/575551909",
+  "url": "https://www.openstreetmap.org/way/575551909",
+  "sources": [
+   "https://www.openstreetmap.org/way/575551909",
+   "https://choka-archive.com/spot/8c9f104f5a/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "新沼",
+  "lat": 36.07228,
+  "lon": 139.3331027,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/592215087",
+  "url": "https://www.openstreetmap.org/way/592215087",
+  "sources": [
+   "https://www.openstreetmap.org/way/592215087",
+   "https://choka-archive.com/spot/1345215495/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "浜名湖フィッシングリゾート",
+  "lat": 34.7085851,
+  "lon": 137.6160479,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/598536932",
+  "url": "https://www.openstreetmap.org/way/598536932",
+  "sources": [
+   "https://www.openstreetmap.org/way/598536932",
+   "https://choka-archive.com/spot/fdb56245db/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "豊住魚釣場",
+  "lat": 35.6763311,
+  "lon": 139.8151946,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/629373994",
+  "url": "https://www.openstreetmap.org/way/629373994",
+  "sources": [
+   "https://www.openstreetmap.org/way/629373994",
+   "https://choka-archive.com/spot/896fd843e2/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "釣天狗",
+  "lat": 34.899458,
+  "lon": 135.7213359,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/686828182",
+  "url": "https://www.openstreetmap.org/way/686828182",
+  "sources": [
+   "https://www.openstreetmap.org/way/686828182",
+   "https://choka-archive.com/spot/751bf2021f/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "早戸川国際マス釣場",
+  "lat": 35.519594,
+  "lon": 139.1971754,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/769694998",
+  "url": "https://www.openstreetmap.org/way/769694998",
+  "sources": [
+   "https://www.openstreetmap.org/way/769694998",
+   "https://choka-archive.com/spot/535539645a/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "フィッシングセンターふじくら",
+  "lat": 36.1434082,
+  "lon": 139.5492668,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/771240321",
+  "url": "https://www.openstreetmap.org/way/771240321",
+  "sources": [
+   "https://www.openstreetmap.org/way/771240321",
+   "https://choka-archive.com/spot/715929a255/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "OUTDOOR BASE 武石の森",
+  "lat": 36.2635401,
+  "lon": 138.2091102,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/935859041",
+  "url": "https://www.openstreetmap.org/way/935859041",
+  "sources": [
+   "https://www.openstreetmap.org/way/935859041",
+   "https://choka-archive.com/spot/702ac6ea73/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つり堀いざわ",
+  "lat": 42.8342434,
+  "lon": 142.5596511,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/949922448",
+  "url": "https://www.openstreetmap.org/way/949922448",
+  "sources": [
+   "https://www.openstreetmap.org/way/949922448",
+   "https://choka-archive.com/spot/6d42439529/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "追の沢マス釣場",
+  "lat": 40.6367901,
+  "lon": 140.3535826,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/980010867",
+  "url": "https://www.openstreetmap.org/way/980010867",
+  "sources": [
+   "https://www.openstreetmap.org/way/980010867",
+   "https://choka-archive.com/spot/71eb299925/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "つり池 丸山園",
+  "lat": 35.9200073,
+  "lon": 139.9190784,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/1062103286",
+  "url": "https://www.openstreetmap.org/way/1062103286",
+  "sources": [
+   "https://www.openstreetmap.org/way/1062103286",
+   "https://choka-archive.com/spot/949f4de03e/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "宮津市海洋つり場",
+  "lat": 35.5536424,
+  "lon": 135.2639616,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/1091806656",
+  "url": "https://www.openstreetmap.org/way/1091806656",
+  "sources": [
+   "https://www.openstreetmap.org/way/1091806656",
+   "https://choka-archive.com/spot/3f2ba020a3/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "根来桜台つりセンター",
+  "lat": 34.280679,
+  "lon": 135.3175706,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/1102817717",
+  "url": "https://www.openstreetmap.org/way/1102817717",
+  "sources": [
+   "https://www.openstreetmap.org/way/1102817717",
+   "https://choka-archive.com/spot/10a4f1d356/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "ドリームレイク",
+  "lat": 36.4605882,
+  "lon": 136.5065795,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/1124787182",
+  "url": "https://www.openstreetmap.org/way/1124787182",
+  "sources": [
+   "https://www.openstreetmap.org/way/1124787182",
+   "https://choka-archive.com/spot/fa217890ec/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "親水護岸",
+  "lat": 33.9901222,
+  "lon": 133.3330028,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/1149120611",
+  "url": "https://www.openstreetmap.org/way/1149120611",
+  "sources": [
+   "https://www.openstreetmap.org/way/1149120611",
+   "https://choka-archive.com/spot/a2fdf05603/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "八曽ます釣り場",
+  "lat": 35.3632048,
+  "lon": 137.0285029,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/1173207477",
+  "url": "https://www.openstreetmap.org/way/1173207477",
+  "sources": [
+   "https://www.openstreetmap.org/way/1173207477",
+   "https://choka-archive.com/spot/69ef51fa0c/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "増井養魚場",
+  "lat": 36.5187863,
+  "lon": 139.9597225,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/1368069775",
+  "url": "https://www.openstreetmap.org/way/1368069775",
+  "sources": [
+   "https://www.openstreetmap.org/way/1368069775",
+   "https://choka-archive.com/spot/e5d4443b91/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "リヴァスポット早戸",
+  "lat": 35.5211226,
+  "lon": 139.19502,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/1433543650",
+  "url": "https://www.openstreetmap.org/way/1433543650",
+  "sources": [
+   "https://www.openstreetmap.org/way/1433543650",
+   "https://choka-archive.com/spot/ca0336a5f5/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "鯉鮒つりぼり",
+  "lat": 35.0307814,
+  "lon": 135.3995352,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/1485334371",
+  "url": "https://www.openstreetmap.org/way/1485334371",
+  "sources": [
+   "https://www.openstreetmap.org/way/1485334371",
+   "https://choka-archive.com/spot/b94a921d75/"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "横浜釣り堀王国",
+  "lat": 35.380876,
+  "lon": 139.6406065,
+  "kind": "osm",
+  "id": "https://www.openstreetmap.org/way/1575797139",
+  "url": "https://www.openstreetmap.org/way/1575797139",
+  "sources": [
+   "https://www.openstreetmap.org/way/1575797139"
+  ],
+  "aliases": [],
+  "note": "OpenStreetMapの釣り関連地点。位置・釣り可否は未確認。",
+  "status": "unknown"
+ },
+ {
+  "name": "砂町魚釣場",
+  "lat": 35.67529,
+  "lon": 139.83632,
+  "kind": "facility",
+  "status": "unknown",
+  "url": "https://choka-archive.com/spot/023aafed66/",
+  "note": "OSM由来の釣り施設掲載座標（またいこう・ODbL）。施設代表点であり、釣り座・営業状況・立入規制は未確認。",
+  "id": "https://choka-archive.com/spot/023aafed66/",
+  "sources": [
+   "https://choka-archive.com/spot/023aafed66/"
+  ],
+  "aliases": [],
+  "prefecture": null,
+  "municipality": null,
+  "checkedAt": null,
+  "coordinateBasis": "OSM由来の釣り施設掲載座標（またいこう・ODbL）。施設代表点であり、釣り座・営業状況・立入規制は未確認。",
+  "coordinateStatus": "pending"
+ }
+]
