@@ -43,21 +43,39 @@ for depth in (20,50,100):
     print("DEPTH",depth,"cells",len(keys),"max_bytes",max(sizes),"median_bytes",sorted(sizes)[len(sizes)//2],"features",len(features),flush=True)
 write("index-v2.js","window.receiveDepthIndex("+dump(manifest)+");")
 write("manifest.js","window.marineManifest="+dump(manifest)+";")
-# Public OSM fishing features only; no catches, no user posts. Area centers are representative.
-query='[out:json][timeout:45];area["ISO3166-1"="JP"]["admin_level"="2"]->.jp;(nwr["leisure"="fishing"](area.jp);nwr["fishing"="yes"]["name"](area.jp);nwr["sport"="fishing"]["name"](area.jp););out center;'
-points=[];error=None
-try:
-    data=get("https://overpass-api.de/api/interpreter",urllib.parse.urlencode({"data":query}).encode(),65)
-    for e in data.get("elements",[]):
-        t=e.get("tags",{});p=e.get("center",e)
-        if t.get("access") in ("private","no") or t.get("fishing")=="no":continue
-        if not all(k in p for k in ("lat","lon")):continue
-        if t.get("shop") or t.get("office") or t.get("club") or t.get("craft"):continue
-        name=t.get("name:ja") or t.get("name") or "釣り場（名称未登録）"
-        points.append({"name":name[:150],"lat":p["lat"],"lon":p["lon"],"url":f"https://www.openstreetmap.org/{e['type']}/{e['id']}","kind":"osm","note":"OSMの釣り関連タグ。代表点・釣り可否は現地確認。"})
-    if not points:raise ValueError("No public fishing features")
-except Exception as e:
-    error=str(e);print("POINTS_ERROR",repr(e),flush=True)
+# Public OSM fishing features; spatially bounded regional queries with alternate endpoints.
+import concurrent.futures
+regions=[("北海道",41,139,46,146),("東北",37,138,41,142),("関東・中部",34,136,37,142),("北陸・近畿",33,134,37,138),("中国・四国",32,130,36,135),("九州",29,128,34,132),("沖縄・離島",24,122,29,132)]
+endpoints=["https://overpass.openstreetmap.jp/api/interpreter","https://overpass-api.de/api/interpreter","https://overpass.kumi.systems/api/interpreter"]
+def region_query(region):
+    name,s,w,n,e=region
+    bbox=f"({s},{w},{n},{e})"
+    query=f'[out:json][timeout:18];(nwr["leisure"="fishing"]{bbox};nwr["fishing"="yes"]["name"]{bbox};nwr["sport"="fishing"]["name"]{bbox};);out center;'
+    last=None
+    for endpoint in endpoints:
+        try:
+            data=get(endpoint+"?"+urllib.parse.urlencode({"data":query}),timeout=25)
+            if data.get("remark") or "elements" not in data:raise ValueError(str(data.get("remark","missing elements")))
+            print("REGION",name,len(data["elements"]),flush=True)
+            return name,data["elements"],None
+        except Exception as exc:last=str(exc);print("REGION_RETRY",name,endpoint,last,flush=True)
+    return name,[],last
+points=[];errors=[];seen=set()
+with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+    for name,items,err in pool.map(region_query,regions):
+        if err:errors.append(name)
+        for e in items:
+            key=(e["type"],e["id"])
+            if key in seen:continue
+            seen.add(key);t=e.get("tags",{});p=e.get("center",e)
+            if t.get("access") in ("private","no") or t.get("fishing")=="no":continue
+            if not all(k in p for k in ("lat","lon")):continue
+            if t.get("shop") or t.get("office") or t.get("club") or t.get("craft"):continue
+            # Exclude indoor tackle venues and clubs; only retain explicitly tagged fishing places.
+            name=t.get("name:ja") or t.get("name") or "釣り場（名称未登録）"
+            points.append({"name":name[:150],"lat":p["lat"],"lon":p["lon"],"url":f"https://www.openstreetmap.org/{e['type']}/{e['id']}","kind":"osm","note":"OSMの釣り関連タグ。代表点・釣り可否は現地確認。"})
+error="取得できない地域："+ "、".join(errors) if errors else None
+if not points:raise RuntimeError("No fishing features retrieved; keeping last deployed data")
 write("points-v2.js","window.receiveFishingPoints("+dump({"points":points,"error":error})+");")
 print("POINTS_COUNT",len(points),flush=True)
 write("index.html","<!doctype html><meta charset=utf-8><title>Marine depth data</title><p>Source: Japan Coast Guard MSIL, via shiwaku/msil-api-geojson-get (2025-10-14). Fishing points: OpenStreetMap contributors, ODbL. Not for navigation.</p>")
